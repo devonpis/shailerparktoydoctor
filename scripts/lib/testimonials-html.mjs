@@ -151,9 +151,7 @@ export function renderQuoteCard({ review, config, dirName, hasIndex }) {
 
   return `      <article class="quote-card">
         <p class="stars" aria-hidden="true">★★★★★</p>
-        <p>
-          ${boldToyDoctorInText(escapeHtml(review.quote))}
-        </p>
+        <p>${boldToyDoctorInText(escapeHtml(review.quote))}</p>
 ${repairBlock}${renderQuoteCardAuthor(review)}      </article>`;
 }
 

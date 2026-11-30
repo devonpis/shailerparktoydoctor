@@ -883,6 +883,12 @@ body[data-active-page='testimonials'] .quote-card p.stars {
   letter-spacing: 0.05em;
 }
 
+/* Keep the paragraph breaks customers typed in their reviews. */
+.quote-card > p:not([class]),
+.project-review > p {
+  white-space: pre-line;
+}
+
 .quote-card__author {
   margin-top: 1rem;
   font-weight: 700;
