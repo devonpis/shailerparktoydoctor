@@ -1,0 +1,39 @@
+{
+  "isTemplate": false,
+  "projectName": "Gemmy Mrs. Snowflakes snow woman new microcontroller brain",
+  "title": "Dead Gemmy Mrs. Snowflakes singing snow woman brought back to life with a brand new microcontroller brain",
+  "startDate": "2026-03-31",
+  "endDate": "2026-11-11",
+  "status": "DONE",
+  "webpageUrl": "https://sptoydoctor.com.au/projects/0145%20-%20Gemmy%20Mrs.%20Snowflakes%20snow%20woman%20new%20microcontroller%20brain/",
+  "facebookUrl": null,
+  "instagramUrl": null,
+  "threadUrl": null,
+  "youtubeUrl": "https://www.youtube.com/watch?v=_I28JexJ-d0",
+  "youtubeShortUrl": "https://www.youtube.com/shorts/sdRMwVc0_EA",
+  "additionalYoutubeUrls": [
+    "https://www.youtube.com/shorts/UicHZ9yCw1A"
+  ],
+  "tags": [
+    "Gemmy",
+    "Mrs. Snowflakes",
+    "singing snow woman",
+    "Christmas",
+    "animatronic",
+    "microcontroller",
+    "STM32",
+    "MP3 module",
+    "cracked gear",
+    "rubber belt"
+  ],
+  "skills": [
+    "needlework",
+    "electronic",
+    "mechanical"
+  ],
+  "description": "This Gemmy singing snow woman looked perfect on the outside but was completely dead inside. Her microcontroller had died, which would usually make her non-repairable. Instead, she got a brand new brain built around a Blue Pill STM32F103 board and an MP3 module, along with a new rubber belt and new pinion gears.",
+  "itemDetails": "This is Mrs. Snowflakes, a Gemmy animated Christmas snow woman with white fur, a green and red jacket, a green and red hat, red mittens and a red base decorated with snowflakes. Inside her is a robot with two motors, one that moves her arm and one in her body that swings her hips. She sings and dances while lights glow in her cheeks and in the string of snowflakes hanging from her hand.",
+  "repairDetails": "When Mrs. Snowflakes arrived, she looked perfect on the outside but was completely dead inside. There was no corrosion on the battery contacts and the circuit board looked fine, but there was no way to power it up because its microcontroller had died. That would usually make her non-repairable, but we went the extra mile and built her a brand new brain. The old circuit board was removed, and the connections to every motor and LED were traced. The new brain is a Blue Pill development board with an STM32F103 microcontroller, controlling a JR6001 MP3 module. Her song was recorded from demo videos on YouTube, cleaned up and loaded into the MP3 module. Halfway through programming, we found mechanical problems as well: her arm and body were not moving properly. To reach the motors, her skin was removed and she was completely disassembled, with her arms and legs taken off. In the arm, the rubber belt had become loose with age, one of the most common problems in old Gemmy toys, so it was replaced, along with a cracked pinion gear connected to the motor. The motor in her body had a cracked pinion gear too, and that was also replaced. Once everything was reassembled and tested, programming continued. Her motors are not on all the time: they start and stop at different times in the song, and the lights in her cheeks and snowflakes have to be controlled too. After lots of trial and error and fine-tuning, the new program follows the original as closely as possible. The new board was soldered up and fitted into her base, and her skin and jacket went back on and were sewn closed. After months of work, on and off, Mrs. Snowflakes is singing and dancing again.",
+  "googleReview": null,
+  "importance": null
+}
