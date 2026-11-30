@@ -44,8 +44,8 @@ When suggesting a slot, give the date, the day and the time, and say which relea
 | 2026-12-13 | Sun | 6:30 pm | 0131 Jellycat bunny nose | Short 1: his own foot saved his face | |
 | 2026-12-16 | Wed | 6:30 pm | 0131 Jellycat bunny nose | Short 2: dog bite to good as new | |
 | 2026-12-20 | Sun | 10:00 am | Gemmy snow woman | Main | [_I28JexJ-d0](https://www.youtube.com/watch?v=_I28JexJ-d0) |
-| 2026-12-20 | Sun | 6:30 pm | Gemmy snow woman | Short 1: a new brain | |
-| 2026-12-23 | Wed | 6:30 pm | Gemmy snow woman | Short 2: cracked gears | |
+| 2026-12-20 | Sun | 6:30 pm | Gemmy snow woman | Short 1: a new brain | [sdRMwVc0_EA](https://www.youtube.com/shorts/sdRMwVc0_EA) |
+| 2026-12-23 | Wed | 6:30 pm | Gemmy snow woman | Short 2: cracked gears | [UicHZ9yCw1A](https://www.youtube.com/shorts/UicHZ9yCw1A) |
 | 2026-12-27 | Sun | 10:00 am | 0140 LEGO Duplo train | Main | [P22jywR7EgQ](https://www.youtube.com/watch?v=P22jywR7EgQ) |
 | 2026-12-27 | Sun | 6:30 pm | 0140 LEGO Duplo train | Short: not a simple fix | [92Ti7onxl9M](https://www.youtube.com/shorts/92Ti7onxl9M) |
 | 2027-01-03 | Sun | 10:00 am | Big brown bear | Main | [8dnzJpr16KM](https://www.youtube.com/watch?v=8dnzJpr16KM) |
@@ -64,5 +64,4 @@ Short links are left blank where it is not recorded which link is which Short. A
 
 - The two Kiddie Katch-A-Bus Shorts that are already public went out at about 12:00 am Brisbane, not 6:30 pm. The dates are right, so the YouTube Studio time zone setting may be wrong. Check it before the next scheduled release.
 - On 2026-11-30 the owner moved the Gemmy snow woman before Christmas, so the vintage teddy bear moved from 20 and 23 December to 17 and 20 January. Any teddy bear dates already set in Studio must be changed there.
-- Gemmy snow woman Shorts, not yet confirmed which is which: [sdRMwVc0_EA](https://www.youtube.com/shorts/sdRMwVc0_EA) and [UicHZ9yCw1A](https://www.youtube.com/shorts/UicHZ9yCw1A).
 - The spider date and time were set by the owner on 2026-11-25.
