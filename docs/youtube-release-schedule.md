@@ -43,21 +43,26 @@ When suggesting a slot, give the date, the day and the time, and say which relea
 | 2026-12-13 | Sun | 10:00 am | 0131 Jellycat bunny nose | Main | [lYx4Q-aFc4o](https://www.youtube.com/watch?v=lYx4Q-aFc4o) |
 | 2026-12-13 | Sun | 6:30 pm | 0131 Jellycat bunny nose | Short 1: his own foot saved his face | |
 | 2026-12-16 | Wed | 6:30 pm | 0131 Jellycat bunny nose | Short 2: dog bite to good as new | |
-| 2026-12-20 | Sun | 10:00 am | 0133 Vintage teddy bear | Main | [tjlnsjFd1O8](https://www.youtube.com/watch?v=tjlnsjFd1O8) |
-| 2026-12-20 | Sun | 6:30 pm | 0133 Vintage teddy bear | Short 1: too fragile to stitch | |
-| 2026-12-23 | Wed | 6:30 pm | 0133 Vintage teddy bear | Short 2: taken apart and rebuilt | |
+| 2026-12-20 | Sun | 10:00 am | Gemmy snow woman | Main | [_I28JexJ-d0](https://www.youtube.com/watch?v=_I28JexJ-d0) |
+| 2026-12-20 | Sun | 6:30 pm | Gemmy snow woman | Short 1: a new brain | |
+| 2026-12-23 | Wed | 6:30 pm | Gemmy snow woman | Short 2: cracked gears | |
 | 2026-12-27 | Sun | 10:00 am | 0140 LEGO Duplo train | Main | [P22jywR7EgQ](https://www.youtube.com/watch?v=P22jywR7EgQ) |
 | 2026-12-27 | Sun | 6:30 pm | 0140 LEGO Duplo train | Short: not a simple fix | [92Ti7onxl9M](https://www.youtube.com/shorts/92Ti7onxl9M) |
 | 2027-01-03 | Sun | 10:00 am | Big brown bear | Main | [8dnzJpr16KM](https://www.youtube.com/watch?v=8dnzJpr16KM) |
 | 2027-01-03 | Sun | 6:30 pm | Big brown bear | Short: why iron inside a bear | [szQXrUrOTc0](https://www.youtube.com/shorts/szQXrUrOTc0) |
 | 2027-01-10 | Sun | 10:00 am | Chantilly Lane bear | Main | [sr4GC3BqHjE](https://www.youtube.com/watch?v=sr4GC3BqHjE) |
 | 2027-01-10 | Sun | 6:30 pm | Chantilly Lane bear | Short: a new brain | [5BDNV_19xds](https://www.youtube.com/shorts/5BDNV_19xds) |
+| 2027-01-17 | Sun | 10:00 am | 0133 Vintage teddy bear | Main | [tjlnsjFd1O8](https://www.youtube.com/watch?v=tjlnsjFd1O8) |
+| 2027-01-17 | Sun | 6:30 pm | 0133 Vintage teddy bear | Short 1: too fragile to stitch | |
+| 2027-01-20 | Wed | 6:30 pm | 0133 Vintage teddy bear | Short 2: taken apart and rebuilt | |
 
-**Next free repair slot:** Sun 17 Jan 2027, 10:00 am, followed by Short 1 at 6:30 pm and Short 2 on Wed 20 Jan at 6:30 pm.
+**Next free repair slot:** Sun 24 Jan 2027, 10:00 am, followed by Short 1 at 6:30 pm and Short 2 on Wed 27 Jan at 6:30 pm.
 
 Short links are left blank where it is not recorded which link is which Short. Add them as they are confirmed.
 
 ### Notes
 
 - The two Kiddie Katch-A-Bus Shorts that are already public went out at about 12:00 am Brisbane, not 6:30 pm. The dates are right, so the YouTube Studio time zone setting may be wrong. Check it before the next scheduled release.
+- On 2026-11-30 the owner moved the Gemmy snow woman before Christmas, so the vintage teddy bear moved from 20 and 23 December to 17 and 20 January. Any teddy bear dates already set in Studio must be changed there.
+- Gemmy snow woman Shorts, not yet confirmed which is which: [sdRMwVc0_EA](https://www.youtube.com/shorts/sdRMwVc0_EA) and [UicHZ9yCw1A](https://www.youtube.com/shorts/UicHZ9yCw1A).
 - The spider date and time were set by the owner on 2026-11-25.
