@@ -24,15 +24,29 @@ Steps 2 to 4 can be delivered together for one review round.
 
 ## Where the files live
 
+**Build scripts live in this repo, not in the job folder**, because the owner deletes job folders once the videos are up:
+
+```
+scripts/video/build_repair_video.py   # renders main, Shorts and shot sheets from a job file
+scripts/video/jobs/<name>.json        # one per repair: folder, shot list, captions, music picks
+```
+
+```bash
+python3 -I scripts/video/build_repair_video.py <name> main            # 960x540 preview
+python3 -I scripts/video/build_repair_video.py <name> main --final    # 1920x1080
+python3 -I scripts/video/build_repair_video.py <name> shorts [--only N]
+python3 -I scripts/video/build_repair_video.py <name> sheet main|N    # one frame per shot
+```
+
+The job folder holds only the raw material and the renders:
+
 ```
 toy repair/<this repair>/
   IMG_* / VID_*                       # phone photos and clips
   *.mp3                               # background music the owner adds
   narrative*.m4a                      # voiceover, only if the owner records one
   export/
-    build_main.py                     # main video builder (--final for 1080p)
-    build_shorts.py                   # Shorts builder
-    <name>-main-preview.mp4           # 960x540 review copy
+    <name>-main-preview.mp4           # 960x540 review copy (+ .index.json per-shot times)
     <name>-main-final.mp4             # 1920x1080 upload copy
     <name>-long-thumbnail.jpg         # Comic Split thumbnail
     shorts/<name>-short-N-<slug>.mp4  # 1080x1920 Shorts
@@ -49,7 +63,7 @@ ffmpeg and ffprobe live in `~/.local/bin`. Always pass **`-nostdin`** in loops, 
 - Make contact sheets: photos by capture time, and frames from each clip (about 16 per clip).
 - Match the footage to the owner's description of the repair. Say what each clip shows, and ask about anything you had to guess, such as a tool, a liquid or which part was replaced.
 - Find the **demo clip**: the finished toy working, played through at normal speed. Note when the action happens in it.
-- Check every frame you plan to use for **customer details** (postage labels, names, addresses) and for screens showing personal content. Crop them out or leave the shot out.
+- Check every frame you plan to use for **customer details** (postage labels, names, addresses) and for **computer, laptop or phone screens that are switched on**, even at the edge of the frame or for a moment. Check frames across the whole shot, not just the middle. Blur them with the shot's `blur` boxes (`[x0, y0, x1, y1]` fractions of the output frame, sized to cover everywhere the screen moves), crop them out, or leave the shot out. Screens that are off (black) are fine. The owner asked for this on 2026-12-06.
 
 ## 2. Main video
 
@@ -59,11 +73,11 @@ ffmpeg and ffprobe live in `~/.local/bin`. Always pass **`-nostdin`** in loops, 
 
 **Captions, not voiceover, by default.** One descriptive sentence per shot, in a black rounded box at about 60% opacity, with white Arial Rounded Bold text. The box is bottom centre, at most two lines, and fades in and out with its shot. Don't use step titles unless the owner asks. If the owner records a voiceover instead, place each line on its picture and keep the voice clearly louder than the music.
 
-**Photos:** shown in full over a blurred, darkened copy of the same photo, with a slow zoom in or out. Each one stays on screen for at least the time it takes to read the caption (about 16 characters per second, plus a second).
+**Photos:** **static and centred** on screen (no zoom or pan; the owner asked for this on 2026-12-05). When the photo already has the video's orientation (landscape in the main video, portrait in a Short) it is cropped to fill the screen from the centre; only when the orientation differs is it shown whole over a blurred, darkened copy. Set `"fit": true` on a shot only if the centre crop would cut off something important. This applies to Shorts too. Each one stays on screen for at least the time it takes to read the caption (about 16 characters per second, plus a second).
 
 **Clips:**
-- Rotate overhead clips so they fill the frame, unless the content is clearly better upright. Portrait clips sit over a blurred, darkened fill.
-- Speed up long process clips (2× to 20×) so each shot runs about 4 to 10 seconds.
+- **Check every clip whose orientation doesn't match the video** (portrait clips in the main video, landscape clips in a Short). If it was filmed overhead and turning it 90° doesn't hurt (no upright face, readable label or standing toy), set `"rotate": 90` or `270` so it fills the frame, choosing the direction that puts the toy's head at the top or left. Only clips that must stay upright sit over a blurred, darkened fill (main video) or get a centre crop with `focus` (Shorts). The owner asked for this on 2026-12-05.
+- **Use a short section, not the whole clip.** Pick 6 to 14 seconds of source where the work is in frame and play it at normal speed up to **2×**, or **1.5×** at most for big movements (scrubbing, turning the toy, hand-held shots). Each shot runs about 4 to 8 seconds. Don't speed up whole long clips 5× to 20×; the owner found it too fast to watch (2026-12-07).
 - When speeding up, limit the **source** first (`-ss` and `-t` before `-i`), then use `setpts`.
 
 **Demo:**
@@ -73,7 +87,7 @@ ffmpeg and ffprobe live in `~/.local/bin`. Always pass **`-nostdin`** in loops, 
 
 **Outro:** the last caption is "Thanks for watching, and see you next time for the next repair!"
 
-**Music:** use the track the owner adds. If none is added, use the default café track, `Downloads/toy repair/Musicas Para O Dia a Dia - Café e Leitura.mp3` (about 2 hours), and say so. Take a random segment of it with `python3 -I scripts/pick-bgm-segment.py --length <video seconds + 5>`. Each Short gets its own pick. Save the printed start and seed in the video's `index.json`, so re-renders keep the same music. The music runs under the whole video with a short fade in and a 3.5-second fade out. Loop it with crossfades only when it is shorter than the video. Loudness: about −16 LUFS for the main video, −14 LUFS for Shorts, with a limiter.
+**Music:** use the track the owner adds. If none is added, use the default café track, `Downloads/toy repair/Musicas Para O Dia a Dia - Café e Leitura.mp3` (about 2 hours), and say so. Take a random segment of it with `python3 -I scripts/pick-bgm-segment.py --length <video seconds + 5>`. Each Short gets its own pick. The builder does this itself and saves the pick under `bgm` in the job file, so re-renders keep the same music; delete that entry for new music. The music runs under the whole video with a short fade in and a 3.5-second fade out. Loop it with crossfades only when it is shorter than the video. Loudness: about −16 LUFS for the main video, −14 LUFS for Shorts, with a limiter.
 
 **Cuts:** times refer to the **current** picture. After each change, later times move. Keep a per-shot index (`index.json`) so feedback like "the slide at 1:37" maps to a shot.
 
@@ -90,6 +104,10 @@ Build them all, then drop any that don't make sense on their own. The owner may 
 - **Captions:** the same black rounded box, larger text, centred at about y = 1400, which is clear of the Shorts interface.
 - **Sound:** music starts at an interesting point in the track. The demo keeps its own sound.
 - If the owner already posted a demo Short, don't make another plain demo.
+
+- **Keep the work in the frame.** Landscape clips are cropped to a vertical slice, so set `focus` per shot to where the hands, tool and damage are, checked on frames across the clip, not just the middle.
+- **Avoid landscape slides** (a landscape photo or clip shown whole over a blurred fill) unless there is no other way to show the step. Drop the shot or use a portrait/cropped one instead.
+- **No separate end slide.** End on the finished toy, with "Watch the full video for every step!" as that slide's caption, and set the main video as the Short's related video.
 
 Check each Short with a contact sheet showing one frame per shot. Look for subjects cropped out of frame or shots that are too zoomed in.
 

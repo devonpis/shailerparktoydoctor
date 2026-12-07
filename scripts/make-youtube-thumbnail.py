@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
-"""Build a 1280x720 long-video YouTube thumbnail in the Toy Doctor "Comic Split" style.
+"""Build a YouTube thumbnail in the Toy Doctor "Comic Split" style.
+
+1280x720 for long videos (before left, after right, title at the bottom), or with
+--vertical 1080x1920 for Shorts. A Shorts thumbnail is normally one work-in-progress
+photo with the title (--wip PHOTO --hook ...); with --before/--after it is
+split top and bottom instead.
 
 Style guide: docs/youtube-thumbnail-style-guide.md
 
@@ -50,7 +55,7 @@ def require_font(path):
     return path
 
 
-def badge(canvas, text, font_path, fill, ink, border, right):
+def badge(canvas, text, font_path, fill, ink, border, right, top=0):
     font = ImageFont.truetype(font_path, BADGE_SIZE * S)
     probe = ImageDraw.Draw(Image.new("L", (8, 8)))
     l, t, r, b = probe.textbbox((0, 0), text, font=font)
@@ -65,10 +70,10 @@ def badge(canvas, text, font_path, fill, ink, border, right):
     d.text((margin + (BADGE_PAD_X + BADGE_BORDER) * S - l, margin + (BADGE_PAD_Y + BADGE_BORDER) * S - t), text, font=font, fill=ink)
     layer = layer.rotate(-BADGE_TILT if right else BADGE_TILT, expand=True, resample=Image.BICUBIC)
     x = W * S - EDGE * S - layer.width + margin if right else EDGE * S - margin
-    canvas.alpha_composite(layer, (x, max(0, EDGE * S - margin)))
+    canvas.alpha_composite(layer, (x, max(0, (top + EDGE) * S - margin)))
 
 
-def hook(canvas, text, font_path):
+def hook(canvas, text, font_path, centre=False, y_frac=None):
     d = ImageDraw.Draw(canvas)
     for size in range(HOOK_SIZE, HOOK_MIN - 1, -1):
         font = ImageFont.truetype(font_path, size * S)
@@ -79,15 +84,24 @@ def hook(canvas, text, font_path):
         raise SystemExit(f"Title is too long for the template: {text}")
     x = (W * S - (r - l)) / 2 - l
     y = (H - EDGE) * S - SHADOW[1] * S - (b - t) - t
+    if centre:
+        y = (H * S - (b - t)) / 2 - t
+    if y_frac is not None:
+        y = H * S * y_frac - (b - t) / 2 - t
     d.text((x + SHADOW[0] * S, y + SHADOW[1] * S), text, font=font, fill=INK, stroke_width=HOOK_STROKE * S, stroke_fill=INK)
     d.text((x, y), text, font=font, fill=YELLOW, stroke_width=HOOK_STROKE * S, stroke_fill=INK)
 
 
 parser = argparse.ArgumentParser(description="Build a Toy Doctor long-video thumbnail.")
-parser.add_argument("--before", required=True)
-parser.add_argument("--after", required=True)
-parser.add_argument("--from", dest="state_from", required=True, help="One word for the arrival state")
-parser.add_argument("--to", dest="state_to", required=True, help="One word for the repaired state")
+parser.add_argument("--before")
+parser.add_argument("--after")
+parser.add_argument("--wip", help="Shorts: one full-frame photo instead of a before/after split")
+parser.add_argument("--wip-crop", type=crop_box, default=(0, 0, 1, 1))
+parser.add_argument("--hook-y", type=float, default=0.14,
+                    help="--wip: title centre as a fraction of the height. Keep the default so every "
+                         "Shorts thumbnail has its title in the same place.")
+parser.add_argument("--from", dest="state_from", help="One word for the arrival state")
+parser.add_argument("--to", dest="state_to", help="One word for the repaired state")
 parser.add_argument("--hook", required=True, help="Two or three short words for the repair")
 parser.add_argument("--before-crop", type=crop_box, default=(0, 0, 1, 1))
 parser.add_argument("--after-crop", type=crop_box, default=(0, 0, 1, 1))
@@ -95,17 +109,36 @@ parser.add_argument("--before-rotate", type=int, choices=(0, 90, 180, 270), defa
 parser.add_argument("--after-rotate", type=int, choices=(0, 90, 180, 270), default=0, help="Clockwise degrees")
 parser.add_argument("--badge-font", default=DEFAULT_BADGE_FONT)
 parser.add_argument("--hook-font", default=DEFAULT_HOOK_FONT)
+parser.add_argument("--vertical", action="store_true", help="1080x1920 Shorts layout")
 parser.add_argument("--out", required=True)
 args = parser.parse_args()
+if args.vertical:
+    W, H = 1080, 1920
+    BADGE_SIZE, HOOK_SIZE, HOOK_MIN, HOOK_MAX_W, EDGE = 80, 150, 80, 960, 60
 badge_font, hook_font = require_font(args.badge_font), require_font(args.hook_font)
 
 canvas = Image.new("RGBA", (W * S, H * S), WHITE + (255,))
-half = (W - DIVIDER) // 2
-canvas.paste(photo(args.before, args.before_crop, args.before_rotate, (half * S, H * S)), (0, 0))
-canvas.paste(photo(args.after, args.after_crop, args.after_rotate, ((W - half - DIVIDER) * S, H * S)), ((half + DIVIDER) * S, 0))
-badge(canvas, args.state_from.upper(), badge_font, INK, WHITE, WHITE, False)
-badge(canvas, args.state_to.upper(), badge_font, YELLOW, INK, INK, True)
-hook(canvas, args.hook.upper(), hook_font)
+if args.wip:
+    if not args.vertical:
+        raise SystemExit("--wip is for Shorts; add --vertical")
+    canvas.paste(photo(args.wip, args.wip_crop, 0, (W * S, H * S)), (0, 0))
+    hook(canvas, args.hook.upper(), hook_font, y_frac=args.hook_y)
+elif not (args.before and args.after and args.state_from and args.state_to):
+    raise SystemExit("--before, --after, --from and --to are required without --wip")
+elif args.vertical:
+    half = (H - DIVIDER) // 2
+    canvas.paste(photo(args.before, args.before_crop, args.before_rotate, (W * S, half * S)), (0, 0))
+    canvas.paste(photo(args.after, args.after_crop, args.after_rotate, (W * S, (H - half - DIVIDER) * S)), (0, (half + DIVIDER) * S))
+    badge(canvas, args.state_from.upper(), badge_font, INK, WHITE, WHITE, False)
+    badge(canvas, args.state_to.upper(), badge_font, YELLOW, INK, INK, True, top=half + DIVIDER + 90)
+    hook(canvas, args.hook.upper(), hook_font, centre=True)
+else:
+    half = (W - DIVIDER) // 2
+    canvas.paste(photo(args.before, args.before_crop, args.before_rotate, (half * S, H * S)), (0, 0))
+    canvas.paste(photo(args.after, args.after_crop, args.after_rotate, ((W - half - DIVIDER) * S, H * S)), ((half + DIVIDER) * S, 0))
+    badge(canvas, args.state_from.upper(), badge_font, INK, WHITE, WHITE, False)
+    badge(canvas, args.state_to.upper(), badge_font, YELLOW, INK, INK, True)
+    hook(canvas, args.hook.upper(), hook_font)
 
 final = canvas.convert("RGB").resize((W, H), Image.LANCZOS).filter(ImageFilter.UnsharpMask(1, 25, 2))
 os.makedirs(os.path.dirname(os.path.abspath(args.out)), exist_ok=True)

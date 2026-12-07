@@ -1,0 +1,519 @@
+{
+  "name": "big-ears",
+  "folder": "~/Downloads/toy repair/big ear",
+  "main": [
+    {
+      "photo": "DSC_0020",
+      "caption": "Big-Ears came in with his best friend, Noddy."
+    },
+    {
+      "photo": "DSC_0022",
+      "caption": "In Enid Blyton's stories, Big-Ears is the kind old friend who found Noddy in the woods."
+    },
+    {
+      "photo": "DSC_0021",
+      "caption": "This one was faded, chipped and stained all over."
+    },
+    {
+      "photo": "DSC_0030",
+      "caption": "There was mould on the bottom of his feet..."
+    },
+    {
+      "photo": "IMG_20261125_130216",
+      "caption": "...and something was rattling around inside him."
+    },
+    {
+      "clip": "IMG_6009",
+      "rotate": 90,
+      "speed": 1.5,
+      "caption": "So the base was cut open to find out."
+    },
+    {
+      "clip": "IMG_6010",
+      "rotate": 90,
+      "speed": 1.5,
+      "caption": "Inside was an old nail!",
+      "t": 10
+    },
+    {
+      "clip": "IMG_6011",
+      "rotate": 90,
+      "caption": "It had left rust behind, so that was cleaned out."
+    },
+    {
+      "clip": "IMG_6012",
+      "t": 12,
+      "speed": 1.5,
+      "caption": "Stains on his face are gently picked off."
+    },
+    {
+      "clip": "IMG_6013",
+      "t": 9,
+      "speed": 1.5,
+      "caption": "Then a scrub with soapy water before painting."
+    },
+    {
+      "clip": "IMG_6014",
+      "ss": 20,
+      "t": 12,
+      "speed": 2,
+      "caption": "Skin tone is mixed to match his face."
+    },
+    {
+      "clip": "IMG_6015",
+      "speed": 2,
+      "caption": "Dents on his face are touched up..."
+    },
+    {
+      "clip": "IMG_6016",
+      "ss": 40,
+      "t": 14,
+      "speed": 2,
+      "caption": "...and the black spots are covered."
+    },
+    {
+      "clip": "IMG_6017",
+      "ss": 24,
+      "t": 14,
+      "speed": 2,
+      "caption": "Thin washes of red bring back his colour, keeping his original face and texture."
+    },
+    {
+      "clip": "IMG_6018",
+      "speed": 1.5,
+      "caption": "More wash on his cheeks."
+    },
+    {
+      "clip": "IMG_6019",
+      "ss": 5,
+      "t": 14,
+      "speed": 2,
+      "caption": "His mouth gets a wash too."
+    },
+    {
+      "clip": "IMG_6021",
+      "ss": 5,
+      "t": 12,
+      "speed": 2,
+      "caption": "Stormsure, a flexible glue, for the rubber."
+    },
+    {
+      "clip": "IMG_6022",
+      "ss": 14,
+      "t": 10,
+      "speed": 1.5,
+      "caption": "It fixes a cut and a loose piece in his hair."
+    },
+    {
+      "clip": "IMG_6023",
+      "t": 14,
+      "speed": 2,
+      "caption": "The cut-out base is glued back in place..."
+    },
+    {
+      "clip": "IMG_6024",
+      "speed": 1.5,
+      "caption": "...and the base is closed up again.",
+      "t": 12
+    },
+    {
+      "clip": "IMG_6040",
+      "ss": 20,
+      "t": 14,
+      "speed": 2,
+      "caption": "Primer on his beard..."
+    },
+    {
+      "clip": "IMG_6041",
+      "ss": 15,
+      "t": 14,
+      "speed": 2,
+      "caption": "...and the hair on his forehead."
+    },
+    {
+      "clip": "IMG_6042",
+      "ss": 35,
+      "t": 10,
+      "speed": 1.5,
+      "caption": "Then his hat..."
+    },
+    {
+      "clip": "IMG_6043",
+      "ss": 10,
+      "t": 14,
+      "speed": 2,
+      "caption": "...his jacket..."
+    },
+    {
+      "clip": "IMG_6045",
+      "ss": 15,
+      "t": 14,
+      "speed": 2,
+      "caption": "...and his trousers."
+    },
+    {
+      "clip": "IMG_6046",
+      "ss": 118,
+      "t": 10,
+      "speed": 1.5,
+      "caption": "A second coat of primer covers everything."
+    },
+    {
+      "clip": "IMG_6048",
+      "ss": 25,
+      "t": 14,
+      "speed": 2,
+      "caption": "White for his beard."
+    },
+    {
+      "clip": "IMG_6049",
+      "ss": 50,
+      "t": 14,
+      "speed": 2,
+      "caption": "Working into every curl."
+    },
+    {
+      "clip": "IMG_6050",
+      "ss": 5,
+      "t": 12,
+      "speed": 2,
+      "caption": "His eyes are painted in."
+    },
+    {
+      "clip": "IMG_6051",
+      "t": 14,
+      "speed": 2,
+      "caption": "More white builds up the beard."
+    },
+    {
+      "clip": "IMG_6053",
+      "ss": 58,
+      "t": 14,
+      "speed": 2,
+      "caption": "Red for his hat."
+    },
+    {
+      "clip": "IMG_6054",
+      "ss": 45,
+      "t": 14,
+      "speed": 2,
+      "caption": "Carefully cutting in around his hair."
+    },
+    {
+      "clip": "IMG_6055",
+      "ss": 40,
+      "t": 14,
+      "speed": 2,
+      "caption": "Red for his shirt."
+    },
+    {
+      "clip": "IMG_6056",
+      "ss": 125,
+      "t": 10,
+      "speed": 1.5,
+      "caption": "Blue for his jacket."
+    },
+    {
+      "clip": "IMG_6057",
+      "ss": 140,
+      "t": 10,
+      "speed": 1.5,
+      "caption": "Then the rest of the jacket."
+    },
+    {
+      "clip": "IMG_6058",
+      "ss": 175,
+      "t": 10,
+      "speed": 1.5,
+      "caption": "Yellow for his trousers."
+    },
+    {
+      "clip": "IMG_6059",
+      "ss": 18,
+      "t": 12,
+      "speed": 2,
+      "caption": "A second coat on the trousers."
+    },
+    {
+      "clip": "IMG_6060",
+      "ss": 60,
+      "t": 10,
+      "speed": 1.5,
+      "caption": "More coats on the red."
+    },
+    {
+      "clip": "IMG_6062",
+      "ss": 45,
+      "t": 14,
+      "speed": 2,
+      "caption": "And more yellow, until the colour is even."
+    },
+    {
+      "clip": "IMG_6063",
+      "ss": 8,
+      "t": 14,
+      "speed": 2,
+      "caption": "White stripes on his shirt."
+    },
+    {
+      "clip": "IMG_6064",
+      "ss": 25,
+      "t": 14,
+      "speed": 2,
+      "caption": "Silver buckles on his shoes."
+    },
+    {
+      "clip": "IMG_6065",
+      "ss": 55,
+      "t": 14,
+      "speed": 2,
+      "caption": "Gold buttons on his jacket."
+    },
+    {
+      "clip": "IMG_6068",
+      "ss": 15,
+      "t": 12,
+      "speed": 2,
+      "caption": "Matt varnish for his face and hair..."
+    },
+    {
+      "clip": "IMG_6069",
+      "t": 14,
+      "speed": 2,
+      "caption": "...so his skin isn't shiny."
+    },
+    {
+      "clip": "IMG_6072",
+      "speed": 2,
+      "caption": "Satin varnish protects his clothes."
+    },
+    {
+      "photo": "IMG_6073",
+      "caption": "Drying overnight, next to Noddy."
+    },
+    {
+      "photo": "DSC_0008",
+      "caption": "And here he is, all done!"
+    },
+    {
+      "photo": "DSC_0009",
+      "caption": "Bright colours all the way round."
+    },
+    {
+      "photo": "DSC_0005",
+      "caption": "That cheeky grin is back."
+    },
+    {
+      "photo": "DSC_0010",
+      "dur": 5,
+      "caption": "Back together with Noddy, whose repair has its own video!"
+    },
+    {
+      "photo": "DSC_0013",
+      "dur": 5,
+      "caption": "Thanks for watching, and see you next time for the next repair!"
+    }
+  ],
+  "shorts": [
+    {
+      "slug": "nail-inside",
+      "shots": [
+        {
+          "photo": "DSC_0030",
+          "caption": "Mould under his feet, and something rattling inside..."
+        },
+        {
+          "photo": "IMG_20261125_130216",
+          "caption": "What could it be?",
+          "fit": false
+        },
+        {
+          "clip": "IMG_6009",
+          "speed": 1.7,
+          "caption": "Cutting open the base to look."
+        },
+        {
+          "clip": "IMG_6010",
+          "caption": "An old nail!",
+          "ss": 0,
+          "t": 5
+        },
+        {
+          "clip": "IMG_6011",
+          "speed": 1.2,
+          "caption": "It left rust behind, so that's cleaned out."
+        },
+        {
+          "clip": "IMG_6021",
+          "speed": 5.2,
+          "caption": "Flexible Stormsure glue for the rubber."
+        },
+        {
+          "clip": "IMG_6023",
+          "speed": 4.4,
+          "caption": "The base is glued back in..."
+        },
+        {
+          "clip": "IMG_6024",
+          "caption": "...and closed up again.",
+          "ss": 0,
+          "t": 6,
+          "focus": 0.3
+        },
+        {
+          "photo": "DSC_0008",
+          "dur": 5,
+          "caption": "Watch the full video for every step!"
+        }
+      ]
+    },
+    {
+      "slug": "full-repaint",
+      "shots": [
+        {
+          "photo": "DSC_0020",
+          "caption": "Faded, chipped and stained."
+        },
+        {
+          "clip": "IMG_6013",
+          "ss": 1,
+          "t": 5,
+          "speed": 1.5,
+          "focus": 0.45,
+          "caption": "Scrubbed clean first."
+        },
+        {
+          "clip": "IMG_6017",
+          "ss": 25,
+          "t": 7,
+          "speed": 2,
+          "focus": 0.5,
+          "caption": "Thin red washes keep his original face."
+        },
+        {
+          "clip": "IMG_6018",
+          "ss": 0,
+          "t": 4,
+          "speed": 1.5,
+          "caption": "More colour on his cheeks."
+        },
+        {
+          "clip": "IMG_6046",
+          "ss": 120,
+          "t": 5,
+          "speed": 1.5,
+          "focus": 0.45,
+          "caption": "Two coats of primer."
+        },
+        {
+          "clip": "IMG_6048",
+          "ss": 29,
+          "t": 7,
+          "speed": 2,
+          "focus": 0.38,
+          "caption": "White beard."
+        },
+        {
+          "clip": "IMG_6050",
+          "ss": 10,
+          "t": 6,
+          "speed": 2,
+          "focus": 0.4,
+          "caption": "Eyes."
+        },
+        {
+          "clip": "IMG_6053",
+          "ss": 61,
+          "t": 7,
+          "speed": 2,
+          "focus": 0.55,
+          "caption": "Red hat."
+        },
+        {
+          "clip": "IMG_6056",
+          "ss": 133,
+          "t": 5,
+          "speed": 1.5,
+          "focus": 0.4,
+          "caption": "Blue jacket."
+        },
+        {
+          "clip": "IMG_6059",
+          "ss": 20,
+          "t": 6,
+          "speed": 2,
+          "focus": 0.4,
+          "caption": "Yellow trousers."
+        },
+        {
+          "clip": "IMG_6063",
+          "ss": 11,
+          "t": 7,
+          "speed": 2,
+          "focus": 0.5,
+          "caption": "White stripes."
+        },
+        {
+          "clip": "IMG_6064",
+          "ss": 28,
+          "t": 7,
+          "speed": 2,
+          "focus": 0.45,
+          "caption": "Silver buckles."
+        },
+        {
+          "clip": "IMG_6065",
+          "ss": 60,
+          "t": 6,
+          "speed": 2,
+          "focus": 0.42,
+          "caption": "Gold buttons."
+        },
+        {
+          "clip": "IMG_6069",
+          "ss": 4,
+          "t": 7,
+          "speed": 2,
+          "focus": 0.25,
+          "caption": "Matt varnish on his face."
+        },
+        {
+          "clip": "IMG_6072",
+          "ss": 0,
+          "t": 6,
+          "speed": 2,
+          "caption": "Satin varnish on his clothes."
+        },
+        {
+          "photo": "IMG_6073",
+          "caption": "Drying next to Noddy."
+        },
+        {
+          "photo": "DSC_0008",
+          "dur": 5,
+          "caption": "Watch the full video for every step!"
+        }
+      ]
+    }
+  ],
+  "bgm": {
+    "main": {
+      "track": "/Users/devon/Downloads/toy repair/Musicas Para O Dia a Dia - Café e Leitura.mp3",
+      "start": 4134.5,
+      "length": 460.8,
+      "seed": 677513
+    },
+    "short-1": {
+      "track": "/Users/devon/Downloads/toy repair/Musicas Para O Dia a Dia - Café e Leitura.mp3",
+      "start": 3581.4,
+      "length": 55.6,
+      "seed": 661196
+    },
+    "short-2": {
+      "track": "/Users/devon/Downloads/toy repair/Musicas Para O Dia a Dia - Café e Leitura.mp3",
+      "start": 1287.53,
+      "length": 73.4,
+      "seed": 14451
+    }
+  }
+}

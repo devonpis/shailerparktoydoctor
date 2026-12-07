@@ -1,0 +1,542 @@
+{
+  "name": "noddy",
+  "folder": "~/Downloads/toy repair/noddy",
+  "main": [
+    {
+      "photo": "DSC_0026-before",
+      "caption": "This vintage rubber Noddy came in with his best friend, Big-Ears."
+    },
+    {
+      "photo": "~/Downloads/toy repair/big ear/DSC_0020.JPG",
+      "caption": "Noddy first appeared in Enid Blyton's books in 1949, as a little wooden toy found in the woods by Big-Ears."
+    },
+    {
+      "photo": "DSC_0027-before",
+      "caption": "Illustrator Harmsen van der Beek drew him in his famous long hat, with a bell on top."
+    },
+    {
+      "photo": "DSC_0028-before",
+      "caption": "This one was faded and stained, and his nose had broken off."
+    },
+    {
+      "photo": "DSC_0029-before",
+      "caption": "And the rubber around his shoes was cracked."
+    },
+    {
+      "clip": "IMG_5922",
+      "speed": 1.5,
+      "caption": "First, a closer look at the broken nose."
+    },
+    {
+      "clip": "IMG_5931",
+      "speed": 1.5,
+      "caption": "Stormsure is a flexible glue that bonds rubber."
+    },
+    {
+      "clip": "IMG_5923",
+      "speed": 8,
+      "caption": "Glue goes into the hole and onto the nose."
+    },
+    {
+      "clip": "IMG_5924",
+      "speed": 4,
+      "caption": "The nose is pressed back into place."
+    },
+    {
+      "clip": "IMG_5925",
+      "speed": 5,
+      "caption": "More glue fills the gaps around it."
+    },
+    {
+      "clip": "IMG_5926",
+      "speed": 1.5,
+      "caption": "Tape holds it in position while the glue sets."
+    },
+    {
+      "clip": "IMG_5927",
+      "speed": 2.5,
+      "caption": "Next, the cracks around his shoes."
+    },
+    {
+      "clip": "IMG_5928",
+      "speed": 4,
+      "caption": "Glue is worked deep into each crack."
+    },
+    {
+      "clip": "IMG_5929",
+      "speed": 3,
+      "caption": "Both shoes get the same treatment."
+    },
+    {
+      "clip": "IMG_5930",
+      "speed": 4,
+      "caption": "Every gap is filled."
+    },
+    {
+      "clip": "IMG_5940",
+      "speed": 3,
+      "caption": "Once dry, the extra glue is trimmed off..."
+    },
+    {
+      "clip": "IMG_5941",
+      "speed": 3,
+      "caption": "...until it sits flush with the surface."
+    },
+    {
+      "clip": "IMG_5942",
+      "caption": "Leather repair filler hides what's left of the cracks."
+    },
+    {
+      "clip": "IMG_5943",
+      "speed": 5,
+      "caption": "It's pressed into each crack..."
+    },
+    {
+      "clip": "IMG_5944",
+      "speed": 6,
+      "caption": "...and smoothed out with a cotton bud."
+    },
+    {
+      "clip": "IMG_5945",
+      "speed": 14,
+      "caption": "A fingertip gives the smoothest finish."
+    },
+    {
+      "clip": "IMG_5949",
+      "speed": 5,
+      "caption": "Before painting, he's scrubbed with soapy water."
+    },
+    {
+      "clip": "IMG_5951",
+      "speed": 4,
+      "caption": "Every bit of dirt and grease has to go."
+    },
+    {
+      "clip": "IMG_5953",
+      "speed": 1.5,
+      "caption": "Then he's dried off completely.",
+      "blur": [
+        [
+          0.0,
+          0.0,
+          0.6,
+          0.08
+        ]
+      ]
+    },
+    {
+      "photo": "IMG_5955",
+      "caption": "Grey surface primer, sprayed with an airbrush."
+    },
+    {
+      "clip": "IMG_5956",
+      "caption": "Primer gives the new paint something to grip."
+    },
+    {
+      "photo": "IMG_5960",
+      "caption": "The first coat of primer."
+    },
+    {
+      "clip": "IMG_5963",
+      "speed": 2.5,
+      "caption": "A second coat for full coverage."
+    },
+    {
+      "photo": "IMG_5964",
+      "caption": "Fully primed and ready for colour."
+    },
+    {
+      "photo": "IMG_5967",
+      "caption": "Skin tone goes on first."
+    },
+    {
+      "clip": "IMG_5968",
+      "speed": 5,
+      "caption": "Acrylic mixed with textile medium flexes with the rubber, and a brush works better here."
+    },
+    {
+      "clip": "IMG_5970",
+      "speed": 6,
+      "caption": "Then blue for his famous hat."
+    },
+    {
+      "clip": "IMG_5971",
+      "speed": 12,
+      "caption": "Carefully cutting in around his hair."
+    },
+    {
+      "clip": "IMG_5973",
+      "speed": 5,
+      "caption": "The same blue on his shorts.",
+      "rotate": 270
+    },
+    {
+      "clip": "IMG_5974",
+      "speed": 4,
+      "caption": "A second coat for even colour.",
+      "rotate": 270
+    },
+    {
+      "clip": "IMG_0059",
+      "speed": 8,
+      "caption": "Red paint is mixed with textile medium too.",
+      "rotate": 270
+    },
+    {
+      "clip": "IMG_0060",
+      "speed": 6,
+      "caption": "Red for his shirt...",
+      "rotate": 90
+    },
+    {
+      "clip": "IMG_0061",
+      "speed": 4.5,
+      "caption": "...and for his shoes.",
+      "rotate": 270
+    },
+    {
+      "clip": "IMG_5984",
+      "speed": 4.5,
+      "caption": "Yellow bows on his shoes."
+    },
+    {
+      "clip": "IMG_5986",
+      "speed": 8,
+      "caption": "Then his yellow scarf."
+    },
+    {
+      "clip": "IMG_5989",
+      "speed": 2,
+      "caption": "Building up the yellow, layer by layer."
+    },
+    {
+      "clip": "IMG_5990",
+      "speed": 14,
+      "caption": "Now the eyes, starting with white."
+    },
+    {
+      "clip": "IMG_5992",
+      "speed": 4,
+      "caption": "The pupils are drawn in pencil first..."
+    },
+    {
+      "clip": "IMG_5993",
+      "speed": 9,
+      "caption": "...then painted in black."
+    },
+    {
+      "clip": "IMG_5994",
+      "speed": 6,
+      "caption": "He's starting to look like himself again!"
+    },
+    {
+      "photo": "IMG_5995",
+      "caption": "Almost there! His face was too shiny, so it got a matt varnish."
+    },
+    {
+      "clip": "IMG_5999",
+      "speed": 3,
+      "caption": "Satin varnish, mixed with textile medium, protects the rest."
+    },
+    {
+      "clip": "IMG_6001",
+      "speed": 8,
+      "caption": "Varnish on his hair..."
+    },
+    {
+      "clip": "IMG_6002",
+      "speed": 3,
+      "caption": "...his hat..."
+    },
+    {
+      "clip": "IMG_6003",
+      "speed": 6,
+      "caption": "...and his clothes."
+    },
+    {
+      "photo": "IMG_6006",
+      "caption": "Then he's left to dry overnight."
+    },
+    {
+      "photo": "DSC_0001-after.JPG",
+      "caption": "And here he is, freshly painted!"
+    },
+    {
+      "photo": "DSC_0002-after",
+      "caption": "Bright colours all the way round."
+    },
+    {
+      "photo": "DSC_0001-after bell",
+      "caption": "His bell was missing, so he got a new vintage-style one."
+    },
+    {
+      "photo": "DSC_0002.JPG",
+      "dur": 5,
+      "caption": "Thanks for watching, and see you next time for the next repair!"
+    }
+  ],
+  "shorts": [
+    {
+      "slug": "fixing-cracked-rubber",
+      "shots": [
+        {
+          "photo": "DSC_0029-before",
+          "caption": "Cracked old rubber shoes"
+        },
+        {
+          "photo": "DSC_0028-before",
+          "caption": "And a broken nose"
+        },
+        {
+          "clip": "IMG_5931",
+          "speed": 4,
+          "caption": "Stormsure: flexible glue for rubber"
+        },
+        {
+          "clip": "IMG_5922",
+          "ss": 8,
+          "t": 7,
+          "speed": 2.3,
+          "focus": 0.6,
+          "caption": "The snapped-off nose"
+        },
+        {
+          "clip": "IMG_5923",
+          "speed": 24,
+          "focus": 0.5,
+          "caption": "Glue into the hole"
+        },
+        {
+          "clip": "IMG_5924",
+          "ss": 0,
+          "t": 7,
+          "speed": 2.3,
+          "focus": 0.47,
+          "caption": "Pressed back on"
+        },
+        {
+          "clip": "IMG_5924",
+          "ss": 18,
+          "t": 3,
+          "focus": 0.4,
+          "caption": "Back in place"
+        },
+        {
+          "clip": "IMG_5925",
+          "ss": 22,
+          "t": 14,
+          "speed": 4.7,
+          "focus": 0.52,
+          "caption": "Glue sealed around the edge"
+        },
+        {
+          "clip": "IMG_5926",
+          "ss": 3,
+          "t": 8,
+          "speed": 2.7,
+          "focus": 0.5,
+          "caption": "Taped while it sets"
+        },
+        {
+          "clip": "IMG_5927",
+          "ss": 0,
+          "t": 10,
+          "speed": 3.3,
+          "caption": "Now the shoe cracks",
+          "rotate": 270
+        },
+        {
+          "clip": "IMG_5928",
+          "speed": 8.4,
+          "caption": "Glue worked deep inside",
+          "rotate": 90
+        },
+        {
+          "clip": "IMG_5930",
+          "ss": 7,
+          "t": 13,
+          "speed": 4.3,
+          "caption": "Every gap filled",
+          "rotate": 90
+        },
+        {
+          "clip": "IMG_5940",
+          "ss": 0,
+          "t": 12,
+          "speed": 4,
+          "focus": 0.45,
+          "caption": "Excess trimmed once dry"
+        },
+        {
+          "clip": "IMG_5941",
+          "speed": 6.8,
+          "focus": 0.38,
+          "caption": "Cut flush with the surface"
+        },
+        {
+          "clip": "IMG_5942",
+          "ss": 1.5,
+          "t": 4.5,
+          "speed": 1.5,
+          "focus": 0.55,
+          "caption": "Then leather repair filler"
+        },
+        {
+          "clip": "IMG_5943",
+          "speed": 10,
+          "focus": 0.45,
+          "caption": "Pressed into the cracks"
+        },
+        {
+          "clip": "IMG_5944",
+          "speed": 13,
+          "caption": "Spread with a cotton bud",
+          "rotate": 90
+        },
+        {
+          "clip": "IMG_5945",
+          "ss": 28,
+          "t": 16,
+          "speed": 5.3,
+          "focus": 0.55,
+          "caption": "Smoothed with a fingertip"
+        },
+        {
+          "photo": "DSC_0001-after.JPG",
+          "caption": "Watch the full video for every step!"
+        }
+      ]
+    },
+    {
+      "slug": "painting-rubber",
+      "shots": [
+        {
+          "photo": "DSC_0026-before",
+          "caption": "Faded old rubber"
+        },
+        {
+          "clip": "IMG_5949",
+          "ss": 0,
+          "t": 15,
+          "speed": 5,
+          "caption": "Scrubbed clean first",
+          "rotate": 90
+        },
+        {
+          "clip": "IMG_5956",
+          "caption": "Primer, airbrushed on"
+        },
+        {
+          "clip": "IMG_5963",
+          "speed": 5,
+          "focus": 0.48,
+          "caption": "Two thin coats"
+        },
+        {
+          "photo": "IMG_5964",
+          "caption": "Fully primed"
+        },
+        {
+          "photo": "IMG_5967",
+          "caption": "Skin tone base coat"
+        },
+        {
+          "clip": "IMG_0059",
+          "speed": 18,
+          "caption": "Acrylic + textile medium"
+        },
+        {
+          "clip": "IMG_0060",
+          "speed": 14,
+          "caption": "Stays flexible on rubber"
+        },
+        {
+          "clip": "IMG_0061",
+          "speed": 10,
+          "caption": "Red shoes"
+        },
+        {
+          "clip": "IMG_5971",
+          "ss": 0,
+          "t": 40,
+          "speed": 13,
+          "focus": 0.45,
+          "caption": "Blue hat"
+        },
+        {
+          "clip": "IMG_5973",
+          "speed": 12,
+          "caption": "Blue shorts"
+        },
+        {
+          "clip": "IMG_5989",
+          "speed": 5,
+          "caption": "Yellow scarf"
+        },
+        {
+          "clip": "IMG_5993",
+          "ss": 0,
+          "t": 30,
+          "speed": 10,
+          "focus": 0.45,
+          "caption": "Painting the eyes"
+        },
+        {
+          "photo": "IMG_5995",
+          "caption": "Matt varnish on the face"
+        },
+        {
+          "clip": "IMG_5999",
+          "speed": 8,
+          "focus": 0.65,
+          "caption": "Satin varnish + textile medium"
+        },
+        {
+          "clip": "IMG_6001",
+          "ss": 0,
+          "t": 40,
+          "speed": 13,
+          "focus": 0.45,
+          "caption": "Varnish on every part"
+        },
+        {
+          "clip": "IMG_6004",
+          "speed": 5,
+          "caption": "Hung up to reach every spot",
+          "blur": [
+            [
+              0.84,
+              0.38,
+              1.0,
+              0.6
+            ]
+          ]
+        },
+        {
+          "photo": "DSC_0001-after bell",
+          "caption": "Watch the full video for every step!"
+        }
+      ]
+    }
+  ],
+  "bgm": {
+    "main": {
+      "track": "/Users/devon/Downloads/toy repair/Musicas Para O Dia a Dia - Café e Leitura.mp3",
+      "start": 2812.28,
+      "length": 371.5,
+      "seed": 703085
+    },
+    "short-1": {
+      "track": "/Users/devon/Downloads/toy repair/Musicas Para O Dia a Dia - Café e Leitura.mp3",
+      "start": 634.38,
+      "length": 63.7,
+      "seed": 495823
+    },
+    "short-2": {
+      "track": "/Users/devon/Downloads/toy repair/Musicas Para O Dia a Dia - Café e Leitura.mp3",
+      "start": 1962.28,
+      "length": 64.7,
+      "seed": 567611
+    }
+  }
+}
