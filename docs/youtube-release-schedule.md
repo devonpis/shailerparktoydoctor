@@ -55,8 +55,14 @@ When suggesting a slot, give the date, the day and the time, and say which relea
 | 2027-01-17 | Sun | 10:00 am | 0133 Vintage teddy bear | Main | [tjlnsjFd1O8](https://www.youtube.com/watch?v=tjlnsjFd1O8) |
 | 2027-01-17 | Sun | 6:30 pm | 0133 Vintage teddy bear | Short 1: too fragile to stitch | |
 | 2027-01-20 | Wed | 6:30 pm | 0133 Vintage teddy bear | Short 2: taken apart and rebuilt | |
+| 2027-01-24 | Sun | 10:00 am | Vintage Noddy | Main | [xakf7x5oev8](https://www.youtube.com/watch?v=xakf7x5oev8) |
+| 2027-01-24 | Sun | 6:30 pm | Vintage Noddy | Short 1: fixing cracked rubber | [EGK140lY50c](https://www.youtube.com/shorts/EGK140lY50c) |
+| 2027-01-27 | Wed | 6:30 pm | Vintage Noddy | Short 2: painting rubber | [RH_fKHgd9Yg](https://www.youtube.com/shorts/RH_fKHgd9Yg) |
+| 2027-01-31 | Sun | 10:00 am | Vintage Big-Ears | Main | [BjISevKI5G4](https://www.youtube.com/watch?v=BjISevKI5G4) |
+| 2027-01-31 | Sun | 6:30 pm | Vintage Big-Ears | Short 1: what was rattling inside? | [uMNcLt8Rs9I](https://www.youtube.com/shorts/uMNcLt8Rs9I) |
+| 2027-02-03 | Wed | 6:30 pm | Vintage Big-Ears | Short 2: full repaint | [3ramEanK4Tc](https://www.youtube.com/shorts/3ramEanK4Tc) |
 
-**Next free repair slot:** Sun 24 Jan 2027, 10:00 am, followed by Short 1 at 6:30 pm and Short 2 on Wed 27 Jan at 6:30 pm.
+**Next free repair slot:** Sun 7 Feb 2027, 10:00 am, followed by Short 1 at 6:30 pm and Short 2 on Wed 10 Feb at 6:30 pm.
 
 Short links are left blank where it is not recorded which link is which Short. Add them as they are confirmed.
 
