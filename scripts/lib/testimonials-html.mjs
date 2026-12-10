@@ -75,6 +75,7 @@ export const TESTIMONIALS_HTML_PATH = path.join(REPO_ROOT, 'testimonials.html');
 export const STANDALONE_REVIEWS_PATH = path.join(REPO_ROOT, 'data/testimonials-standalone.json');
 
 const MAPS_LISTING_URL = 'https://maps.app.goo.gl/Yx6zSEhhyDuv6geB8';
+const GOOGLE_WRITE_REVIEW_URL = 'https://g.page/r/CU1JsTuKJR-rEBM/review';
 
 function readJson(filePath) {
   if (!fs.existsSync(filePath)) return null;
@@ -191,6 +192,10 @@ ${headerBlock}
         <a href="${MAPS_LISTING_URL}" rel="noopener noreferrer" target="_blank"
           ><strong>Read all reviews on Google Maps →</strong></a
         >
+      </p>
+      <p>
+        Had a repair with us? We would love to hear how your toy is doing.<br />
+        <a href="${GOOGLE_WRITE_REVIEW_URL}" rel="noopener noreferrer" target="_blank"><strong>Leave a Google review →</strong></a>
       </p>
 
       <div class="testimonials-reviews">
