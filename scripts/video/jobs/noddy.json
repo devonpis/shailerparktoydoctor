@@ -1,6 +1,7 @@
 {
   "name": "noddy",
   "folder": "~/Downloads/toy repair/noddy",
+  "photo_zoom": "none",
   "main": [
     {
       "photo": "DSC_0026-before",

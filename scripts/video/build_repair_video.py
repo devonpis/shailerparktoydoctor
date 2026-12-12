@@ -13,11 +13,17 @@ Usage:
   python3 -I scripts/video/build_repair_video.py noddy shorts --only 1
   python3 -I scripts/video/build_repair_video.py noddy sheet main      # one frame per shot
 
+Job fields (besides folder, main, shorts, music):
+  photo_zoom     "in" (default), "out" or "none": a very subtle centred zoom on every
+                 photo slide, the same direction for the whole video
+  zoom_amount    how far the zoom goes over one slide (default 0.04 = 4%)
+
 Shot fields:
   photo / clip   file name or unique prefix in the job folder (e.g. "IMG_5922")
   caption        one sentence ("" or missing = no caption)
   dur            photo seconds (default: reading time, at least 3.5)
-  zoom           photo: "none" (default, static and centred), "in" or "out"
+  zoom           photo: "none" keeps this one slide still; otherwise it follows the
+                 job's "photo_zoom" (one direction per video, never mixed)
   ss, t          clip: source start and length in seconds (default whole clip)
   speed          clip speed-up; lowered automatically so the caption can be read
   rotate         clip: 0, 90, 180 or 270 clockwise
@@ -143,6 +149,27 @@ def photo_comp(src, out, W, H, fit=None):
     bg.save(out, quality=95)
 
 
+def zoom_frames(comp, out, W, H, D, direction, amount):
+    """Centred zoom on a W x H photo: scale 1 -> 1+amount ("in") or back ("out"),
+    at a constant speed, written losslessly enough to re-encode later."""
+    im = Image.open(comp).convert("RGB")
+    n = max(1, round(D * FPS))
+    p = subprocess.Popen([FFMPEG, "-nostdin", "-v", "error", "-y", "-f", "rawvideo",
+                          "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "pipe:0",
+                          "-c:v", "libx264", "-preset", "veryfast", "-crf", "12",
+                          "-pix_fmt", "yuv420p", out], stdin=subprocess.PIPE)
+    for k in range(n):
+        f = k / max(1, n - 1)
+        z = 1 + amount * (f if direction == "in" else 1 - f)
+        bw, bh = W / z, H / z
+        x0, y0 = (W - bw) / 2, (H - bh) / 2
+        p.stdin.write(im.transform((W, H), Image.EXTENT, (x0, y0, x0 + bw, y0 + bh),
+                                   Image.BICUBIC).tobytes())
+    p.stdin.close()
+    if p.wait():
+        raise SystemExit("ffmpeg failed while writing zoom frames")
+
+
 # ---------- shots ----------
 
 def frame_filter(w, h, W, H, shot, vertical):
@@ -176,17 +203,22 @@ def render_shot(job, shot, i, W, H, vertical, tmp, crf, preset):
         src = find(folder, shot["photo"])
         D = max(shot.get("dur", 0), read_time(cap), 3.5)
         comp = os.path.join(tmp, f"p{i:03d}.jpg")
-        zoom = shot.get("zoom", "none")  # static and centred unless a shot asks for "in"/"out"
-        Z = 1.0 if zoom == "none" else 1.1
-        photo_comp(src, comp, round(W * Z / 2) * 2, round(H * Z / 2) * 2, fit=shot.get("fit"))
-        inputs += ["-loop", "1", "-framerate", str(FPS), "-t", f"{D:.3f}", "-i", comp]
+        direction = job.get("photo_zoom", "in")
+        if direction not in ("in", "out", "none"):
+            raise SystemExit(f'photo_zoom must be "in", "out" or "none", not {direction!r}')
+        zoom = shot.get("zoom", direction)
+        if zoom not in ("none", direction):
+            raise SystemExit(f"shot {i}: zoom {zoom!r} differs from the video's photo_zoom "
+                             f"{direction!r}; keep one direction per video")
+        photo_comp(src, comp, W, H, fit=shot.get("fit"))
         if zoom == "none":
-            chain = f"[0:v]scale={W}:{H},setsar=1,format=yuv420p[v0]"
+            inputs += ["-loop", "1", "-framerate", str(FPS), "-t", f"{D:.3f}", "-i", comp]
         else:
-            p = f"(t/{D:.3f})"
-            z = f"(1+0.08*{p})" if zoom == "in" else f"(1.08-0.08*{p})"
-            chain = (f"[0:v]scale=w='trunc({W}*{z}/2)*2':h=-2:eval=frame,"
-                     f"crop={W}:{H},setsar=1,format=yuv420p[v0]")
+            # Rendered frame by frame with sub-pixel sampling so a slow zoom doesn't judder.
+            raw = os.path.join(tmp, f"z{i:03d}.mp4")
+            zoom_frames(comp, raw, W, H, D, zoom, job.get("zoom_amount", 0.04))
+            inputs += ["-i", raw]
+        chain = f"[0:v]scale={W}:{H},setsar=1,format=yuv420p[v0]"
         info = {"src": os.path.basename(src)}
     else:
         src = find(folder, shot["clip"])
