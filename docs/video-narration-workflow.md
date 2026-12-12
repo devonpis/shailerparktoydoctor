@@ -43,7 +43,7 @@ The job folder holds only the raw material and the renders:
 ```
 toy repair/<this repair>/
   IMG_* / VID_*                       # phone photos and clips
-  *.mp3                               # background music the owner adds
+  *.mp3                               # (optional) music for this job only
   narrative*.m4a                      # voiceover, only if the owner records one
   export/
     <name>-main-preview.mp4           # 960x540 review copy (+ .index.json per-shot times)
@@ -89,7 +89,7 @@ ffmpeg and ffprobe live in `~/.local/bin`. Always pass **`-nostdin`** in loops, 
 
 **Outro:** the last caption is "Thanks for watching, and see you next time for the next repair!"
 
-**Music:** use the track the owner adds. If none is added, use the default café track, `Downloads/toy repair/Musicas Para O Dia a Dia - Café e Leitura.mp3` (about 2 hours), and say so. Take a random segment of it with `python3 -I scripts/pick-bgm-segment.py --length <video seconds + 5>`. Each Short gets its own pick. The builder does this itself and saves the pick under `bgm` in the job file, so re-renders keep the same music; delete that entry for new music. The music runs under the whole video with a short fade in and a 3.5-second fade out. Put the owner's track in the job as `"music"` (a file name in the job folder works). When it is shorter than the video, the builder loops it from the top with 3-second crossfades; otherwise it takes a random segment as above. Loudness: about −16 LUFS for the main video, −14 LUFS for Shorts, with a limiter.
+**Music:** the owner keeps all background music in `Downloads/toy repair/bgm/`. Use the track the owner names. If none is named, use the default café track, `Downloads/toy repair/bgm/Musicas Para O Dia a Dia - Café e Leitura.mp3` (about 2 hours), and say so. Take a random segment of it with `python3 -I scripts/pick-bgm-segment.py --length <video seconds + 5>`. Each Short gets its own pick. The builder does this itself and saves the pick under `bgm` in the job file, so re-renders keep the same music; delete that entry for new music. The music runs under the whole video with a short fade in and a 3.5-second fade out. Put the owner's track in the job as `"music"`: a bare file name is looked up in the job folder, then in the `bgm` folder. When it is shorter than the video, the builder loops it from the top with 3-second crossfades; otherwise it takes a random segment as above. Loudness: about −16 LUFS for the main video, −14 LUFS for Shorts, with a limiter.
 
 **Cuts:** times refer to the **current** picture. After each change, later times move. Keep a per-shot index (`index.json`) so feedback like "the slide at 1:37" maps to a shot.
 

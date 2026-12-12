@@ -522,19 +522,19 @@
   ],
   "bgm": {
     "main": {
-      "track": "/Users/devon/Downloads/toy repair/Musicas Para O Dia a Dia - Café e Leitura.mp3",
+      "track": "/Users/devon/Downloads/toy repair/bgm/Musicas Para O Dia a Dia - Café e Leitura.mp3",
       "start": 2812.28,
       "length": 371.5,
       "seed": 703085
     },
     "short-1": {
-      "track": "/Users/devon/Downloads/toy repair/Musicas Para O Dia a Dia - Café e Leitura.mp3",
+      "track": "/Users/devon/Downloads/toy repair/bgm/Musicas Para O Dia a Dia - Café e Leitura.mp3",
       "start": 634.38,
       "length": 63.7,
       "seed": 495823
     },
     "short-2": {
-      "track": "/Users/devon/Downloads/toy repair/Musicas Para O Dia a Dia - Café e Leitura.mp3",
+      "track": "/Users/devon/Downloads/toy repair/bgm/Musicas Para O Dia a Dia - Café e Leitura.mp3",
       "start": 1962.28,
       "length": 64.7,
       "seed": 567611

@@ -563,13 +563,13 @@
   ],
   "bgm": {
     "main": {
-      "track": "/Users/devon/Downloads/toy repair/antique doll/Media Right Productions - Jazz In Paris.mp3",
+      "track": "/Users/devon/Downloads/toy repair/bgm/Media Right Productions - Jazz In Paris.mp3",
       "start": 0,
       "length": 367.9500333333333,
       "loop": true
     },
     "short-1": {
-      "track": "/Users/devon/Downloads/toy repair/antique doll/Media Right Productions - Jazz In Paris.mp3",
+      "track": "/Users/devon/Downloads/toy repair/bgm/Media Right Productions - Jazz In Paris.mp3",
       "start": 17.74,
       "length": 62.5,
       "seed": 291898

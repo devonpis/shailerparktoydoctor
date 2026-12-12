@@ -20,7 +20,7 @@ import re
 import subprocess
 
 DEFAULT_TRACK = os.path.expanduser(
-    "~/Downloads/toy repair/Musicas Para O Dia a Dia - Café e Leitura.mp3"
+    "~/Downloads/toy repair/bgm/Musicas Para O Dia a Dia - Café e Leitura.mp3"
 )
 FFMPEG = os.path.expanduser("~/.local/bin/ffmpeg")
 FFPROBE = os.path.expanduser("~/.local/bin/ffprobe")

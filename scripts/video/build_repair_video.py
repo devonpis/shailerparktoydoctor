@@ -375,12 +375,17 @@ def render_shot(job, shot, i, W, H, vertical, tmp, crf, preset):
 
 # ---------- music ----------
 
+BGM_DIR = os.path.expanduser("~/Downloads/toy repair/bgm")  # the owner's music library
+
 def bgm_pick(job, job_path, key, length):
     picks = job.setdefault("bgm", {})
     p = picks.get(key)
     track = os.path.expanduser(job["music"]) if job.get("music") else None
     if track and not os.path.isabs(track):
-        track = find(os.path.expanduser(job["folder"]), track)
+        # A bare file name: the job folder first, then the shared bgm folder.
+        folder = os.path.expanduser(job["folder"])
+        track = os.path.join(BGM_DIR, track) if not os.path.exists(os.path.join(folder, track)) \
+            and os.path.exists(os.path.join(BGM_DIR, track)) else find(folder, track)
     if track and (not p or p["track"] != track or p["length"] < length) \
             and probe_duration(track) < length + 15:
         # Track shorter than the video: loop it from the top with crossfades.
