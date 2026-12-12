@@ -1,0 +1,579 @@
+{
+  "name": "antique-doll",
+  "folder": "~/Downloads/toy repair/antique doll",
+  "photo_zoom": "in",
+  "main": [
+    {
+      "photo": "IMG_20260227_112829",
+      "caption": "This antique doll came in a bundle, her arms and legs apart and held on with old masking tape.",
+      "blur": [
+        [
+          0.92,
+          0.03,
+          1.0,
+          0.23
+        ]
+      ]
+    },
+    {
+      "photo": "IMG_20260802_203447",
+      "caption": "Over the years, the tape had gone brittle and sticky."
+    },
+    {
+      "photo": "IMG_20260803_101209",
+      "caption": "Only her head was intact. Inside, the string that holds her arms on through the torso had gone loose."
+    },
+    {
+      "photo": "IMG_20261205_155338",
+      "caption": "Her marks say Made in Italy and BREV LAMP: she was most likely made by LAMP of Pavia, Italy, around the 1960s."
+    },
+    {
+      "clip": "IMG_5807",
+      "ss": 4,
+      "t": 8,
+      "speed": 1.5,
+      "caption": "First, the old masking tape is peeled from inside the torso, around the leg socket."
+    },
+    {
+      "clip": "IMG_5811",
+      "ss": 1,
+      "t": 9,
+      "speed": 1.5,
+      "caption": "Loose pieces came away in my hands."
+    },
+    {
+      "clip": "IMG_5812",
+      "ss": 0,
+      "t": 8,
+      "speed": 1.5,
+      "caption": "With some of the tape off, these pieces came away from the torso."
+    },
+    {
+      "clip": "IMG_5739",
+      "ss": 0,
+      "t": 10,
+      "speed": 1.5,
+      "caption": "The old masking tape comes off the thigh too.",
+      "rotate": 90
+    },
+    {
+      "clip": "IMG_5738",
+      "ss": 14,
+      "t": 10,
+      "speed": 1.5,
+      "caption": "The tape left sticky glue behind, so it was wiped away bit by bit.",
+      "rotate": 90
+    },
+    {
+      "clip": "IMG_5814",
+      "ss": 0,
+      "t": 8,
+      "speed": 1.5,
+      "caption": "Re-Solv-It, a citrus oil cleaner, softens the old tape glue..."
+    },
+    {
+      "clip": "IMG_5815",
+      "ss": 2,
+      "t": 8,
+      "speed": 1.5,
+      "caption": "...so it wipes off cleanly."
+    },
+    {
+      "clip": "IMG_5813",
+      "ss": 2,
+      "t": 8,
+      "speed": 1.5,
+      "caption": "The cracks were cleaned out too."
+    },
+    {
+      "clip": "IMG_5740",
+      "ss": 38,
+      "t": 10,
+      "speed": 1.5,
+      "caption": "Old hot glue, a temporary fix on the thigh, came off too, with pieces that were barely hanging on.",
+      "rotate": 90
+    },
+    {
+      "clip": "IMG_5759",
+      "ss": 2,
+      "t": 8,
+      "speed": 2,
+      "caption": "JB Weld PlasticBonder, a two-part glue for plastic, is mixed up.",
+      "rotate": 90
+    },
+    {
+      "clip": "IMG_5762",
+      "ss": 2,
+      "t": 10,
+      "speed": 1.5,
+      "caption": "Inside the thigh, wooden sticks are glued across the gap as a bridge.",
+      "rotate": 90
+    },
+    {
+      "clip": "IMG_5763",
+      "ss": 24,
+      "t": 12,
+      "speed": 2,
+      "caption": "They span the hole where the plastic is missing.",
+      "rotate": 90
+    },
+    {
+      "clip": "IMG_5768",
+      "ss": 28,
+      "t": 12,
+      "speed": 2,
+      "caption": "Fibreglass mesh goes over the sticks.",
+      "rotate": 90
+    },
+    {
+      "clip": "IMG_5769",
+      "ss": 8,
+      "t": 12,
+      "speed": 2,
+      "caption": "More glue locks the mesh in place.",
+      "rotate": 90
+    },
+    {
+      "clip": "IMG_5771",
+      "ss": 20,
+      "t": 12,
+      "speed": 2,
+      "caption": "This builds a strong support inside for the broken pieces to sit on.",
+      "rotate": 90
+    },
+    {
+      "photo": "IMG_20261007_220839",
+      "caption": "This spot holds the hook for the stringing and takes the most strain, so mesh strengthens it."
+    },
+    {
+      "photo": "IMG_20261007_220918",
+      "caption": "These shards and the hook piece broke off the thigh. Old plastic loses its softeners, turns brittle and shatters.",
+      "rotate": 270,
+      "focus_y": 0.2
+    },
+    {
+      "clip": "IMG_5772",
+      "ss": 2,
+      "t": 10,
+      "speed": 1.5,
+      "caption": "Both feet have holes at the back. Glue seals the first one...",
+      "rotate": 90
+    },
+    {
+      "clip": "IMG_5773",
+      "ss": 60,
+      "t": 14,
+      "speed": 2,
+      "caption": "...and the other foot gets mesh and glue too.",
+      "rotate": 90
+    },
+    {
+      "clip": "IMG_5786",
+      "ss": 10,
+      "t": 12,
+      "speed": 2,
+      "caption": "Then the broken hook piece is glued back onto the thigh.",
+      "rotate": 90
+    },
+    {
+      "clip": "IMG_5787",
+      "ss": 2,
+      "t": 12,
+      "speed": 2,
+      "caption": "Piece by piece, the hook area comes back together.",
+      "rotate": 90
+    },
+    {
+      "clip": "IMG_5816",
+      "ss": 2,
+      "t": 10,
+      "speed": 2,
+      "caption": "Masking tape holds a crack on the front of the torso in shape...",
+      "rotate": 90
+    },
+    {
+      "clip": "IMG_5817",
+      "ss": 15,
+      "t": 12,
+      "speed": 2,
+      "caption": "...while glue goes in from the inside.",
+      "rotate": 90
+    },
+    {
+      "clip": "IMG_5820",
+      "ss": 10,
+      "t": 12,
+      "speed": 2,
+      "caption": "Smaller cracks around the arm socket get glue to strengthen them.",
+      "rotate": 90
+    },
+    {
+      "clip": "IMG_5828",
+      "ss": 0,
+      "t": 10,
+      "speed": 1.5,
+      "caption": "A clear plastic sheet goes inside the leg socket as extra support.",
+      "rotate": 90
+    },
+    {
+      "clip": "IMG_5829",
+      "ss": 2,
+      "t": 10,
+      "speed": 1.5,
+      "caption": "Glue runs along the socket rim.",
+      "rotate": 90
+    },
+    {
+      "clip": "IMG_5831",
+      "ss": 2,
+      "t": 8,
+      "speed": 1,
+      "caption": "Binder clips hold everything tight while it cures.",
+      "rotate": 90
+    },
+    {
+      "clip": "IMG_5832",
+      "ss": 2,
+      "t": 12,
+      "speed": 2,
+      "caption": "Every crack inside gets glue too.",
+      "rotate": 90
+    },
+    {
+      "clip": "IMG_5834",
+      "ss": 1,
+      "t": 10,
+      "speed": 1.5,
+      "caption": "The broken rim is built back up.",
+      "rotate": 90
+    },
+    {
+      "clip": "IMG_5835",
+      "ss": 3,
+      "t": 8,
+      "speed": 1.5,
+      "caption": "The broken pieces go back onto the rim, clipped while the glue sets.",
+      "rotate": 90
+    },
+    {
+      "clip": "IMG_5839",
+      "ss": 0,
+      "t": 10,
+      "speed": 1.5,
+      "caption": "Once cured, the extra glue is filed back."
+    },
+    {
+      "clip": "IMG_5840",
+      "ss": 2,
+      "t": 8,
+      "speed": 1.5,
+      "caption": "A small power drill smooths it further."
+    },
+    {
+      "clip": "IMG_5849",
+      "ss": 0,
+      "t": 8,
+      "speed": 1.5,
+      "caption": "Milliput, a two-part epoxy putty, is kneaded until the colour is even.",
+      "rotate": 270
+    },
+    {
+      "clip": "IMG_5850",
+      "ss": 3,
+      "t": 12,
+      "speed": 2,
+      "caption": "It's pressed into the gaps...",
+      "rotate": 90
+    },
+    {
+      "clip": "IMG_5851",
+      "ss": 2,
+      "t": 10,
+      "speed": 1.5,
+      "caption": "...and smoothed with a wet finger.",
+      "rotate": 90
+    },
+    {
+      "clip": "IMG_5852",
+      "ss": 2,
+      "t": 10,
+      "speed": 1.5,
+      "caption": "The leg joint gets filled too.",
+      "rotate": 90
+    },
+    {
+      "clip": "IMG_5860",
+      "ss": 0,
+      "t": 10,
+      "speed": 1.5,
+      "caption": "When it's hard, the power drill sands the filler flush."
+    },
+    {
+      "clip": "IMG_5862",
+      "ss": 2,
+      "t": 8,
+      "speed": 1.5,
+      "caption": "A sanding stick follows the curves.",
+      "rotate": 270
+    },
+    {
+      "clip": "IMG_5864",
+      "ss": 3,
+      "t": 8,
+      "speed": 1.5,
+      "caption": "Then the torso."
+    },
+    {
+      "clip": "IMG_5866",
+      "ss": 2,
+      "t": 9,
+      "speed": 1.5,
+      "caption": "Fine details are sanded by hand."
+    },
+    {
+      "clip": "IMG_5867",
+      "ss": 0,
+      "t": 10,
+      "speed": 1.5,
+      "caption": "Then the dust is wiped off."
+    },
+    {
+      "clip": "IMG_5868",
+      "ss": 0,
+      "t": 10,
+      "speed": 1.5,
+      "caption": "Mr. White Putty fills the fine cracks that are left."
+    },
+    {
+      "clip": "IMG_5870",
+      "ss": 2,
+      "t": 10,
+      "speed": 1.5,
+      "caption": "The thigh and its hook get Milliput as well.",
+      "blur": [
+        [
+          0.6,
+          0.55,
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "clip": "IMG_5873",
+      "ss": 1,
+      "t": 9,
+      "speed": 1.5,
+      "caption": "Then a brush-on primer goes on the thigh's hook, sanded smooth...",
+      "rotate": 270
+    },
+    {
+      "clip": "IMG_5863",
+      "ss": 3,
+      "t": 8,
+      "speed": 1.5,
+      "caption": "...and over the repairs on her feet."
+    },
+    {
+      "clip": "IMG_5876",
+      "ss": 1,
+      "t": 12,
+      "speed": 1.5,
+      "caption": "The skin colour is mixed to match her and airbrushed on.",
+      "rotate": 270
+    },
+    {
+      "clip": "IMG_5878",
+      "ss": 0,
+      "t": 10,
+      "speed": 1,
+      "caption": "Last comes Mr. Super Clear semi-gloss..."
+    },
+    {
+      "clip": "IMG_5881",
+      "ss": 0,
+      "t": 8,
+      "speed": 1,
+      "caption": "...to match the soft sheen of her original plastic."
+    },
+    {
+      "clip": "IMG_5881",
+      "ss": 10,
+      "t": 10,
+      "speed": 1,
+      "caption": "The cracks have disappeared."
+    },
+    {
+      "photo": "IMG_5880",
+      "caption": "Left to dry in the fresh air."
+    },
+    {
+      "photo": "IMG_20261205_135131",
+      "caption": "Then her arms and legs are strung back onto her body."
+    },
+    {
+      "photo": "IMG_20261205_152911",
+      "caption": "Back in one piece!"
+    },
+    {
+      "photo": "IMG_20261205_152939",
+      "caption": "Her legs move freely again..."
+    },
+    {
+      "photo": "IMG_20261205_153005",
+      "caption": "...and so do her arms."
+    },
+    {
+      "photo": "DSC_0003",
+      "caption": "Thanks for watching, and see you next time for the next repair!",
+      "dur": 5
+    }
+  ],
+  "shorts": [
+    {
+      "slug": "summary",
+      "shots": [
+        {
+          "photo": "IMG_20260227_112829",
+          "caption": "This antique Italian doll had shattered.",
+          "fit": false,
+          "focus": 0.6
+        },
+        {
+          "clip": "IMG_5739",
+          "ss": 0,
+          "t": 4.5,
+          "speed": 1.5,
+          "caption": "Off comes the old tape."
+        },
+        {
+          "clip": "IMG_5814",
+          "ss": 0,
+          "t": 4.5,
+          "speed": 1.5,
+          "caption": "Citrus cleaner lifts the sticky glue.",
+          "focus": 0.45
+        },
+        {
+          "clip": "IMG_5762",
+          "ss": 2,
+          "t": 4.5,
+          "speed": 1.5,
+          "caption": "Wooden sticks bridge the gap inside..."
+        },
+        {
+          "clip": "IMG_5768",
+          "ss": 28,
+          "t": 6,
+          "speed": 2,
+          "caption": "...under fibreglass mesh and glue."
+        },
+        {
+          "clip": "IMG_5773",
+          "ss": 60,
+          "t": 6,
+          "speed": 2,
+          "caption": "The feet get mesh too."
+        },
+        {
+          "clip": "IMG_5786",
+          "ss": 10,
+          "t": 6,
+          "speed": 2,
+          "caption": "The broken pieces go back on."
+        },
+        {
+          "clip": "IMG_5817",
+          "ss": 15,
+          "t": 6,
+          "speed": 2,
+          "caption": "Tape outside, glue from inside."
+        },
+        {
+          "clip": "IMG_5831",
+          "ss": 2,
+          "t": 3,
+          "speed": 1,
+          "caption": "Clamped while it cures."
+        },
+        {
+          "clip": "IMG_5839",
+          "ss": 0,
+          "t": 4.5,
+          "speed": 1.5,
+          "caption": "Extra glue filed back."
+        },
+        {
+          "clip": "IMG_5851",
+          "ss": 2,
+          "t": 4.5,
+          "speed": 1.5,
+          "caption": "Milliput fills every gap..."
+        },
+        {
+          "clip": "IMG_5860",
+          "ss": 0,
+          "t": 4.5,
+          "speed": 1.5,
+          "caption": "...and is sanded flush.",
+          "focus": 0.45
+        },
+        {
+          "clip": "IMG_5868",
+          "ss": 0,
+          "t": 4.5,
+          "speed": 1.5,
+          "caption": "Fine putty for hairline cracks.",
+          "focus": 0.4
+        },
+        {
+          "clip": "IMG_5876",
+          "ss": 1,
+          "t": 4.5,
+          "speed": 1.5,
+          "caption": "Skin colour matched and airbrushed."
+        },
+        {
+          "clip": "IMG_5878",
+          "ss": 0,
+          "t": 3.5,
+          "speed": 1,
+          "caption": "A semi-gloss clear coat...",
+          "focus": 0.65
+        },
+        {
+          "clip": "IMG_5881",
+          "ss": 10,
+          "t": 3.5,
+          "speed": 1,
+          "caption": "...and the cracks are gone.",
+          "focus": 0.5
+        },
+        {
+          "photo": "IMG_20261205_135131",
+          "caption": "Strung back together.",
+          "dur": 3
+        },
+        {
+          "photo": "IMG_20261205_152911",
+          "caption": "Watch the full video for every step!"
+        }
+      ]
+    }
+  ],
+  "bgm": {
+    "main": {
+      "track": "/Users/devon/Downloads/toy repair/antique doll/Media Right Productions - Jazz In Paris.mp3",
+      "start": 0,
+      "length": 367.9500333333333,
+      "loop": true
+    },
+    "short-1": {
+      "track": "/Users/devon/Downloads/toy repair/antique doll/Media Right Productions - Jazz In Paris.mp3",
+      "start": 17.74,
+      "length": 62.5,
+      "seed": 291898
+    }
+  },
+  "music": "Media Right Productions - Jazz In Paris.mp3"
+}

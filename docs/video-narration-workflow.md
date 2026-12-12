@@ -73,6 +73,8 @@ ffmpeg and ffprobe live in `~/.local/bin`. Always pass **`-nostdin`** in loops, 
 
 **Captions, not voiceover, by default.** One descriptive sentence per shot, in a black rounded box at about 60% opacity, with white Arial Rounded Bold text. The box is bottom centre, at most two lines, and fades in and out with its shot. Don't use step titles unless the owner asks. If the owner records a voiceover instead, place each line on its picture and keep the voice clearly louder than the music.
 
+**Voiceover recorded over the preview** (first done 2026-12-12 for the antique doll): the reader watches the preview slowed down (for example 0.5×) and reads each caption as it appears, so line *n* starts a second or so after `shot start × slowdown` in the recording. Transcribe it with faster-whisper (the `base` model is cached; `python3 -I`, `word_timestamps=True`) and find each line's exact start and end from the waveform's silences, since Whisper's word times drift at line edges. Put the pieces on each shot as `"vo": [[start, end], ...]` and set `"voiceover"` in the job. Split a line into pieces to drop false starts and repeats ("Lying, mesh lines…" → "mesh lines…"), and leave out noises and off-script talk. Re-transcribe each cut piece to check nothing is clipped. The builder lengthens each shot to fit its line (photos stay up longer; clips lose their speed-up, run on past `t`, slow to 0.5×, and only then hold the last frame), levels the voice to the video's loudness and ducks the music under it. Keep the captions as written: they double as subtitles when the reader's words differ a little.
+
 **Photos:** **centred, with a very subtle centre zoom** (about 4% over the slide; the owner allowed this on 2026-12-12, replacing the fully static rule of 2026-12-05). Use **one zoom direction for the whole video**: every photo zooms in, or every photo zooms out, set once with `"photo_zoom"` in the job file (default `"in"`). Never change direction within a slide, and don't mix directions between slides; a single slide can stay still with `"zoom": "none"`. No panning. When the photo already has the video's orientation (landscape in the main video, portrait in a Short) it is cropped to fill the screen from the centre; only when the orientation differs is it shown whole over a blurred, darkened copy. Set `"fit": true` on a shot only if the centre crop would cut off something important. This applies to Shorts too. Each one stays on screen for at least the time it takes to read the caption (about 16 characters per second, plus a second).
 
 **Clips:**
@@ -87,18 +89,13 @@ ffmpeg and ffprobe live in `~/.local/bin`. Always pass **`-nostdin`** in loops, 
 
 **Outro:** the last caption is "Thanks for watching, and see you next time for the next repair!"
 
-**Music:** use the track the owner adds. If none is added, use the default café track, `Downloads/toy repair/Musicas Para O Dia a Dia - Café e Leitura.mp3` (about 2 hours), and say so. Take a random segment of it with `python3 -I scripts/pick-bgm-segment.py --length <video seconds + 5>`. Each Short gets its own pick. The builder does this itself and saves the pick under `bgm` in the job file, so re-renders keep the same music; delete that entry for new music. The music runs under the whole video with a short fade in and a 3.5-second fade out. Loop it with crossfades only when it is shorter than the video. Loudness: about −16 LUFS for the main video, −14 LUFS for Shorts, with a limiter.
+**Music:** use the track the owner adds. If none is added, use the default café track, `Downloads/toy repair/Musicas Para O Dia a Dia - Café e Leitura.mp3` (about 2 hours), and say so. Take a random segment of it with `python3 -I scripts/pick-bgm-segment.py --length <video seconds + 5>`. Each Short gets its own pick. The builder does this itself and saves the pick under `bgm` in the job file, so re-renders keep the same music; delete that entry for new music. The music runs under the whole video with a short fade in and a 3.5-second fade out. Put the owner's track in the job as `"music"` (a file name in the job folder works). When it is shorter than the video, the builder loops it from the top with 3-second crossfades; otherwise it takes a random segment as above. Loudness: about −16 LUFS for the main video, −14 LUFS for Shorts, with a limiter.
 
 **Cuts:** times refer to the **current** picture. After each change, later times move. Keep a per-shot index (`index.json`) so feedback like "the slide at 1:37" maps to a shot.
 
 ## 3. Shorts
 
-Propose **two or three**, each with its own angle. For example:
-- **Explainer** (30 to 45 seconds): the cause and the fix, ending on the demo.
-- **Fast montage** (15 to 25 seconds): very short captions like "Taken apart", "Restuffed", "Good as new".
-- **Single wow moment:** the one surprising step.
-
-Build them all, then drop any that don't make sense on their own. The owner may keep only some.
+**One summary Short by default** (owner, 2026-12-12): under 60 seconds, the whole repair in short steps from the broken toy to the finished one, ending on the finished toy with the CTA that sends viewers to the long video. No voiceover in Shorts, even when the main video has one. Make themed Shorts (one technique, one wow moment, a demo) only when the owner asks for them.
 
 - **Frame:** 1080×1920 at 30 fps. Crop each landscape clip to the subject with a per-shot horizontal focus. Show whole landscape photos ("fit") over a blurred fill.
 - **Captions:** the same black rounded box, larger text, centred at about y = 1400, which is clear of the Shorts interface.
@@ -109,7 +106,7 @@ Build them all, then drop any that don't make sense on their own. The owner may 
 - **Avoid landscape slides** (a landscape photo or clip shown whole over a blurred fill) unless there is no other way to show the step. Drop the shot or use a portrait/cropped one instead.
 - **No separate end slide.** End on the finished toy, with "Watch the full video for every step!" as that slide's caption, and set the main video as the Short's related video.
 
-Check each Short with a contact sheet showing one frame per shot. Look for subjects cropped out of frame or shots that are too zoomed in.
+Check the Short with a contact sheet showing one frame per shot. Look for subjects cropped out of frame or shots that are too zoomed in.
 
 ## 4. Thumbnail
 

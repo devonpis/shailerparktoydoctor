@@ -54,10 +54,12 @@ New videos follow the pattern above. Add each one here once the owner schedules 
 | 2027-01-23 | Sat | 6:30 pm | Vintage Big-Ears | Short 1: what was rattling inside? | [uMNcLt8Rs9I](https://www.youtube.com/shorts/uMNcLt8Rs9I) |
 | 2027-01-26 | Tue | 6:30 pm | Vintage Big-Ears | Short 2: full repaint | [3ramEanK4Tc](https://www.youtube.com/shorts/3ramEanK4Tc) |
 | 2027-01-29 | Fri | 6:30 pm | Vintage Noddy | Short 2: painting rubber | [RH_fKHgd9Yg](https://www.youtube.com/shorts/RH_fKHgd9Yg) |
+| 2027-02-01 | Mon | 6:30 pm | Antique Italian doll (LAMP) | Main | [0YqLQyCObDA](https://www.youtube.com/watch?v=0YqLQyCObDA) |
+| 2027-02-04 | Thu | 6:30 pm | Antique Italian doll (LAMP) | Short: summary | [4v3Jl53bIdQ](https://www.youtube.com/shorts/4v3Jl53bIdQ) |
 
-**Latest item in the Studio queue (2026-12-11):** Fri 29 Jan 2027, 6:30 pm.
+**Latest item in the Studio queue (2026-12-12):** Thu 4 Feb 2027, 6:30 pm.
 
-**Next free slot:** Mon 1 Feb 2027, 6:30 pm, then Thu 4 Feb and Sun 7 Feb at 6:30 pm.
+**Next free slot:** Sun 7 Feb 2027, 6:30 pm, then Wed 10 Feb and Sat 13 Feb at 6:30 pm.
 
 Short links are left blank where it is not recorded which link is which Short. Add them as they are confirmed.
 
