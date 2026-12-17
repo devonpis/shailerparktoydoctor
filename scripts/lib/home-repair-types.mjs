@@ -17,7 +17,8 @@ const DOCTORS = {
   paintjob: { name: 'Dr. Hobby', emoji: '🖌️' },
 };
 
-/** Display order; each repair type lists the doctors it needs and an owner-chosen example. */
+/** Display order; each repair type lists the doctors it needs and an owner-chosen example
+ * (optional `label` overrides the example's link text). */
 export const REPAIR_TYPES = [
   { type: 'Tears, holes and split seams', doctors: ['needlework'], example: '0078' },
   { type: 'Deep clean and restuff', doctors: ['needlework'], example: '0084' },
@@ -36,6 +37,7 @@ export const REPAIR_TYPES = [
   { type: 'Action figure parts and joints', doctors: ['mechanical'], example: '0002' },
   { type: 'Remade parts with paint finish', doctors: ['mechanical', 'paintjob'], example: '0121' },
   { type: 'Paint matching and missing details', doctors: ['paintjob'], example: '0088' },
+  { type: 'Vintage doll/figure restoration', doctors: ['mechanical', 'paintjob'], example: '0149', label: 'Vintage Italian' },
   { type: 'Model kit and miniature painting', doctors: ['paintjob'], example: '0134' },
 ];
 
@@ -65,7 +67,7 @@ function doctorBadges(skills) {
 
 export function buildRepairTypesHtml(projects) {
   const byId = new Map(projects.map((p) => [p.id, p]));
-  const rows = REPAIR_TYPES.map(({ type, doctors, example }) => {
+  const rows = REPAIR_TYPES.map(({ type, doctors, example, label }) => {
     const project = byId.get(example);
     if (!project) throw new Error(`Example project ${example} for "${type}" is not in the published index`);
     const missing = doctors.filter((d) => !(project.skills || []).includes(d));
@@ -73,7 +75,7 @@ export function buildRepairTypesHtml(projects) {
     return `          <tr>
             <th scope="row">${escapeHtml(type)}</th>
             <td><div class="repair-types__doctors">${doctorBadges(doctors)}</div></td>
-            <td><a href="${escapeHtml(project.url)}">${escapeHtml(shortTitle(project))}</a></td>
+            <td><a href="${escapeHtml(project.url)}">${escapeHtml(label || shortTitle(project))}</a></td>
           </tr>`;
   }).join('\n');
   return `${START}
