@@ -8,9 +8,9 @@ All times are **Brisbane time (AEST, UTC+10, no daylight saving)**.
 
 ## Pattern
 
-Set by the owner on 2026-12-09: **one video every 3 days at 6:30 pm**, whether it is a main video or a Short.
+Set by the owner on 2026-12-09: **one video every 3 days**, whether it is a main video or a Short. **Release time is 6:00 pm** for anything scheduled from 2026-12-17 on (owner); videos already queued in Studio keep their 6:30 pm times.
 
-- Example: 24 Dec 6:30 pm, then 27 Dec 6:30 pm, then 30 Dec 6:30 pm.
+- Example: 7 Feb 6:00 pm, then 10 Feb 6:00 pm, then 13 Feb 6:00 pm.
 - A repair's main video goes first and its Shorts take the following slots, in order (Short 1, Short 2, ...).
 - A single video with no Shorts takes one slot like any other.
 - Never two releases on the same day.
@@ -41,6 +41,7 @@ New videos follow the pattern above. Add each one here once the owner schedules 
 | 2026-12-15 | Tue | 6:30 pm | Gemmy snow woman | Main | [_I28JexJ-d0](https://www.youtube.com/watch?v=_I28JexJ-d0) |
 | 2026-12-18 | Fri | 6:30 pm | Gemmy snow woman | Short 1: a new brain | [sdRMwVc0_EA](https://www.youtube.com/shorts/sdRMwVc0_EA) |
 | 2026-12-21 | Mon | 6:30 pm | 0140 LEGO Duplo train | Main | [P22jywR7EgQ](https://www.youtube.com/watch?v=P22jywR7EgQ) |
+| 2026-12-22 | Tue | 6:00 pm | SD EX-Standard Sinanju (custom paint) | Short: part 1, primer and base colours | [cR_cIpjl5_U](https://www.youtube.com/shorts/cR_cIpjl5_U) |
 | 2026-12-24 | Thu | 6:30 pm | 0140 LEGO Duplo train | Short: not a simple fix | [92Ti7onxl9M](https://www.youtube.com/shorts/92Ti7onxl9M) |
 | 2026-12-27 | Sun | 6:30 pm | Big brown bear | Main | [8dnzJpr16KM](https://www.youtube.com/watch?v=8dnzJpr16KM) |
 | 2026-12-30 | Wed | 6:30 pm | Big brown bear | Short: why iron inside a bear | [szQXrUrOTc0](https://www.youtube.com/shorts/szQXrUrOTc0) |
@@ -59,7 +60,7 @@ New videos follow the pattern above. Add each one here once the owner schedules 
 
 **Latest item in the Studio queue (2026-12-12):** Thu 4 Feb 2027, 6:30 pm.
 
-**Next free slot:** Sun 7 Feb 2027, 6:30 pm, then Wed 10 Feb and Sat 13 Feb at 6:30 pm.
+**Next free slot:** Sun 7 Feb 2027, 6:00 pm, then Wed 10 Feb and Sat 13 Feb at 6:00 pm.
 
 Short links are left blank where it is not recorded which link is which Short. Add them as they are confirmed.
 
@@ -67,6 +68,7 @@ Short links are left blank where it is not recorded which link is which Short. A
 
 - On 2026-12-09 the owner moved every queued video in Studio to the 3-day, 6:30 pm pattern (table above copied from Studio that day). Releases up to 6 Dec 2026 kept the old weekly pattern.
 - Removed from the queue on 2026-12-09: Elmo Short 2 (bath day to working), Jellycat Short 2 (dog bite to good as new) and vintage teddy bear Short 2 (taken apart and rebuilt).
+- On 2026-12-17 the owner scheduled the SD Sinanju part 1 Short for Tue 22 Dec 2026, 6:00 pm, an extra release between the 3-day slots (no other video moves), and moved new releases to 6:00 pm.
 - On 2026-12-11 the owner removed Gemmy snow woman Short 2 (cracked gears, UicHZ9yCw1A), and every later video moved 3 days earlier.
 - Noddy Short 2 (painting rubber) was first set for 1 Jan 2027, off the pattern and before its main video; the owner moved it to the end of the queue on 2026-12-09 (now Fri 29 Jan 2027).
 - The two Kiddie Katch-A-Bus Shorts that are already public went out at about 12:00 am Brisbane, not 6:30 pm. The dates are right, so the YouTube Studio time zone setting may be wrong. Check it before the next scheduled release.

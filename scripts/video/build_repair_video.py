@@ -23,6 +23,8 @@ Job fields (besides folder, main, shorts, music):
 
 Shot fields:
   photo / clip   file name or unique prefix in the job folder (e.g. "IMG_5922")
+  montage        list of clip/photo shots played as quick hard cuts under this shot's
+                 one caption (a "dur" on each photo piece, "t"/"speed" on each clip)
   split          before/after slide, the 0:00 hook of every video and Short:
                  {"before": ..., "after": ..., "before_crop": [x0, y0, x1, y1],
                  "after_crop": [...]}. Each picture is a photo name or "CLIP@seconds"
@@ -42,6 +44,8 @@ Shot fields:
                  frame's orientation, blurred fill only when it doesn't.
   focus          crop centre as a fraction: x for cover crops (default 0.5)
   focus_y        crop centre y fraction (default 0.5)
+  crop           photo: [x0, y0, x1, y1] fractions to zoom into first (e.g. one paint
+                 bottle); then cropped to the frame as usual
   blur           list of [x0, y0, x1, y1] boxes (fractions of the output frame) to blur,
                  e.g. computer screens; check frames across the whole shot
   vo             list of [start, end] seconds in the job's voiceover file, played one
@@ -83,10 +87,17 @@ def run(cmd):
 
 def probe(path):
     out = run([FFPROBE, "-v", "error", "-select_streams", "v:0", "-show_entries",
-               "stream=width,height:format=duration", "-of", "json", path]).stdout
+               "stream=width,height:stream_side_data=rotation:format=duration",
+               "-of", "json", path]).stdout
     j = json.loads(out)
     s = j["streams"][0]
-    return s["width"], s["height"], float(j["format"]["duration"])
+    w, h = s["width"], s["height"]
+    # Phones store some clips sideways with a rotation flag; ffmpeg turns them
+    # upright when decoding, so report the upright size (or the crop gets stretched).
+    rot = next((abs(int(d.get("rotation", 0))) for d in s.get("side_data_list", [])), 0)
+    if rot % 180 == 90:
+        w, h = h, w
+    return w, h, float(j["format"]["duration"])
 
 
 def find(folder, name):
@@ -161,12 +172,17 @@ def caption_png(text, out, W, vertical):
 
 # ---------- photos ----------
 
-def photo_comp(src, out, W, H, fit=None, focus=0.5, focus_y=0.5, rotate=0):
+def photo_comp(src, out, W, H, fit=None, focus=0.5, focus_y=0.5, rotate=0, crop=None):
     """Photo cropped to fill (centred) when its orientation matches the frame,
-    otherwise shown whole over a blurred, darkened copy. `fit` forces either."""
+    otherwise shown whole over a blurred, darkened copy. `fit` forces either.
+    `crop` [x0, y0, x1, y1] (fractions, after rotating) zooms into part of it first."""
     im = ImageOps.exif_transpose(Image.open(src)).convert("RGB")
     if rotate:
         im = im.rotate(-rotate, expand=True)  # clockwise, like clips
+    if crop:
+        x0, y0, x1, y1 = crop
+        im = im.crop((round(x0 * im.width), round(y0 * im.height),
+                      round(x1 * im.width), round(y1 * im.height)))
     if fit is None:
         fit = (im.width >= im.height) != (W >= H)
     im.thumbnail((W * 2, H * 2))
@@ -293,11 +309,35 @@ def frame_filter(w, h, W, H, shot, vertical):
 def render_shot(job, shot, i, W, H, vertical, tmp, crf, preset):
     folder = os.path.expanduser(job["folder"])
     cap = shot.get("caption", "")
-    out = os.path.join(tmp, f"s{i:03d}.mp4")
+    tag = f"{i:03d}" if isinstance(i, int) else i
+    out = os.path.join(tmp, f"s{tag}.mp4")
     inputs, chain = [], ""
-    if "photo" in shot or "split" in shot:
+    if "montage" in shot:
+        # Quick hard cuts under one caption: each piece is a clip or photo shot
+        # of its own (no caption), joined, then captioned as one shot.
+        parts, D = [], 0.0
+        for k, sub in enumerate(shot["montage"]):
+            path, d, _ = render_shot(job, {**sub, "caption": "", "piece": True}, f"{tag}m{k:02d}",
+                                     W, H, vertical, tmp, crf, preset)
+            parts.append(path)
+            D += d
+        if cap and D < read_time(cap) - 0.05:
+            print(f"  warning: shot {i}: caption needs {read_time(cap):.1f}s, montage is {D:.1f}s")
+        lst = os.path.join(tmp, f"m{tag}.txt")
+        with open(lst, "w") as f:
+            f.writelines(f"file '{p}'\n" for p in parts)
+        joined = os.path.join(tmp, f"m{tag}.mp4")
+        run([FFMPEG, "-nostdin", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst,
+             "-c", "copy", joined])
+        inputs += ["-i", joined]
+        chain = "[0:v]setsar=1,format=yuv420p[v0]"
+        info = {"src": f"montage of {len(parts)}: " + ", ".join(
+            str(m.get("clip", m.get("photo")))[:8] for m in shot["montage"])}
+    elif "photo" in shot or "split" in shot:
         D = max(shot.get("dur", 0), read_time(cap), 3.5, vo_need(shot))
-        comp = os.path.join(tmp, f"p{i:03d}.jpg")
+        if shot.get("piece"):
+            D = shot.get("dur", 1.5)  # a photo inside a montage: as long as asked
+        comp = os.path.join(tmp, f"p{tag}.jpg")
         direction = job.get("photo_zoom", "in")
         if direction not in ("in", "out", "none"):
             raise SystemExit(f'photo_zoom must be "in", "out" or "none", not {direction!r}')
@@ -312,12 +352,12 @@ def render_shot(job, shot, i, W, H, vertical, tmp, crf, preset):
             src = find(folder, shot["photo"])
             photo_comp(src, comp, W, H, fit=shot.get("fit"),
                        focus=shot.get("focus", 0.5), focus_y=shot.get("focus_y", 0.5),
-                       rotate=shot.get("rotate", 0))
+                       rotate=shot.get("rotate", 0), crop=shot.get("crop"))
         if zoom == "none":
             inputs += ["-loop", "1", "-framerate", str(FPS), "-t", f"{D:.3f}", "-i", comp]
         else:
             # Rendered frame by frame with sub-pixel sampling so a slow zoom doesn't judder.
-            raw = os.path.join(tmp, f"z{i:03d}.mp4")
+            raw = os.path.join(tmp, f"z{tag}.mp4")
             zoom_frames(comp, raw, W, H, D, zoom, job.get("zoom_amount", 0.04))
             inputs += ["-i", raw]
         chain = f"[0:v]scale={W}:{H},setsar=1,format=yuv420p[v0]"
@@ -355,7 +395,7 @@ def render_shot(job, shot, i, W, H, vertical, tmp, crf, preset):
                   f"boxblur={r}:3[bz{n}];[bb{n}][bz{n}]overlay={bx}:{by}[vb{n}]")
         last = f"[vb{n}]"
     if cap:
-        png = os.path.join(tmp, f"c{i:03d}.png")
+        png = os.path.join(tmp, f"c{tag}.png")
         bw, bh = caption_png(cap, png, W, vertical)
         y = round(1400 * H / 1920 - bh / 2) if vertical else H - bh - round(60 * H / 1080)
         inputs += ["-loop", "1", "-framerate", str(FPS), "-t", f"{D:.3f}", "-i", png]

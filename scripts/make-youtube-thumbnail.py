@@ -26,6 +26,9 @@ W, H, S = 1280, 720, 2
 HERE = os.path.dirname(os.path.abspath(__file__))
 DEFAULT_BADGE_FONT = os.path.join(HERE, "fonts", "Bangers-Regular.ttf")
 DEFAULT_HOOK_FONT = os.path.join(HERE, "fonts", "LuckiestGuy-Regular.ttf")
+# Title lines with Chinese/Japanese characters (e.g. a kit's kanji name) use the
+# heaviest macOS Japanese system font, since the comic fonts have no CJK glyphs.
+CJK_HOOK_FONT = "/System/Library/Fonts/ヒラギノ角ゴシック W9.ttc"
 INK, WHITE, YELLOW = (22, 20, 38), (255, 255, 255), (255, 217, 26)
 SHADOW = (9, 12)
 DIVIDER = 5
@@ -73,23 +76,66 @@ def badge(canvas, text, font_path, fill, ink, border, right, top=0):
     canvas.alpha_composite(layer, (x, max(0, (top + EDGE) * S - margin)))
 
 
+def is_cjk(ch):
+    return "\u3040" <= ch <= "\u9fff"
+
+
+def runs(line):
+    """Split a line into runs of CJK and non-CJK text (spaces stay with their run)."""
+    out = []
+    for ch in line:
+        kind = out[-1][0] if ch == " " and out else is_cjk(ch)
+        if out and out[-1][0] == kind:
+            out[-1][1] += ch
+        else:
+            out.append([kind, ch])
+    return out
+
+
+def layout(d, line, latin, kanji):
+    """Runs on a shared baseline: [(text, font, x)], plus the line's box (l, t, r, b)."""
+    pieces, x, box = [], 0, None
+    for kind, text in runs(line):
+        font = kanji if kind else latin
+        l, t, r, b = d.textbbox((x, 0), text, font=font, anchor="ls", stroke_width=HOOK_STROKE * S)
+        box = (l, t, r, b) if box is None else (min(box[0], l), min(box[1], t), max(box[2], r), max(box[3], b))
+        pieces.append((text, font, x))
+        x += d.textlength(text, font=font)
+    return pieces, box
+
+
 def hook(canvas, text, font_path, centre=False, y_frac=None):
+    """The title in yellow with an ink outline and shadow. "|" starts a new line;
+    Chinese/Japanese characters use CJK_HOOK_FONT, on the same baseline."""
     d = ImageDraw.Draw(canvas)
+    lines = [l.strip() for l in text.split("|")]
     for size in range(HOOK_SIZE, HOOK_MIN - 1, -1):
-        font = ImageFont.truetype(font_path, size * S)
-        l, t, r, b = d.textbbox((0, 0), text, font=font, stroke_width=HOOK_STROKE * S)
-        if r - l <= HOOK_MAX_W * S:
+        latin = ImageFont.truetype(font_path, size * S)
+        kanji = ImageFont.truetype(CJK_HOOK_FONT, round(size * 0.9) * S)
+        laid = [layout(d, l, latin, kanji) for l in lines]
+        if max(b[2] - b[0] for _, b in laid) <= HOOK_MAX_W * S:
             break
     else:
         raise SystemExit(f"Title is too long for the template: {text}")
-    x = (W * S - (r - l)) / 2 - l
-    y = (H - EDGE) * S - SHADOW[1] * S - (b - t) - t
+    heights = [b[3] - b[1] for _, b in laid]
+    gap = round(max(heights) * 0.12)
+    block = sum(heights) + gap * (len(lines) - 1)
+    y0 = (H - EDGE) * S - SHADOW[1] * S - block
     if centre:
-        y = (H * S - (b - t)) / 2 - t
+        y0 = (H * S - block) / 2
     if y_frac is not None:
-        y = H * S * y_frac - (b - t) / 2 - t
-    d.text((x + SHADOW[0] * S, y + SHADOW[1] * S), text, font=font, fill=INK, stroke_width=HOOK_STROKE * S, stroke_fill=INK)
-    d.text((x, y), text, font=font, fill=YELLOW, stroke_width=HOOK_STROKE * S, stroke_fill=INK)
+        y0 = H * S * y_frac - block / 2
+    if len(lines) > 1 and y_frac is not None:
+        y0 = max(y0, EDGE * S)              # keep a tall block on the canvas
+    y = y0
+    for pieces, (l, t, r, b) in laid:
+        dx = (W * S - (r - l)) / 2 - l
+        base = y - t                          # baseline so the line's top lands on y
+        for colour, off in ((INK, SHADOW), (YELLOW, (0, 0))):
+            for text_, font, x in pieces:
+                d.text((dx + x + off[0] * S, base + off[1] * S), text_, font=font, fill=colour,
+                       anchor="ls", stroke_width=HOOK_STROKE * S, stroke_fill=INK)
+        y += b - t + gap
 
 
 parser = argparse.ArgumentParser(description="Build a Toy Doctor long-video thumbnail.")
@@ -102,7 +148,7 @@ parser.add_argument("--hook-y", type=float, default=0.14,
                          "Shorts thumbnail has its title in the same place.")
 parser.add_argument("--from", dest="state_from", help="One word for the arrival state")
 parser.add_argument("--to", dest="state_to", help="One word for the repaired state")
-parser.add_argument("--hook", required=True, help="Two or three short words for the repair")
+parser.add_argument("--hook", required=True, help='Two or three short words for the repair; "|" starts a new line')
 parser.add_argument("--before-crop", type=crop_box, default=(0, 0, 1, 1))
 parser.add_argument("--after-crop", type=crop_box, default=(0, 0, 1, 1))
 parser.add_argument("--before-rotate", type=int, choices=(0, 90, 180, 270), default=0, help="Clockwise degrees")

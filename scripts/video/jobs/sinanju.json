@@ -1,0 +1,844 @@
+{
+  "name": "sinanju",
+  "folder": "~/Downloads/toy repair/sinanju",
+  "photo_zoom": "in",
+  "main": [],
+  "shorts": [
+    {
+      "slug": "priming-base-colours",
+      "shots": [
+        {
+          "caption": "Primer and base colours: SD Sinanju, part 1",
+          "montage": [
+            {
+              "clip": "IMG_6118",
+              "ss": 0.8,
+              "t": 4.8,
+              "speed": 1.2,
+              "focus": 0.5
+            }
+          ]
+        },
+        {
+          "caption": "Minimal build: no seams, just hand-brushed acrylics.",
+          "montage": [
+            {
+              "clip": "IMG_6119",
+              "ss": 1.5,
+              "t": 7.5,
+              "speed": 1.5,
+              "focus": 0.48
+            }
+          ]
+        },
+        {
+          "caption": "Vallejo primer, thinned with airbrush thinner.",
+          "montage": [
+            {
+              "photo": "IMG_6120",
+              "dur": 2.8,
+              "focus": 0.5,
+              "fit": false,
+              "crop": [
+                0.35,
+                0.1,
+                0.65,
+                0.81
+              ]
+            },
+            {
+              "clip": "IMG_6121",
+              "ss": 21.5,
+              "t": 2.34,
+              "speed": 1.0,
+              "focus": 0.49
+            },
+            {
+              "clip": "IMG_6122",
+              "ss": 29.25,
+              "t": 1.17,
+              "speed": 1.0,
+              "focus": 0.38
+            }
+          ]
+        },
+        {
+          "caption": "Only the parts getting colour are primed.",
+          "montage": [
+            {
+              "clip": "IMG_6123",
+              "ss": 6.75,
+              "t": 1.25,
+              "speed": 1.25,
+              "focus": 0.36
+            },
+            {
+              "clip": "IMG_6124",
+              "ss": 26.25,
+              "t": 1.25,
+              "speed": 1.25,
+              "focus": 0.44
+            },
+            {
+              "clip": "IMG_6125",
+              "ss": 27.75,
+              "t": 2.0,
+              "speed": 1.25,
+              "focus": 0.41
+            },
+            {
+              "clip": "IMG_6128",
+              "ss": 19.25,
+              "t": 1.25,
+              "speed": 1.25,
+              "focus": 0.31
+            },
+            {
+              "clip": "IMG_6129",
+              "ss": 6.25,
+              "t": 1.25,
+              "speed": 1.25,
+              "focus": 0.3
+            },
+            {
+              "clip": "IMG_6130",
+              "ss": 13.33,
+              "t": 1.25,
+              "speed": 1.25,
+              "focus": 0.31
+            },
+            {
+              "clip": "IMG_6131",
+              "ss": 1.25,
+              "t": 1.25,
+              "speed": 1.25,
+              "focus": 0.41
+            },
+            {
+              "clip": "IMG_6132",
+              "ss": 9.75,
+              "t": 1.25,
+              "speed": 1.25,
+              "focus": 0.34
+            },
+            {
+              "clip": "IMG_6133",
+              "ss": 25.75,
+              "t": 1.25,
+              "speed": 1.25,
+              "focus": 0.36
+            }
+          ]
+        },
+        {
+          "caption": "Spills lift off with a toothpick once dry.",
+          "montage": [
+            {
+              "clip": "IMG_6134",
+              "ss": 18.25,
+              "t": 2.6,
+              "speed": 1.0,
+              "focus": 0.3
+            },
+            {
+              "clip": "IMG_6137",
+              "ss": 26.0,
+              "t": 1.25,
+              "speed": 1.25,
+              "focus": 0.48
+            },
+            {
+              "clip": "IMG_6138",
+              "ss": 14.5,
+              "t": 1.25,
+              "speed": 1.25,
+              "focus": 0.38
+            },
+            {
+              "clip": "IMG_6139",
+              "ss": 42.75,
+              "t": 1.25,
+              "speed": 1.25,
+              "focus": 0.38
+            },
+            {
+              "clip": "IMG_6140",
+              "ss": 2.5,
+              "t": 1.25,
+              "speed": 1.25,
+              "focus": 0.5
+            },
+            {
+              "clip": "IMG_6141",
+              "ss": 10.5,
+              "t": 1.25,
+              "speed": 1.25,
+              "focus": 0.36
+            },
+            {
+              "clip": "IMG_6142",
+              "ss": 32.5,
+              "t": 1.25,
+              "speed": 1.25,
+              "focus": 0.34
+            }
+          ]
+        },
+        {
+          "caption": "White primer for the parts that will be white.",
+          "montage": [
+            {
+              "photo": "IMG_6143",
+              "dur": 2.8,
+              "focus": 0.5,
+              "fit": false,
+              "crop": [
+                0.19,
+                0.1,
+                0.47,
+                0.76
+              ]
+            },
+            {
+              "clip": "IMG_6144",
+              "ss": 5.5,
+              "t": 2.08,
+              "speed": 1.0,
+              "focus": 0.46
+            }
+          ]
+        },
+        {
+          "caption": "",
+          "montage": [
+            {
+              "clip": "IMG_6145",
+              "ss": 14.5,
+              "t": 2.0,
+              "speed": 1.25,
+              "focus": 0.41
+            },
+            {
+              "clip": "IMG_6146",
+              "ss": 7.25,
+              "t": 1.25,
+              "speed": 1.25,
+              "focus": 0.45
+            },
+            {
+              "clip": "IMG_6149",
+              "ss": 5.5,
+              "t": 2.0,
+              "speed": 1.25,
+              "focus": 0.51
+            },
+            {
+              "clip": "IMG_6151",
+              "ss": 1.5,
+              "t": 1.25,
+              "speed": 1.25,
+              "focus": 0.48
+            },
+            {
+              "clip": "IMG_6152",
+              "ss": 0.25,
+              "t": 1.25,
+              "speed": 1.25,
+              "focus": 0.46
+            },
+            {
+              "clip": "IMG_6153",
+              "ss": 7.5,
+              "t": 1.25,
+              "speed": 1.25,
+              "focus": 0.48
+            },
+            {
+              "clip": "IMG_6155",
+              "ss": 2.75,
+              "t": 1.25,
+              "speed": 1.25,
+              "focus": 0.42
+            },
+            {
+              "clip": "IMG_6157",
+              "ss": 26.0,
+              "t": 1.25,
+              "speed": 1.25,
+              "focus": 0.51
+            },
+            {
+              "clip": "IMG_6158",
+              "ss": 4.25,
+              "t": 2.0,
+              "speed": 1.25,
+              "focus": 0.51
+            },
+            {
+              "clip": "IMG_6159",
+              "ss": 3.0,
+              "t": 1.25,
+              "speed": 1.25,
+              "focus": 0.5
+            }
+          ]
+        },
+        {
+          "caption": "Red plus brown for a darker red.",
+          "montage": [
+            {
+              "photo": "IMG_6162",
+              "dur": 3.0,
+              "focus": 0.5,
+              "fit": false,
+              "crop": [
+                0.11,
+                0,
+                0.53,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "Touching up the white marks left by sanding.",
+          "montage": [
+            {
+              "clip": "IMG_6163",
+              "ss": 12.0,
+              "t": 3.12,
+              "speed": 1.0,
+              "focus": 0.42
+            },
+            {
+              "clip": "IMG_6165",
+              "ss": 13.25,
+              "t": 1.04,
+              "speed": 1.0,
+              "focus": 0.46
+            }
+          ]
+        },
+        {
+          "caption": "First of three coats of red.",
+          "montage": [
+            {
+              "clip": "IMG_6166",
+              "ss": 3.68,
+              "t": 2.34,
+              "speed": 1.0,
+              "focus": 0.39
+            },
+            {
+              "clip": "IMG_6167",
+              "ss": 21.75,
+              "t": 2.0,
+              "speed": 1.25,
+              "focus": 0.34
+            },
+            {
+              "clip": "IMG_6168",
+              "ss": 8.67,
+              "t": 1.25,
+              "speed": 1.25,
+              "focus": 0.41
+            }
+          ]
+        },
+        {
+          "caption": "Second coat.",
+          "montage": [
+            {
+              "clip": "IMG_6169",
+              "ss": 28.25,
+              "t": 1.56,
+              "speed": 1.0,
+              "focus": 0.44
+            },
+            {
+              "clip": "IMG_6170",
+              "ss": 3.0,
+              "t": 1.25,
+              "speed": 1.25,
+              "focus": 0.44
+            },
+            {
+              "clip": "IMG_6171",
+              "ss": 16.0,
+              "t": 2.0,
+              "speed": 1.25,
+              "focus": 0.38
+            },
+            {
+              "clip": "IMG_6172",
+              "ss": 0.67,
+              "t": 1.25,
+              "speed": 1.25,
+              "focus": 0.55
+            }
+          ]
+        },
+        {
+          "caption": "After three coats.",
+          "montage": [
+            {
+              "clip": "IMG_6173",
+              "ss": 2.25,
+              "t": 3.38,
+              "speed": 1.0,
+              "focus": 0.36
+            }
+          ]
+        },
+        {
+          "caption": "AK 3rd Gen black for the black parts.",
+          "montage": [
+            {
+              "photo": "IMG_6175",
+              "dur": 2.8,
+              "focus": 0.5,
+              "fit": false,
+              "crop": [
+                0,
+                0.05,
+                0.34,
+                0.85
+              ]
+            },
+            {
+              "clip": "IMG_6176",
+              "ss": 18.0,
+              "t": 1.3,
+              "speed": 1.0,
+              "focus": 0.38
+            }
+          ]
+        },
+        {
+          "caption": "Again, three thin coats.",
+          "montage": [
+            {
+              "clip": "IMG_6177",
+              "ss": 37.25,
+              "t": 1.95,
+              "speed": 1.0,
+              "focus": 0.43
+            },
+            {
+              "clip": "IMG_6178",
+              "ss": 4.25,
+              "t": 1.3,
+              "speed": 1.0,
+              "focus": 0.45
+            }
+          ]
+        },
+        {
+          "caption": "",
+          "montage": [
+            {
+              "clip": "IMG_6179",
+              "ss": 1.25,
+              "t": 1.25,
+              "speed": 1.25,
+              "focus": 0.46
+            },
+            {
+              "clip": "IMG_6180",
+              "ss": 7.75,
+              "t": 1.25,
+              "speed": 1.25,
+              "focus": 0.38
+            },
+            {
+              "clip": "IMG_6181",
+              "ss": 11.17,
+              "t": 1.25,
+              "speed": 1.25,
+              "focus": 0.34
+            },
+            {
+              "clip": "IMG_6182",
+              "ss": 4.0,
+              "t": 1.25,
+              "speed": 1.25,
+              "focus": 0.39
+            },
+            {
+              "clip": "IMG_6183",
+              "ss": 52.0,
+              "t": 2.0,
+              "speed": 1.25,
+              "focus": 0.29
+            },
+            {
+              "clip": "IMG_6184",
+              "ss": 5.5,
+              "t": 1.25,
+              "speed": 1.25,
+              "focus": 0.37
+            },
+            {
+              "clip": "IMG_6185",
+              "ss": 0.5,
+              "t": 1.25,
+              "speed": 1.25,
+              "focus": 0.32
+            },
+            {
+              "clip": "IMG_6186",
+              "ss": 3.5,
+              "t": 1.25,
+              "speed": 1.25,
+              "focus": 0.47
+            },
+            {
+              "clip": "IMG_6187",
+              "ss": 40.0,
+              "t": 1.25,
+              "speed": 1.25,
+              "focus": 0.35
+            },
+            {
+              "clip": "IMG_6188",
+              "ss": 5.75,
+              "t": 1.25,
+              "speed": 1.25,
+              "focus": 0.42
+            },
+            {
+              "clip": "IMG_6189",
+              "ss": 19.25,
+              "t": 2.0,
+              "speed": 1.25,
+              "focus": 0.41
+            },
+            {
+              "clip": "IMG_6191",
+              "ss": 9.75,
+              "t": 2.0,
+              "speed": 1.25,
+              "focus": 0.44
+            },
+            {
+              "clip": "IMG_6192",
+              "ss": 11.0,
+              "t": 2.0,
+              "speed": 1.25,
+              "focus": 0.46
+            }
+          ]
+        },
+        {
+          "caption": "AK silver for the metal parts.",
+          "montage": [
+            {
+              "photo": "IMG_6194",
+              "dur": 2.8,
+              "focus": 0.5,
+              "fit": false,
+              "crop": [
+                0.29,
+                0,
+                0.63,
+                0.8
+              ]
+            },
+            {
+              "clip": "IMG_6195",
+              "ss": 35.75,
+              "t": 1.04,
+              "speed": 1.0,
+              "focus": 0.36
+            }
+          ]
+        },
+        {
+          "caption": "",
+          "montage": [
+            {
+              "clip": "IMG_6196",
+              "ss": 0.5,
+              "t": 1.25,
+              "speed": 1.25,
+              "focus": 0.46
+            },
+            {
+              "clip": "IMG_6198",
+              "ss": 11.75,
+              "t": 1.25,
+              "speed": 1.25,
+              "focus": 0.36
+            }
+          ]
+        },
+        {
+          "caption": "Silver under the eyes, for clear green later.",
+          "montage": [
+            {
+              "clip": "IMG_6199",
+              "ss": 1.0,
+              "t": 2.86,
+              "speed": 1.0,
+              "focus": 0.34
+            },
+            {
+              "clip": "IMG_6200",
+              "ss": 16.75,
+              "t": 0.91,
+              "speed": 1.0,
+              "focus": 0.33
+            },
+            {
+              "clip": "IMG_6201",
+              "ss": 54.25,
+              "t": 0.91,
+              "speed": 1.0,
+              "focus": 0.33
+            },
+            {
+              "clip": "IMG_6202",
+              "ss": 5.0,
+              "t": 0.98,
+              "speed": 1.25,
+              "focus": 0.47
+            }
+          ]
+        },
+        {
+          "caption": "",
+          "montage": [
+            {
+              "clip": "IMG_6203",
+              "ss": 27.25,
+              "t": 1.25,
+              "speed": 1.25,
+              "focus": 0.34
+            },
+            {
+              "clip": "IMG_6204",
+              "ss": 0.0,
+              "t": 1.25,
+              "speed": 1.25,
+              "focus": 0.4
+            },
+            {
+              "clip": "IMG_6205",
+              "ss": 13.25,
+              "t": 1.25,
+              "speed": 1.25,
+              "focus": 0.38
+            },
+            {
+              "clip": "IMG_6206",
+              "ss": 51.5,
+              "t": 1.25,
+              "speed": 1.25,
+              "focus": 0.41
+            },
+            {
+              "clip": "IMG_6207",
+              "ss": 1.5,
+              "t": 1.25,
+              "speed": 1.25,
+              "focus": 0.45
+            },
+            {
+              "clip": "IMG_6208",
+              "ss": 3.5,
+              "t": 1.25,
+              "speed": 1.25,
+              "focus": 0.38
+            },
+            {
+              "clip": "IMG_6209",
+              "ss": 24.75,
+              "t": 2.0,
+              "speed": 1.25,
+              "focus": 0.36
+            },
+            {
+              "clip": "IMG_6210",
+              "ss": 2.25,
+              "t": 1.25,
+              "speed": 1.25,
+              "focus": 0.45
+            },
+            {
+              "clip": "IMG_6211",
+              "ss": 8.25,
+              "t": 1.25,
+              "speed": 1.25,
+              "focus": 0.38
+            },
+            {
+              "clip": "IMG_6212",
+              "ss": 12.0,
+              "t": 2.0,
+              "speed": 1.25,
+              "focus": 0.46
+            },
+            {
+              "clip": "IMG_6213",
+              "ss": 4.5,
+              "t": 1.25,
+              "speed": 1.25,
+              "focus": 0.38
+            },
+            {
+              "clip": "IMG_6214",
+              "ss": 43.25,
+              "t": 2.0,
+              "speed": 1.25,
+              "focus": 0.3
+            },
+            {
+              "clip": "IMG_6215",
+              "ss": 2.0,
+              "t": 2.0,
+              "speed": 1.25,
+              "focus": 0.41
+            }
+          ]
+        },
+        {
+          "caption": "AK black and white, mixed for the grey.",
+          "montage": [
+            {
+              "photo": "IMG_6216",
+              "dur": 2.8,
+              "focus": 0.5,
+              "fit": false,
+              "crop": [
+                0.19,
+                0,
+                0.61,
+                1
+              ]
+            },
+            {
+              "clip": "IMG_6217",
+              "ss": 31.0,
+              "t": 1.17,
+              "speed": 1.0,
+              "focus": 0.41
+            }
+          ]
+        },
+        {
+          "caption": "2 to 3 coats again...",
+          "montage": [
+            {
+              "clip": "IMG_6218",
+              "ss": 3.75,
+              "t": 1.25,
+              "speed": 1.25,
+              "focus": 0.46
+            },
+            {
+              "clip": "IMG_6219",
+              "ss": 20.75,
+              "t": 2.6,
+              "speed": 1.0,
+              "focus": 0.43
+            }
+          ]
+        },
+        {
+          "caption": "...and two is enough here.",
+          "montage": [
+            {
+              "clip": "IMG_6220",
+              "ss": 3.5,
+              "t": 2.6,
+              "speed": 1.0,
+              "focus": 0.48
+            },
+            {
+              "clip": "IMG_6221",
+              "ss": 77.75,
+              "t": 0.98,
+              "speed": 1.25,
+              "focus": 0.25
+            }
+          ]
+        },
+        {
+          "caption": "",
+          "montage": [
+            {
+              "clip": "IMG_6222",
+              "ss": 0.25,
+              "t": 1.25,
+              "speed": 1.25,
+              "focus": 0.37
+            },
+            {
+              "clip": "IMG_6223",
+              "ss": 18.5,
+              "t": 2.0,
+              "speed": 1.25,
+              "focus": 0.41
+            },
+            {
+              "clip": "IMG_6224",
+              "ss": 2.5,
+              "t": 1.25,
+              "speed": 1.25,
+              "focus": 0.4
+            },
+            {
+              "clip": "IMG_6225",
+              "ss": 13.75,
+              "t": 2.0,
+              "speed": 1.25,
+              "focus": 0.42
+            },
+            {
+              "clip": "IMG_6227",
+              "ss": 81.0,
+              "t": 1.25,
+              "speed": 1.25,
+              "focus": 0.46
+            },
+            {
+              "clip": "IMG_6228",
+              "ss": 0.17,
+              "t": 1.25,
+              "speed": 1.25,
+              "focus": 0.45
+            },
+            {
+              "clip": "IMG_6231",
+              "ss": 5.0,
+              "t": 1.25,
+              "speed": 1.25,
+              "focus": 0.45
+            }
+          ]
+        },
+        {
+          "caption": "Base colours done. Details next!",
+          "montage": [
+            {
+              "clip": "IMG_6230",
+              "ss": 3.75,
+              "t": 3.2,
+              "speed": 1.0,
+              "focus": 0.43
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "music": "Peaceful Journey Path - Your Last Challenge.mp3",
+  "bgm": {
+    "short-1": {
+      "track": "/Users/devon/Downloads/toy repair/bgm/Peaceful Journey Path - Your Last Challenge.mp3",
+      "start": 120.21,
+      "length": 149.8,
+      "seed": 756388
+    }
+  }
+}
