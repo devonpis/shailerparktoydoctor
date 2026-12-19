@@ -12,6 +12,9 @@ Usage:
   python3 -I scripts/video/build_repair_video.py noddy shorts          # all Shorts (1080x1920)
   python3 -I scripts/video/build_repair_video.py noddy shorts --only 1
   python3 -I scripts/video/build_repair_video.py noddy sheet main      # one frame per shot
+  python3 -I scripts/video/build_repair_video.py noddy srt             # captions .srt again for exported videos
+
+Every build also writes <video>.srt next to the .mp4 (the captions for YouTube Studio > Subtitles).
 
 Job fields (besides folder, main, shorts, music):
   photo_zoom     "in" (default), "out" or "none": a very subtle centred zoom on every
@@ -516,7 +519,32 @@ def build(job, job_path, key, shots, W, H, vertical, out, final, lufs):
          "-t", f"{total:.2f}", "-movflags", "+faststart", out])
     with open(os.path.splitext(out)[0] + ".index.json", "w") as f:
         json.dump({"length": round(total, 2), "bgm": p, "shots": index}, f, indent=2, ensure_ascii=False)
+    write_srt(out, index)
     print(f"-> {out} ({total:.1f}s)")
+
+
+def srt_time(t):
+    ms = round(t * 1000)
+    return f"{ms // 3600000:02d}:{ms // 60000 % 60:02d}:{ms // 1000 % 60:02d},{ms % 1000:03d}"
+
+
+def write_srt(video, index):
+    """Caption file for YouTube Studio (Subtitles): the burned-in captions with their
+    shot times; a caption that runs over several shots in a row is one entry."""
+    cues = []
+    for s in index:
+        cap = s.get("caption", "")
+        if not cap:
+            continue
+        if cues and cues[-1][2] == cap and abs(cues[-1][1] - s["start"]) < 0.05:
+            cues[-1][1] = s["end"]
+        else:
+            cues.append([s["start"], s["end"], cap])
+    out = os.path.splitext(video)[0] + ".srt"
+    with open(out, "w", encoding="utf-8") as f:
+        for n, (a, b, cap) in enumerate(cues, 1):
+            f.write(f"{n}\n{srt_time(a)} --> {srt_time(b)}\n{cap}\n\n")
+    print(f"-> {out} ({len(cues)} captions)")
 
 
 def voice_track(job, index, total, tmp):
@@ -578,7 +606,7 @@ def sheet(video, out):
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("job")
-    ap.add_argument("what", choices=["main", "shorts", "sheet"])
+    ap.add_argument("what", choices=["main", "shorts", "sheet", "srt"])
     ap.add_argument("which", nargs="?", help="for sheet: main or short number")
     ap.add_argument("--final", action="store_true")
     ap.add_argument("--only", type=int, help="Short number to build")
@@ -597,6 +625,15 @@ def main():
                 continue
             out = os.path.join(exp, "shorts", f"{name}-short-{n}-{sh['slug']}.mp4")
             build(job, job_path, f"short-{n}", sh["shots"], 1080, 1920, True, out, True, -14)
+    elif a.what == "srt":
+        # Captions file again from an exported video's index (new builds write it themselves).
+        vids = [os.path.join(exp, f"{name}-main-final.mp4")] + [
+            os.path.join(exp, "shorts", f"{name}-short-{n}-{sh['slug']}.mp4")
+            for n, sh in enumerate(job.get("shorts", []), 1)]
+        for v in vids:
+            ix = os.path.splitext(v)[0] + ".index.json"
+            if os.path.exists(ix):
+                write_srt(v, json.load(open(ix))["shots"])
     else:
         if a.which in (None, "main"):
             v = os.path.join(exp, f"{name}-main-preview.mp4")
