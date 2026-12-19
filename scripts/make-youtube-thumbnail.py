@@ -143,8 +143,9 @@ parser.add_argument("--before")
 parser.add_argument("--after")
 parser.add_argument("--wip", help="Shorts: one full-frame photo instead of a before/after split")
 parser.add_argument("--wip-crop", type=crop_box, default=(0, 0, 1, 1))
-parser.add_argument("--hook-y", type=float, default=0.14,
-                    help="--wip: title centre as a fraction of the height. Keep the default so every "
+parser.add_argument("--hook-y", type=float, default=0.22,
+                    help="--wip: title centre as a fraction of the height. Keep the default (low enough that "
+                         "YouTube's top crop in the feed misses it) so every "
                          "Shorts thumbnail has its title in the same place.")
 parser.add_argument("--from", dest="state_from", help="One word for the arrival state")
 parser.add_argument("--to", dest="state_to", help="One word for the repaired state")

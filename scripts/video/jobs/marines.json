@@ -1,0 +1,1241 @@
+{
+  "name": "marines",
+  "folder": "~/Downloads/toy repair/marines",
+  "photo_zoom": "in",
+  "main": [],
+  "shorts": [
+    {
+      "slug": "part-1-build-and-blue",
+      "shots": [
+        {
+          "caption": "Ultramarines, part 1: finishing the squad.",
+          "montage": [
+            {
+              "clip": "Untitled-00",
+              "ss": 0.5,
+              "t": 4.0,
+              "speed": 2.0,
+              "rotate": 90,
+              "focus": 0.301,
+              "focus_y": 0.751,
+              "zoom": 1.3
+            },
+            {
+              "clip": "Untitled-00",
+              "ss": 7.0,
+              "t": 4.0,
+              "speed": 2.0,
+              "rotate": 90,
+              "focus": 0.281,
+              "focus_y": 0.764,
+              "zoom": 1.3
+            },
+            {
+              "clip": "Untitled-00",
+              "ss": 34.5,
+              "t": 4.0,
+              "speed": 2.0,
+              "rotate": 90,
+              "focus": 0.342,
+              "focus_y": 0.639,
+              "zoom": 1.3
+            }
+          ]
+        },
+        {
+          "caption": "Seams filled with Mr. White Putty and leveling thinner.",
+          "montage": [
+            {
+              "clip": "Untitled-02",
+              "ss": 79,
+              "t": 4.0,
+              "speed": 2.0,
+              "rotate": 90,
+              "focus": 0.4,
+              "focus_y": 0.65,
+              "zoom": 1.5
+            },
+            {
+              "clip": "Untitled-02",
+              "ss": 119,
+              "t": 4.0,
+              "speed": 2.0,
+              "rotate": 90,
+              "focus": 0.5,
+              "focus_y": 0.6,
+              "zoom": 1.5
+            },
+            {
+              "clip": "Untitled-02",
+              "ss": 417,
+              "t": 4.0,
+              "speed": 2.0,
+              "rotate": 90,
+              "focus": 0.3,
+              "focus_y": 0.5,
+              "zoom": 1.5
+            },
+            {
+              "clip": "Untitled-02",
+              "ss": 379,
+              "t": 4.0,
+              "speed": 2.0,
+              "rotate": 90,
+              "focus": 0.45,
+              "focus_y": 0.65,
+              "zoom": 1.5
+            },
+            {
+              "clip": "Untitled-02",
+              "ss": 479,
+              "t": 4.0,
+              "speed": 2.0,
+              "rotate": 90,
+              "focus": 0.5,
+              "focus_y": 0.5,
+              "zoom": 1.5
+            }
+          ]
+        },
+        {
+          "caption": "Files and sanding sticks smooth the filler.",
+          "montage": [
+            {
+              "clip": "Untitled-03",
+              "ss": 89.0,
+              "t": 4.0,
+              "speed": 2.0,
+              "rotate": 90,
+              "focus": 0.546,
+              "focus_y": 0.495,
+              "zoom": 1.3
+            },
+            {
+              "clip": "Untitled-03",
+              "ss": 104.5,
+              "t": 4.0,
+              "speed": 2.0,
+              "rotate": 90,
+              "focus": 0.591,
+              "focus_y": 0.47,
+              "zoom": 1.3
+            },
+            {
+              "clip": "Untitled-04",
+              "ss": 0.5,
+              "t": 4.0,
+              "speed": 2.0,
+              "rotate": 90,
+              "focus": 0.491,
+              "focus_y": 0.497,
+              "zoom": 1.3
+            }
+          ]
+        },
+        {
+          "caption": "Primed, then a dark blue base coat for the shadows.",
+          "montage": [
+            {
+              "clip": "Untitled-05",
+              "ss": 237.5,
+              "t": 5.0,
+              "speed": 2.0,
+              "focus": 0.534,
+              "focus_y": 0.347
+            },
+            {
+              "clip": "Untitled-05",
+              "ss": 245.5,
+              "t": 5.0,
+              "speed": 2.0,
+              "focus": 0.521,
+              "focus_y": 0.38
+            },
+            {
+              "clip": "Untitled-05",
+              "ss": 302.5,
+              "t": 5.0,
+              "speed": 2.0,
+              "focus": 0.491,
+              "focus_y": 0.397
+            },
+            {
+              "clip": "Untitled-05",
+              "ss": 353.5,
+              "t": 5.0,
+              "speed": 2.0,
+              "focus": 0.517,
+              "focus_y": 0.384
+            },
+            {
+              "clip": "Untitled-05",
+              "ss": 361.5,
+              "t": 5.0,
+              "speed": 2.0,
+              "focus": 0.514,
+              "focus_y": 0.327
+            },
+            {
+              "clip": "Untitled-05",
+              "ss": 551.5,
+              "t": 5.0,
+              "speed": 2.0,
+              "focus": 0.575,
+              "focus_y": 0.391
+            },
+            {
+              "clip": "Untitled-05",
+              "ss": 602.38,
+              "t": 5.0,
+              "speed": 2.0,
+              "focus": 0.513,
+              "focus_y": 0.339
+            }
+          ]
+        },
+        {
+          "caption": "",
+          "montage": [
+            {
+              "clip": "Untitled-06",
+              "ss": 65.0,
+              "t": 5.0,
+              "speed": 2.0,
+              "focus": 0.537,
+              "focus_y": 0.394
+            },
+            {
+              "clip": "Untitled-06",
+              "ss": 94.0,
+              "t": 5.0,
+              "speed": 2.0,
+              "focus": 0.484,
+              "focus_y": 0.363
+            },
+            {
+              "clip": "Untitled-06",
+              "ss": 101.5,
+              "t": 5.0,
+              "speed": 2.0,
+              "focus": 0.402,
+              "focus_y": 0.352
+            },
+            {
+              "clip": "Untitled-06",
+              "ss": 287.5,
+              "t": 5.0,
+              "speed": 2.0,
+              "focus": 0.574,
+              "focus_y": 0.397
+            },
+            {
+              "clip": "Untitled-06",
+              "ss": 332.0,
+              "t": 5.0,
+              "speed": 2.0,
+              "focus": 0.546,
+              "focus_y": 0.368
+            },
+            {
+              "clip": "Untitled-06",
+              "ss": 342.5,
+              "t": 5.0,
+              "speed": 2.0,
+              "focus": 0.51,
+              "focus_y": 0.405
+            },
+            {
+              "clip": "Untitled-07",
+              "ss": 243.0,
+              "t": 5.0,
+              "speed": 2.0,
+              "focus": 0.491,
+              "focus_y": 0.261
+            },
+            {
+              "clip": "Untitled-07",
+              "ss": 332.5,
+              "t": 5.0,
+              "speed": 2.0,
+              "focus": 0.504,
+              "focus_y": 0.308
+            },
+            {
+              "clip": "Untitled-07",
+              "ss": 417.5,
+              "t": 5.0,
+              "speed": 2.0,
+              "focus": 0.537,
+              "focus_y": 0.361
+            },
+            {
+              "clip": "Untitled-07",
+              "ss": 428.0,
+              "t": 5.0,
+              "speed": 2.0,
+              "focus": 0.548,
+              "focus_y": 0.322
+            },
+            {
+              "clip": "Untitled-07",
+              "ss": 562.0,
+              "t": 5.0,
+              "speed": 2.0,
+              "focus": 0.503,
+              "focus_y": 0.3
+            },
+            {
+              "clip": "Untitled-07",
+              "ss": 645.0,
+              "t": 5.0,
+              "speed": 2.0,
+              "focus": 0.488,
+              "focus_y": 0.247
+            }
+          ]
+        },
+        {
+          "caption": "Mixing a lighter blue for the highlights.",
+          "montage": [
+            {
+              "clip": "Untitled-08",
+              "ss": 44.5,
+              "t": 3.0,
+              "speed": 2.0,
+              "focus": 0.3,
+              "focus_y": 0.7,
+              "zoom": 1.2
+            },
+            {
+              "clip": "Untitled-09",
+              "ss": 19.5,
+              "t": 3.0,
+              "speed": 2.0,
+              "focus": 0.278,
+              "focus_y": 0.335,
+              "zoom": 1.2
+            },
+            {
+              "clip": "Untitled-09",
+              "ss": 27.0,
+              "t": 3.0,
+              "speed": 2.0,
+              "focus": 0.214,
+              "focus_y": 0.58,
+              "zoom": 1.2
+            }
+          ]
+        },
+        {
+          "caption": "Airbrushed from the top and front.",
+          "montage": [
+            {
+              "clip": "Untitled-10",
+              "ss": 18.0,
+              "t": 3.2,
+              "speed": 1.0,
+              "focus": 0.522,
+              "focus_y": 0.339
+            }
+          ]
+        },
+        {
+          "caption": "An even lighter blue next.",
+          "montage": [
+            {
+              "clip": "Untitled-11",
+              "ss": 1.5,
+              "t": 3.0,
+              "speed": 2.0,
+              "focus": 0.412,
+              "focus_y": 0.553,
+              "zoom": 1.2
+            },
+            {
+              "clip": "Untitled-11",
+              "ss": 13.5,
+              "t": 3.0,
+              "speed": 2.0,
+              "focus": 0.361,
+              "focus_y": 0.539,
+              "zoom": 1.2
+            }
+          ]
+        },
+        {
+          "caption": "After the highlight pass.",
+          "montage": [
+            {
+              "clip": "Untitled-12",
+              "ss": 14.5,
+              "t": 3.0,
+              "speed": 1.0,
+              "focus": 0.49,
+              "focus_y": 0.47
+            }
+          ]
+        },
+        {
+          "caption": "One more, lighter. My airbrush spits big drops!",
+          "montage": [
+            {
+              "clip": "Untitled-13",
+              "ss": 9.5,
+              "t": 4.0,
+              "speed": 1.0,
+              "focus": 0.533,
+              "focus_y": 0.327
+            }
+          ]
+        },
+        {
+          "caption": "Black wash for the shadows.",
+          "montage": [
+            {
+              "clip": "Untitled-14",
+              "ss": 136.5,
+              "t": 5.0,
+              "speed": 2.0,
+              "focus": 0.56,
+              "focus_y": 0.392
+            },
+            {
+              "clip": "Untitled-14",
+              "ss": 169.0,
+              "t": 5.0,
+              "speed": 2.0,
+              "focus": 0.479,
+              "focus_y": 0.29
+            },
+            {
+              "clip": "Untitled-14",
+              "ss": 195.0,
+              "t": 5.0,
+              "speed": 2.0,
+              "focus": 0.445,
+              "focus_y": 0.32
+            },
+            {
+              "clip": "Untitled-14",
+              "ss": 288.5,
+              "t": 5.0,
+              "speed": 2.0,
+              "focus": 0.511,
+              "focus_y": 0.374
+            },
+            {
+              "clip": "Untitled-14",
+              "ss": 299.0,
+              "t": 5.0,
+              "speed": 2.0,
+              "focus": 0.513,
+              "focus_y": 0.382
+            },
+            {
+              "clip": "Untitled-14",
+              "ss": 345.0,
+              "t": 5.0,
+              "speed": 2.0,
+              "focus": 0.474,
+              "focus_y": 0.315
+            },
+            {
+              "clip": "Untitled-14",
+              "ss": 384.5,
+              "t": 5.0,
+              "speed": 2.0,
+              "focus": 0.495,
+              "focus_y": 0.349
+            },
+            {
+              "clip": "Untitled-14",
+              "ss": 460.0,
+              "t": 5.0,
+              "speed": 2.0,
+              "focus": 0.483,
+              "focus_y": 0.289
+            },
+            {
+              "clip": "Untitled-14",
+              "ss": 540.5,
+              "t": 5.0,
+              "speed": 2.0,
+              "focus": 0.475,
+              "focus_y": 0.306
+            }
+          ]
+        },
+        {
+          "caption": "Wash only in the panel lines and deep shadows.",
+          "montage": [
+            {
+              "clip": "Untitled-15",
+              "ss": 2.5,
+              "t": 3.0,
+              "speed": 1.5,
+              "focus": 0.536,
+              "focus_y": 0.534
+            },
+            {
+              "clip": "Untitled-15",
+              "ss": 20.0,
+              "t": 3.0,
+              "speed": 1.5,
+              "focus": 0.548,
+              "focus_y": 0.5
+            }
+          ]
+        },
+        {
+          "caption": "Then panel lining the next one.",
+          "montage": [
+            {
+              "clip": "Untitled-16",
+              "ss": 527.0,
+              "t": 5.0,
+              "speed": 2.0,
+              "focus": 0.506,
+              "focus_y": 0.282
+            },
+            {
+              "clip": "Untitled-16",
+              "ss": 536.0,
+              "t": 5.0,
+              "speed": 2.0,
+              "focus": 0.427,
+              "focus_y": 0.25
+            },
+            {
+              "clip": "Untitled-16",
+              "ss": 580.0,
+              "t": 5.0,
+              "speed": 2.0,
+              "focus": 0.504,
+              "focus_y": 0.317
+            }
+          ]
+        },
+        {
+          "caption": "Part 2: base colours next!",
+          "montage": [
+            {
+              "clip": "Untitled-16",
+              "ss": 588.0,
+              "t": 5.0,
+              "speed": 2.0,
+              "focus": 0.505,
+              "focus_y": 0.325
+            },
+            {
+              "clip": "Untitled-16",
+              "ss": 601.5,
+              "t": 5.0,
+              "speed": 2.0,
+              "focus": 0.491,
+              "focus_y": 0.328
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "part-2-base-colours",
+      "shots": [
+        {
+          "caption": "Part 2: where part 1 left off, wash done.",
+          "montage": [
+            {
+              "clip": "Untitled-15",
+              "ss": 47.5,
+              "t": 3.0,
+              "speed": 1.5,
+              "focus": 0.47,
+              "focus_y": 0.429
+            },
+            {
+              "clip": "Untitled-15",
+              "ss": 140.0,
+              "t": 3.0,
+              "speed": 1.5,
+              "focus": 0.588,
+              "focus_y": 0.501
+            }
+          ]
+        },
+        {
+          "caption": "Leather base colour first.",
+          "montage": [
+            {
+              "clip": "Untitled-17",
+              "ss": 64.5,
+              "t": 4.0,
+              "speed": 2.0,
+              "focus": 0.455,
+              "focus_y": 0.269
+            },
+            {
+              "clip": "Untitled-17",
+              "ss": 71.5,
+              "t": 4.0,
+              "speed": 2.0,
+              "focus": 0.436,
+              "focus_y": 0.242
+            },
+            {
+              "clip": "Untitled-18",
+              "ss": 2.0,
+              "t": 4.0,
+              "speed": 2.0,
+              "rotate": 180,
+              "focus": 0.301,
+              "focus_y": 0.537
+            },
+            {
+              "clip": "Untitled-18",
+              "ss": 35.5,
+              "t": 4.0,
+              "speed": 2.0,
+              "rotate": 180,
+              "focus": 0.352,
+              "focus_y": 0.487
+            }
+          ]
+        },
+        {
+          "caption": "Grey on the inner armour.",
+          "montage": [
+            {
+              "clip": "IMG_5707",
+              "ss": 46.0,
+              "t": 4.0,
+              "speed": 2.0,
+              "rotate": 180,
+              "focus": 0.552,
+              "focus_y": 0.295,
+              "zoom": 1.2
+            },
+            {
+              "clip": "IMG_5707",
+              "ss": 133.0,
+              "t": 4.0,
+              "speed": 2.0,
+              "rotate": 180,
+              "focus": 0.75,
+              "focus_y": 0.45,
+              "zoom": 1.6
+            }
+          ]
+        },
+        {
+          "caption": "Gunmetal.",
+          "montage": [
+            {
+              "clip": "IMG_5708",
+              "ss": 13.0,
+              "t": 4.0,
+              "speed": 2.0,
+              "rotate": 180,
+              "focus": 0.702,
+              "focus_y": 0.399,
+              "zoom": 1.2
+            },
+            {
+              "clip": "IMG_5708",
+              "ss": 22.5,
+              "t": 4.0,
+              "speed": 2.0,
+              "rotate": 180,
+              "focus": 0.696,
+              "focus_y": 0.47,
+              "zoom": 1.2
+            },
+            {
+              "clip": "IMG_5709",
+              "ss": 41.0,
+              "t": 4.0,
+              "speed": 2.0,
+              "rotate": 180,
+              "focus": 0.544,
+              "focus_y": 0.283,
+              "zoom": 1.2
+            },
+            {
+              "clip": "IMG_5709",
+              "ss": 50.0,
+              "t": 4.0,
+              "speed": 2.0,
+              "rotate": 180,
+              "focus": 0.482,
+              "focus_y": 0.334,
+              "zoom": 1.2
+            },
+            {
+              "clip": "IMG_5710",
+              "ss": 11.0,
+              "t": 4.0,
+              "speed": 2.0,
+              "rotate": 180,
+              "focus": 0.439,
+              "focus_y": 0.319,
+              "zoom": 1.2
+            },
+            {
+              "clip": "IMG_5710",
+              "ss": 28.5,
+              "t": 4.0,
+              "speed": 2.0,
+              "rotate": 180,
+              "focus": 0.42,
+              "focus_y": 0.25,
+              "zoom": 1.4
+            }
+          ]
+        },
+        {
+          "caption": "Copper gunmetal.",
+          "montage": [
+            {
+              "clip": "IMG_5711",
+              "ss": 2.0,
+              "t": 4.0,
+              "speed": 2.0,
+              "rotate": 180,
+              "focus": 0.536,
+              "focus_y": 0.502,
+              "zoom": 1.2
+            },
+            {
+              "clip": "IMG_5711",
+              "ss": 14.0,
+              "t": 4.0,
+              "speed": 2.0,
+              "rotate": 180,
+              "focus": 0.544,
+              "focus_y": 0.517,
+              "zoom": 1.2
+            },
+            {
+              "clip": "IMG_5712",
+              "ss": 6.0,
+              "t": 4.0,
+              "speed": 2.0,
+              "rotate": 180,
+              "focus": 0.553,
+              "focus_y": 0.375,
+              "zoom": 1.2
+            },
+            {
+              "clip": "IMG_5712",
+              "ss": 28.5,
+              "t": 4.0,
+              "speed": 2.0,
+              "rotate": 180,
+              "focus": 0.61,
+              "focus_y": 0.315,
+              "zoom": 1.2
+            }
+          ]
+        },
+        {
+          "caption": "Silver for the metal parts.",
+          "montage": [
+            {
+              "clip": "IMG_5731",
+              "ss": 5.5,
+              "t": 4.0,
+              "speed": 2.0,
+              "rotate": 180,
+              "focus": 0.55,
+              "focus_y": 0.4,
+              "zoom": 1.2
+            },
+            {
+              "clip": "IMG_5731",
+              "ss": 9.0,
+              "t": 4.0,
+              "speed": 2.0,
+              "rotate": 180,
+              "focus": 0.537,
+              "focus_y": 0.41,
+              "zoom": 1.2
+            },
+            {
+              "clip": "IMG_5731",
+              "ss": 60.0,
+              "t": 4.0,
+              "speed": 2.0,
+              "rotate": 180,
+              "focus": 0.55,
+              "focus_y": 0.38,
+              "zoom": 1.2
+            },
+            {
+              "clip": "IMG_5732",
+              "ss": 16.5,
+              "t": 4.0,
+              "speed": 2.0,
+              "rotate": 180,
+              "focus": 0.498,
+              "focus_y": 0.462,
+              "zoom": 1.2
+            },
+            {
+              "clip": "IMG_5732",
+              "ss": 78.0,
+              "t": 4.0,
+              "speed": 2.0,
+              "rotate": 180,
+              "focus": 0.62,
+              "focus_y": 0.4,
+              "zoom": 1.2
+            },
+            {
+              "clip": "IMG_5733",
+              "ss": 13.0,
+              "t": 4.0,
+              "speed": 2.0,
+              "rotate": 180,
+              "focus": 0.601,
+              "focus_y": 0.482,
+              "zoom": 1.2
+            },
+            {
+              "clip": "IMG_5733",
+              "ss": 20.5,
+              "t": 4.0,
+              "speed": 2.0,
+              "rotate": 180,
+              "focus": 0.6,
+              "focus_y": 0.451,
+              "zoom": 1.2
+            }
+          ]
+        },
+        {
+          "caption": "",
+          "montage": [
+            {
+              "clip": "IMG_5734",
+              "ss": 14.0,
+              "t": 4.0,
+              "speed": 2.0,
+              "rotate": 180,
+              "focus": 0.608,
+              "focus_y": 0.369,
+              "zoom": 1.2
+            },
+            {
+              "clip": "IMG_5735",
+              "ss": 10.0,
+              "t": 4.0,
+              "speed": 2.0,
+              "rotate": 180,
+              "focus": 0.66,
+              "focus_y": 0.42,
+              "zoom": 1.5
+            },
+            {
+              "clip": "IMG_5736",
+              "ss": 1.0,
+              "t": 4.0,
+              "speed": 2.0,
+              "rotate": 180,
+              "focus": 0.403,
+              "focus_y": 0.551,
+              "zoom": 1.2
+            },
+            {
+              "clip": "IMG_5736",
+              "ss": 58.0,
+              "t": 4.0,
+              "speed": 2.0,
+              "rotate": 180,
+              "focus": 0.477,
+              "focus_y": 0.515,
+              "zoom": 1.2
+            },
+            {
+              "clip": "IMG_5741",
+              "ss": 0.5,
+              "t": 4.0,
+              "speed": 2.0,
+              "rotate": 180,
+              "focus": 0.546,
+              "focus_y": 0.4,
+              "zoom": 1.2
+            },
+            {
+              "clip": "IMG_5741",
+              "ss": 60.0,
+              "t": 4.0,
+              "speed": 2.0,
+              "rotate": 180,
+              "focus": 0.557,
+              "focus_y": 0.419,
+              "zoom": 1.2
+            },
+            {
+              "clip": "IMG_5742",
+              "ss": 38.0,
+              "t": 4.0,
+              "speed": 2.0,
+              "rotate": 180,
+              "focus": 0.6,
+              "focus_y": 0.368,
+              "zoom": 1.2
+            },
+            {
+              "clip": "IMG_5742",
+              "ss": 44.5,
+              "t": 4.0,
+              "speed": 2.0,
+              "rotate": 180,
+              "focus": 0.751,
+              "focus_y": 0.37,
+              "zoom": 1.2
+            },
+            {
+              "clip": "IMG_5743",
+              "ss": 29.0,
+              "t": 4.0,
+              "speed": 2.0,
+              "rotate": 180,
+              "focus": 0.518,
+              "focus_y": 0.344,
+              "zoom": 1.2
+            },
+            {
+              "clip": "IMG_5743",
+              "ss": 68.5,
+              "t": 4.0,
+              "speed": 2.0,
+              "rotate": 180,
+              "focus": 0.552,
+              "focus_y": 0.322,
+              "zoom": 1.2
+            },
+            {
+              "clip": "IMG_5744",
+              "ss": 0.5,
+              "t": 4.0,
+              "speed": 2.0,
+              "rotate": 180,
+              "focus": 0.568,
+              "focus_y": 0.315,
+              "zoom": 1.2
+            },
+            {
+              "clip": "IMG_5745",
+              "ss": 45.5,
+              "t": 4.0,
+              "speed": 2.0,
+              "rotate": 180,
+              "focus": 0.57,
+              "focus_y": 0.378,
+              "zoom": 1.2
+            },
+            {
+              "clip": "IMG_5745",
+              "ss": 58.77,
+              "t": 4.0,
+              "speed": 2.0,
+              "rotate": 180,
+              "focus": 0.539,
+              "focus_y": 0.465,
+              "zoom": 1.2
+            },
+            {
+              "clip": "IMG_5746",
+              "ss": 13.0,
+              "t": 4.0,
+              "speed": 2.0,
+              "rotate": 180,
+              "focus": 0.486,
+              "focus_y": 0.572,
+              "zoom": 1.2
+            }
+          ]
+        },
+        {
+          "caption": "Gold trim.",
+          "montage": [
+            {
+              "clip": "IMG_5855",
+              "ss": 9.77,
+              "t": 4.0,
+              "speed": 2.0,
+              "focus": 0.303,
+              "focus_y": 0.315,
+              "zoom": 1.2
+            },
+            {
+              "clip": "IMG_5857",
+              "ss": 0.5,
+              "t": 4.0,
+              "speed": 2.0,
+              "focus": 0.397,
+              "focus_y": 0.416,
+              "zoom": 1.2
+            },
+            {
+              "clip": "IMG_5857",
+              "ss": 8.0,
+              "t": 4.0,
+              "speed": 2.0,
+              "focus": 0.412,
+              "focus_y": 0.441,
+              "zoom": 1.2
+            },
+            {
+              "clip": "IMG_5859",
+              "ss": 16.9,
+              "t": 4.0,
+              "speed": 2.0,
+              "focus": 0.374,
+              "focus_y": 0.528,
+              "zoom": 1.2
+            }
+          ]
+        },
+        {
+          "caption": "",
+          "montage": [
+            {
+              "clip": "IMG_5896",
+              "ss": 1.0,
+              "t": 4.0,
+              "speed": 2.0,
+              "focus": 0.398,
+              "focus_y": 0.38,
+              "zoom": 1.2
+            },
+            {
+              "clip": "IMG_5897",
+              "ss": 5.5,
+              "t": 4.0,
+              "speed": 2.0,
+              "focus": 0.377,
+              "focus_y": 0.387,
+              "zoom": 1.2
+            },
+            {
+              "clip": "IMG_5898",
+              "ss": 10.5,
+              "t": 4.0,
+              "speed": 2.0,
+              "focus": 0.461,
+              "focus_y": 0.329,
+              "zoom": 1.2
+            },
+            {
+              "clip": "IMG_5899",
+              "ss": 0.0,
+              "t": 4.0,
+              "speed": 2.0,
+              "focus": 0.635,
+              "focus_y": 0.478,
+              "zoom": 1.2,
+              "rotate": 180
+            },
+            {
+              "clip": "IMG_5900",
+              "ss": 0.5,
+              "t": 4.0,
+              "speed": 2.0,
+              "focus": 0.506,
+              "focus_y": 0.533,
+              "zoom": 1.2,
+              "rotate": 180
+            },
+            {
+              "clip": "IMG_5900",
+              "ss": 10.0,
+              "t": 4.0,
+              "speed": 2.0,
+              "focus": 0.527,
+              "focus_y": 0.442,
+              "zoom": 1.2,
+              "rotate": 180
+            },
+            {
+              "clip": "IMG_5901",
+              "ss": 13.27,
+              "t": 4.0,
+              "speed": 2.0,
+              "focus": 0.649,
+              "focus_y": 0.595,
+              "zoom": 1.2,
+              "rotate": 180
+            },
+            {
+              "clip": "IMG_5902",
+              "ss": 0.5,
+              "t": 4.0,
+              "speed": 2.0,
+              "focus": 0.701,
+              "focus_y": 0.352,
+              "zoom": 1.2,
+              "rotate": 180
+            },
+            {
+              "clip": "IMG_5902",
+              "ss": 28.4,
+              "t": 4.0,
+              "speed": 2.0,
+              "focus": 0.696,
+              "focus_y": 0.344,
+              "zoom": 1.2,
+              "rotate": 180
+            },
+            {
+              "clip": "IMG_5904",
+              "ss": 0.5,
+              "t": 4.0,
+              "speed": 2.0,
+              "focus": 0.354,
+              "focus_y": 0.571,
+              "zoom": 1.2
+            },
+            {
+              "clip": "IMG_5907",
+              "ss": 9.97,
+              "t": 4.0,
+              "speed": 2.0,
+              "focus": 0.513,
+              "focus_y": 0.308,
+              "zoom": 1.2
+            },
+            {
+              "clip": "IMG_5908",
+              "ss": 0.5,
+              "t": 4.0,
+              "speed": 2.0,
+              "focus": 0.396,
+              "focus_y": 0.481,
+              "zoom": 1.2
+            }
+          ]
+        },
+        {
+          "caption": "Colour on the seals.",
+          "montage": [
+            {
+              "clip": "IMG_5909",
+              "ss": 0.5,
+              "t": 4.0,
+              "speed": 2.0,
+              "focus": 0.575,
+              "focus_y": 0.429,
+              "zoom": 1.2,
+              "rotate": 180
+            },
+            {
+              "clip": "IMG_5909",
+              "ss": 18.5,
+              "t": 4.0,
+              "speed": 2.0,
+              "focus": 0.586,
+              "focus_y": 0.285,
+              "zoom": 1.2,
+              "rotate": 180
+            },
+            {
+              "clip": "IMG_5910",
+              "ss": 15.3,
+              "t": 4.0,
+              "speed": 2.0,
+              "focus": 0.429,
+              "focus_y": 0.503,
+              "zoom": 1.2
+            },
+            {
+              "clip": "IMG_5911",
+              "ss": 14.5,
+              "t": 4.0,
+              "speed": 2.0,
+              "focus": 0.492,
+              "focus_y": 0.754,
+              "zoom": 1.2
+            },
+            {
+              "clip": "IMG_5912",
+              "ss": 4.0,
+              "t": 4.0,
+              "speed": 2.0,
+              "focus": 0.594,
+              "focus_y": 0.442,
+              "zoom": 1.2
+            },
+            {
+              "clip": "IMG_5912",
+              "ss": 25.2,
+              "t": 4.0,
+              "speed": 2.0,
+              "focus": 0.534,
+              "focus_y": 0.433,
+              "zoom": 1.2
+            },
+            {
+              "clip": "IMG_5913",
+              "ss": 0.5,
+              "t": 4.0,
+              "speed": 2.0,
+              "focus": 0.574,
+              "focus_y": 0.547,
+              "zoom": 1.2
+            },
+            {
+              "clip": "IMG_5913",
+              "ss": 23.5,
+              "t": 4.0,
+              "speed": 2.0,
+              "focus": 0.577,
+              "focus_y": 0.569,
+              "zoom": 1.2
+            }
+          ]
+        },
+        {
+          "caption": "Base colours done. See you in part 3!",
+          "montage": [
+            {
+              "clip": "IMG_5919",
+              "ss": 20.0,
+              "t": 1.3,
+              "speed": 1.0,
+              "focus": 0.6,
+              "focus_y": 0.6
+            },
+            {
+              "photo": "marine-done-5919",
+              "dur": 2.6,
+              "fit": false,
+              "crop": [
+                0.4,
+                0.15,
+                0.8,
+                1.0
+              ],
+              "zoom": "none"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "music": "Jeremy Korpas - Game On.mp3",
+  "bgm": {
+    "short-1": {
+      "track": "/Users/devon/Downloads/toy repair/bgm/Jeremy Korpas - Game On.mp3",
+      "start": 0,
+      "length": 131.2,
+      "loop": true
+    },
+    "short-2": {
+      "track": "/Users/devon/Downloads/toy repair/bgm/Jeremy Korpas - Game On.mp3",
+      "start": 0,
+      "length": 134.866667,
+      "loop": true
+    }
+  }
+}

@@ -44,6 +44,7 @@ Shot fields:
                  frame's orientation, blurred fill only when it doesn't.
   focus          crop centre as a fraction: x for cover crops (default 0.5)
   focus_y        crop centre y fraction (default 0.5)
+  zoom           clip: a number above 1 crops that much closer around focus/focus_y
   crop           photo: [x0, y0, x1, y1] fractions to zoom into first (e.g. one paint
                  bottle); then cropped to the frame as usual
   blur           list of [x0, y0, x1, y1] boxes (fractions of the output frame) to blur,
@@ -295,7 +296,8 @@ def frame_filter(w, h, W, H, shot, vertical):
         # landscape clip in a vertical frame is cropped; portrait clip in a 16:9 frame is filled
         fit = (not vertical) and h > w
     if not fit:
-        s = max(W / w, H / h)
+        z = shot.get("zoom")
+        s = max(W / w, H / h) * (z if isinstance(z, (int, float)) and z > 1 else 1)
         sw, sh = math.ceil(w * s / 2) * 2, math.ceil(h * s / 2) * 2
         x = min(max(0, round(sw * fx - W / 2)), sw - W)
         y = min(max(0, round(sh * fy - H / 2)), sh - H)

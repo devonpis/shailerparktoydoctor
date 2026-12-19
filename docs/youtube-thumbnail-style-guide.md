@@ -74,7 +74,7 @@ Crops are `left,top,right,bottom` fractions from 0 to 1. Use `--before-rotate` o
 
 ### Shorts thumbnails
 
-A Shorts thumbnail is **one full-frame work-in-progress shot plus the title**: no before/after split and no badges (owner's choice, 2026-12-05). Pick a sharp frame of the step that Short is about (a video frame is fine) The title always sits in the **same place** on every Shorts thumbnail: centred at 14% of the height, which is the script's default. Don't pass `--hook-y`. If the title would cover the work, pick another frame or crop instead of moving the title (owner's request, 2026-12-07):
+A Shorts thumbnail is **one full-frame work-in-progress shot plus the title**: no before/after split and no badges (owner's choice, 2026-12-05). Pick a sharp frame of the step that Short is about (a video frame is fine) The title always sits in the **same place** on every Shorts thumbnail: centred at 22% of the height, which is the script's default; it was 14% until 2026-12-17, when the owner moved it down because YouTube can crop the top of a Shorts thumbnail. Don't pass `--hook-y`. If the title would cover the work, pick another frame or crop instead of moving the title (owner's request, 2026-12-07):
 
 ```bash
 python3 -I scripts/make-youtube-thumbnail.py --vertical --wip frame.jpg --wip-crop 0.30,0,0.64,1 --hook "RUBBER RESCUE" --out shorts/<name>-short-1-thumbnail.jpg

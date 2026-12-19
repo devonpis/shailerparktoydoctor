@@ -1,5 +1,7 @@
 # YouTube release schedule
 
+> **No longer maintained (owner, 2026-12-19).** Long videos now go out every Saturday and Shorts every Monday and Thursday; the owner sets the dates. This file is kept as a record up to 2026-12-19.
+
 The calendar for repair videos whose release dates were suggested by the agent. Check it before suggesting a publish date for a new video, and add each new release here.
 
 All times are **Brisbane time (AEST, UTC+10, no daylight saving)**.
