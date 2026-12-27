@@ -1137,6 +1137,32 @@
     "endDate": "2025-07-06"
   },
   {
+    "id": "0095",
+    "folder": "0095 - My Pal 2 robot",
+    "projectName": "Toy Biz “My Pal 2” robot",
+    "title": "Dead 1991 Toy Biz “My Pal 2” talking robot, repaired to talk, move and stand on his own two feet again",
+    "tags": [
+      "My Pal 2",
+      "Toy Biz",
+      "talking robot",
+      "robot",
+      "1990s toy",
+      "vintage toy",
+      "electronic toy",
+      "circuit board repair",
+      "gearbox repair",
+      "battery corrosion",
+      "toy repair"
+    ],
+    "skills": [
+      "electronic",
+      "mechanical"
+    ],
+    "thumbnail": "/projects/0095%20-%20My%20Pal%202%20robot/hero.jpeg",
+    "url": "/projects/0095%20-%20My%20Pal%202%20robot/",
+    "endDate": "2026-03-29"
+  },
+  {
     "id": "0094",
     "folder": "0094 - Ducksley",
     "projectName": "Russ Ducksley singing duck",

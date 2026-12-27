@@ -1,11 +1,11 @@
 {
   "isTemplate": false,
-  "projectName": "Toy Biz My Pal 2 robot",
-  "title": "Toy Biz My Pal 2 — electronics and mechanism repair",
-  "startDate": "2026-02-27",
-  "endDate": "2026-03-02",
-  "status": "WIP",
-  "webpageUrl": null,
+  "projectName": "Toy Biz “My Pal 2” robot",
+  "title": "Dead 1991 Toy Biz “My Pal 2” talking robot, repaired to talk, move and stand on his own two feet again",
+  "startDate": "2026-01-28",
+  "endDate": "2026-03-29",
+  "status": "DONE",
+  "webpageUrl": "https://sptoydoctor.com.au/projects/0095%20-%20My%20Pal%202%20robot/",
   "facebookUrl": null,
   "instagramUrl": null,
   "threadUrl": null,
@@ -14,16 +14,23 @@
   "tags": [
     "My Pal 2",
     "Toy Biz",
+    "talking robot",
     "robot",
-    "interactive"
+    "1990s toy",
+    "vintage toy",
+    "electronic toy",
+    "circuit board repair",
+    "gearbox repair",
+    "battery corrosion",
+    "toy repair"
   ],
   "skills": [
     "electronic",
     "mechanical"
   ],
-  "description": "Toy Biz My Pal 2 talking robot — gearbox, motor, and wiring repair so face movement, games, and voice work again.",
-  "itemDetails": "Toy Biz My Pal 2 talking robot (circa 1991–1993) was marketed as an interactive playmate: voice-activated speech, chest buttons for games such as Simon Says, and motorized face parts (eyes, ears, nose, mouth).\n\nThe shell uses blue, yellow, and white moulded plastic with a clear dome head. Internally: DC motor, multi-stage gearboxes, tension springs for articulation, and a wiring harness to the head dome. After decades, stripped gears, broken spring mounts, loose wires, and corroded contacts are common.",
-  "repairDetails": null,
+  "description": "This 1991 Toy Biz “My Pal 2” talking robot arrived dead, with no sound and no movement, and he couldn't stand up. Leaking batteries had corroded his contacts, transistors on his circuit board had failed, gears had slipped out of place and a clip in his hip was broken. After repairs to his electronics, gearbox, head and hip, he talks, turns his head, plays his games and stands on his own two feet again.",
+  "itemDetails": "“My Pal 2” is an electronic talking robot made by Toy Biz in 1991. His manual calls him the first talking, interactive robot that asks a child to play. He has a clear dome head with moving eyes and mouth, a nose that lights up, and wheels in his blue and white sneakers.\n\nThe buttons on his chest play games such as “Follow Me” and “My Pal 2 Says”, which is like Simon Says. He also has a ring toss lever on his head, a throwing arm, a tickle spot on his side, and a nightlight button on the side of his head. A knob on his hip switches between barking and chattering as he rolls along. Originally, a basketball hoop clipped onto the hatch on his tummy, and he made a sound when the ball hit it or went through.",
+  "repairDetails": "He arrived with no sound and no movement, and could only sit. The battery contacts were badly corroded by leaking batteries, but he stayed silent and still even on an external power supply. The transistors that drive the speaker and the motor were faulty, so they were all replaced, and the wires were secured with hot glue. After that he could talk, but his head moved only a little, and very slowly.\n\nThe main gearbox was opened next. The gears had no cracks, but some had slipped out of position and they were a bit dry. They were put back in place and lubricated, and the parts linking the gearbox to his head were lined up again.\n\nThe button on the side of his head still didn't respond, and his eyes and mouth hardly moved. Inside the head, a wire had come off the switch and was soldered back on. The small teeth that move his eyes and mouth were realigned and lubricated.\n\nThe broken hip joint was repaired so he can stand, the battery contacts were cleaned, the wiring was tidied, and he had a good clean all over. Last of all, his old nose bulb was swapped for a yellow LED.",
   "googleReview": null,
   "importance": null
 }
