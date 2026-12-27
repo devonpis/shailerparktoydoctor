@@ -1,0 +1,36 @@
+{
+  "isTemplate": false,
+  "projectName": "Flappy the elephant broken ear gear",
+  "title": "GUND Flappy the Elephant with one ear that would not move, fixed with a 3D printed gear",
+  "startDate": "2026-11-26",
+  "endDate": "2026-12-18",
+  "status": "DONE",
+  "webpageUrl": "https://sptoydoctor.com.au/projects/0152%20-%20Flappy%20the%20elephant%20broken%20ear%20gear/",
+  "facebookUrl": null,
+  "instagramUrl": null,
+  "threadUrl": null,
+  "youtubeUrl": null,
+  "youtubeShortUrl": "https://www.youtube.com/shorts/8-8xMpVtFG8",
+  "additionalYoutubeUrls": [],
+  "tags": [
+    "GUND",
+    "Flappy the Elephant",
+    "animated plush",
+    "singing elephant",
+    "peek-a-boo toy",
+    "3D printed gear",
+    "bevel gear",
+    "polycarbonate",
+    "plush toy repair",
+    "toy repair"
+  ],
+  "skills": [
+    "needlework",
+    "mechanical"
+  ],
+  "description": "Flappy, a singing elephant by GUND, arrived with one ear that would not move. Inside his head, one small gear had split in half. Joining it with staples worked at first, but the gear soon broke again. We then designed a new gear and 3D printed it in polycarbonate, and now both ears flap as he sings and plays peek-a-boo.",
+  "itemDetails": "This is Flappy the Elephant, an animated soft toy by GUND. He is about 30 cm tall, with soft grey fabric and big floppy ears. Pressing one foot makes him sing \"Do Your Ears Hang Low?\" while his ears flap. Pressing the other starts a game of peek-a-boo, with his ears covering his eyes.\n\nGUND is one of the oldest soft toy makers in America. It was founded by Adolf Gund in 1898 and became part of the Canadian toy company Spin Master in 2018.",
+  "repairDetails": "Flappy sang normally, but only one ear moved. We opened the seam at the back and lifted out the mechanism inside his head. In the gearbox, the small gear that drives one ear had split in half. It is a 45° bevel gear with a square hole for a square shaft, and a replacement is very hard to find.\n\nFor the first repair, we joined the two halves with two staples, heated with a soldering iron and pressed into the plastic. Both ears moved again, but after some use the gear broke once more because it could not take the load.\n\nFor the second repair, we made a 3D model of the gear and printed it in polycarbonate, a plastic strong enough for the job. The new gear was pushed onto the 2.5 mm square shaft and the gearbox was put back together. With both ears moving, the mechanism went back into his head and the seam was sewn closed by hand.",
+  "googleReview": null,
+  "importance": null
+}
