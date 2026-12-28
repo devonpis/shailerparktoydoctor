@@ -9,8 +9,11 @@
   "facebookUrl": "https://www.facebook.com/1106015722594591_122113416165321737",
   "instagramUrl": "https://www.instagram.com/p/DcS5NmDFX4z/",
   "threadUrl": "https://www.threads.com/@sptoydoctor/post/DcS5Whqj_RC",
-  "youtubeUrl": "https://www.youtube.com/watch?v=xLwEOaOn3Dc&t=17s",
+  "youtubeUrl": "https://www.youtube.com/watch?v=GADhv7MQTro",
   "youtubeShortUrl": null,
+  "additionalYoutubeUrls": [
+    "https://www.youtube.com/watch?v=xLwEOaOn3Dc"
+  ],
   "tags": [
     "Simpsons",
     "Homer",
