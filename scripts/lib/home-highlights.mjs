@@ -82,6 +82,7 @@ export function enrichProjectRow(row) {
     skills,
     storyDescription: config.description || '',
     importance: readImportance(config),
+    homeImage: config.homeImage || '',
   };
 }
 
@@ -91,7 +92,10 @@ export function selectHighlights(enrichedRows) {
 
 export async function renderLeadStoryBlock(project, description) {
   const name = escapeHtml(project.projectName || project.title || 'Project');
-  const thumb = project.thumbnail || '';
+  // Optional wide crop for the lead story ("homeImage" in config.json, a file in the project folder).
+  const thumb = project.homeImage
+    ? `/projects/${encodeURIComponent(project.folder)}/${encodeURIComponent(project.homeImage)}`
+    : project.thumbnail || '';
   const url = escapeHtml(project.url || '#');
   const body = boldToyDoctorInHtmlFragment(linkifyDescription(description));
   const badges = overlayBadgesHtml(project.skills);

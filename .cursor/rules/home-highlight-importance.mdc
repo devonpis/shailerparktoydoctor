@@ -32,6 +32,8 @@ Selection rules:
 
 Legacy field **`priority`** is ignored.
 
+Optional **`homeImage`** (file name in the project folder, e.g. `home-hero.jpeg`): a wide 16:9 crop used only for the **lead story**, so an upright hero photo doesn't make it too tall.
+
 ## On-demand workflow (owner + agent)
 
 When the owner names projects and importance values:

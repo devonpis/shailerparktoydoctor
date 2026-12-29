@@ -1438,6 +1438,17 @@ h3.project-subtitle {
   border: 0;
 }
 
+/* Home page: featured videos (Watch Our Repair Demos) */
+.page-main .home-videos .home-video__title {
+  max-width: none;
+  margin: 0.75rem 0 0;
+  padding-left: 0;
+  padding-right: 0;
+  font-size: 1.15rem;
+  font-weight: 700;
+  text-align: center;
+}
+
 .project-prose {
   margin-top: 2.5rem;
 }
