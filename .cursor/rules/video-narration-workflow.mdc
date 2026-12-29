@@ -1,38 +1,13 @@
 ---
-description: Generic repair-video approach — picture, kid narration, optional music, YouTube copy (media stays outside git)
-globs: docs/video-narration-workflow.md,scripts/compress-video-for-upload.mjs
+description: Repair videos and Shorts — storyboard, build, thumbnail, YouTube copy (media stays outside git)
+globs: docs/video-narration-workflow.md,scripts/video/**,scripts/make-youtube-thumbnail.py,scripts/compress-video-for-upload.mjs
 alwaysApply: false
 ---
 
-# Repair video (generic)
+# Repair video
 
-Use when the owner is editing a **repair video**, recording **kid narration**, adding **music**, drafting **YouTube** text, or turning a finished video into a **website project**.
+Before making or changing a repair video, Short, thumbnail or YouTube text, read [`docs/video-narration-workflow.md`](../../docs/video-narration-workflow.md) and follow it. It holds all the rules; don't repeat them here.
 
-**Full guide:** [`docs/video-narration-workflow.md`](../../docs/video-narration-workflow.md)
-
-Each repair’s clips, length, speed, cuts, and script are decided for **that** job. Do not reuse another video’s timestamps or edit choices.
-
-Media stays in a local folder (`~/Downloads/toy repair/<name>/`). Do not commit raw video.
-
-## Order of work
-
-1. **Picture** — use the clips they provided so the whole repair is shown, not only the first file. Landscape 1080p. Speed up only when they ask. Keep a picture-only file.
-2. **Script** — short kid lines for the beats on this cut. Times move after every cut or still-length change.
-3. **Narration** — one take or one file per line, whichever they added. Opening stills match the spoken length plus about one second when they ask.
-4. **Music** — only if they added a track. Voice clearly louder. No loop and no fade unless they ask.
-5. **YouTube** — title, description with chapters, hashtags, and Studio tags in chat. They upload. Store `youtubeUrl` / `youtubeShortUrl` when they send links.
-6. **Website project** — only when asked. `status` stays **WIP**. No story page and no publish until they set **DONE** and say `publish <id> to webpage`.
-
-## Do not
-
-- Commit raw `*.mp4` / `VID_*` / large exports unless they explicitly ask.
-- Apply social-carousel image order to the long video.
-- Upload to YouTube, or publish the website/social post, without an explicit instruction.
-- Set `status` to **DONE** from the video alone.
-
-## ffmpeg
-
-- Prefer `$HOME/.local/bin/ffmpeg` and `ffprobe`.
-- Shell loops: **`-nostdin`**.
-- Speed-up: `-ss` and `-t` **before** `-i`, then `setpts`.
-- Concat lists: quote paths that contain spaces.
+- Don't commit raw video or large exports.
+- Don't upload to YouTube, or publish the website or a social post, without an explicit instruction.
+- Don't set `status` to **DONE** from the video alone.

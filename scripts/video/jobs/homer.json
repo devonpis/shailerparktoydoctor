@@ -1,0 +1,1293 @@
+{
+  "name": "homer",
+  "folder": "~/Downloads/toy repair/0055 - homer",
+  "photo_zoom": "in",
+  "dissolve": 0.5,
+  "duck": 0.9,
+  "music": "Musics For everyday - Typical New York Jazz.mp3",
+  "music_level": -5,
+  "main": [
+    {
+      "clip": "20260131_084754",
+      "ss": 135.1,
+      "t": 7.2,
+      "caption": "Ho ho ho! Meet Homer, the life-size singing, dancing Santa.",
+      "crop": [
+        0.0,
+        0.0,
+        0.86,
+        0.96
+      ],
+      "sound": true,
+      "duck": 1,
+      "fit": true,
+      "part": "Meet Homer"
+    },
+    {
+      "photo": "IMG_20260128_225821",
+      "caption": "He was made by Gemmy in the early 2000s, and stands about 50 inches (127 cm) tall.",
+      "crop": [
+        0,
+        0.07,
+        0.8,
+        0.4075
+      ],
+      "fit": false,
+      "part": "Meet Homer"
+    },
+    {
+      "clip": "20260131_084754",
+      "ss": 8,
+      "t": 7,
+      "caption": "He turns his head, swings his hips and arms, and sings Christmas songs.",
+      "crop": [
+        0.0,
+        0.0,
+        0.86,
+        0.96
+      ],
+      "fit": true,
+      "part": "Meet Homer"
+    },
+    {
+      "clip": "20260131_084754",
+      "ss": 78,
+      "t": 6.5,
+      "caption": "And this one is special. He is the Australian edition.",
+      "crop": [
+        0.02,
+        0.065,
+        0.86,
+        0.3308
+      ],
+      "fit": false,
+      "part": "The Australian edition"
+    },
+    {
+      "clip": "20260131_084754",
+      "ss": 104,
+      "t": 8,
+      "caption": "He was only sold in Australia, and his face is different from the usual US version.",
+      "crop": [
+        0.0,
+        0.07,
+        0.95,
+        0.3706
+      ],
+      "fit": false,
+      "part": "The Australian edition"
+    },
+    {
+      "clip": "20260131_084754",
+      "ss": 112,
+      "t": 7.5,
+      "caption": "Collectors say he has the face of Gemmy's barbecue Homer, with a Santa hat on top.",
+      "crop": [
+        0.0,
+        0.05,
+        1.0,
+        0.3664
+      ],
+      "fit": false,
+      "part": "The Australian edition"
+    },
+    {
+      "clip": "20260131_084754",
+      "ss": 58,
+      "t": 7,
+      "caption": "Even the box showed a picture of the other Homer!",
+      "crop": [
+        0.0,
+        0.0,
+        0.86,
+        0.96
+      ],
+      "fit": true,
+      "part": "The Australian edition"
+    },
+    {
+      "photo": "IMG_20251201_114910",
+      "caption": "But this is how he came to us: head off, silent and \"dead\". No movement at all.",
+      "fit": true,
+      "dur": 6.5,
+      "part": "What was wrong"
+    },
+    {
+      "photo": "IMG_20251219_140411",
+      "caption": "His head had snapped off at the neck.",
+      "dur": 5,
+      "part": "What was wrong"
+    },
+    {
+      "photo": "IMG_20251201_131645",
+      "caption": "This is where it should sit. The plastic neck joint had broken right off.",
+      "crop": [
+        0.13,
+        0,
+        0.73,
+        0.45
+      ],
+      "fit": false,
+      "dur": 5.5,
+      "part": "What was wrong"
+    },
+    {
+      "photo": "IMG_20251201_114802",
+      "caption": "The springs in his legs were stuck down, so his whole body sat too low.",
+      "crop": [
+        0,
+        0.2,
+        1,
+        1
+      ],
+      "fit": true,
+      "dur": 6,
+      "part": "What was wrong"
+    },
+    {
+      "photo": "IMG_20251201_120159",
+      "caption": "One arm was broken and falling off. The plastic tube that holds it had snapped.",
+      "crop": [
+        0,
+        0.02,
+        1,
+        0.4419
+      ],
+      "fit": false,
+      "circle": [
+        0.36,
+        0.4,
+        0.085,
+        0.17
+      ],
+      "dur": 6.5,
+      "part": "What was wrong"
+    },
+    {
+      "photo": "IMG_20251201_120208",
+      "caption": "He was silent because the speaker wire had come off.",
+      "crop": [
+        0.38,
+        0,
+        0.83,
+        0.3375
+      ],
+      "fit": false,
+      "circle": [
+        0.47,
+        0.17,
+        0.12,
+        0.15
+      ],
+      "dur": 6,
+      "part": "What was wrong"
+    },
+    {
+      "photo": "IMG_20251201_114802",
+      "caption": "And his base was cracked and brittle.",
+      "crop": [
+        0,
+        0.57,
+        1,
+        0.9919
+      ],
+      "fit": false,
+      "dur": 5,
+      "part": "What was wrong"
+    },
+    {
+      "photo": "IMG_20251201_120140",
+      "caption": "So there were two big jobs: get him moving, singing and dancing again, then make him look good.",
+      "fit": true,
+      "dur": 7,
+      "part": "What was wrong"
+    },
+    {
+      "photo": "IMG_20251201_115144",
+      "caption": "Stage one, the mechanics. His clothes are held on with cable ties at the neck, hands and feet.",
+      "crop": [
+        0,
+        0.25,
+        1,
+        0.6719
+      ],
+      "fit": false,
+      "dur": 7,
+      "part": "Stage 1: taking him apart"
+    },
+    {
+      "photo": "IMG_20251201_120140",
+      "caption": "Under the suit is a hard body shell, with the speaker in his chest.",
+      "crop": [
+        0.1,
+        0.13,
+        0.8,
+        0.4253
+      ],
+      "fit": false,
+      "dur": 6,
+      "part": "Stage 1: taking him apart"
+    },
+    {
+      "photo": "IMG_20251201_120147",
+      "caption": "Inside the shell is the frame that makes him dance.",
+      "crop": [
+        0,
+        0.33,
+        1,
+        0.7519
+      ],
+      "fit": false,
+      "dur": 5.5,
+      "part": "Stage 1: taking him apart"
+    },
+    {
+      "photo": "IMG_20251201_120152",
+      "caption": "This is the arm's shoulder joint. It carries the whole weight of the arm.",
+      "circle": [
+        0.6,
+        0.45,
+        0.075,
+        0.15
+      ],
+      "dur": 6.5,
+      "part": "Stage 1: taking him apart"
+    },
+    {
+      "photo": "IMG_20251206_075541",
+      "caption": "A few screws at the shoulders hold the shell on.",
+      "crop": [
+        0,
+        0.18,
+        1,
+        0.6019
+      ],
+      "fit": false,
+      "dur": 5,
+      "part": "Stage 1: taking him apart"
+    },
+    {
+      "photo": "IMG_20251206_080913",
+      "caption": "And here is his skeleton, standing on two spring legs.",
+      "crop": [
+        0.05,
+        0,
+        0.95,
+        0.9
+      ],
+      "fit": true,
+      "dur": 6,
+      "part": "Stage 1: taking him apart"
+    },
+    {
+      "photo": "IMG_20251201_120205",
+      "caption": "There are several springs in his legs and body, to help lift him up.",
+      "dur": 5,
+      "part": "Stage 1: springs and body motor"
+    },
+    {
+      "photo": "IMG_20251201_120208",
+      "caption": "Looking up from his legs, into his body...",
+      "pan": [
+        [
+          0,
+          0.25,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0.75
+        ]
+      ],
+      "dur": 7,
+      "part": "Stage 1: springs and body motor"
+    },
+    {
+      "photo": "IMG_20251201_120208",
+      "caption": "...the springs up here were squashed down and jammed.",
+      "crop": [
+        0.35,
+        0.1,
+        0.77,
+        0.415
+      ],
+      "fit": false,
+      "circle": [
+        0.476,
+        0.57,
+        0.1,
+        0.22
+      ],
+      "dur": 6,
+      "part": "Stage 1: springs and body motor"
+    },
+    {
+      "photo": "IMG_20251206_075217",
+      "caption": "With the shell off, we could finally reach them.",
+      "crop": [
+        0,
+        0.05,
+        1,
+        0.4719
+      ],
+      "fit": false,
+      "dur": 5,
+      "part": "Stage 1: springs and body motor"
+    },
+    {
+      "photo": "IMG_20251220_134450",
+      "caption": "After some pulling and wiggling by hand, the springs moved freely again.",
+      "crop": [
+        0,
+        0.05,
+        1,
+        0.4719
+      ],
+      "fit": false,
+      "dur": 6,
+      "part": "Stage 1: springs and body motor"
+    },
+    {
+      "photo": "IMG_20251201_120208",
+      "caption": "Up here too: the body motor and its pulley, which also needed fixing.",
+      "crop": [
+        0.05,
+        0,
+        0.47,
+        0.315
+      ],
+      "fit": false,
+      "circle": [
+        0.41,
+        0.32,
+        0.17,
+        0.3
+      ],
+      "dur": 6.5,
+      "part": "Stage 1: springs and body motor"
+    },
+    {
+      "photo": "IMG_20251219_205050",
+      "caption": "The motor gearbox was loose and wobbly, so we fixed it back in place.",
+      "crop": [
+        0,
+        0.25,
+        1,
+        1.0
+      ],
+      "fit": false,
+      "dur": 6,
+      "part": "Stage 1: springs and body motor"
+    },
+    {
+      "photo": "IMG_20251219_205046",
+      "caption": "The pulley got a new rubber belt too. (Sorry, no photos of that part!)",
+      "crop": [
+        0,
+        0.54,
+        1,
+        0.9619
+      ],
+      "fit": false,
+      "dur": 6,
+      "part": "Stage 1: springs and body motor"
+    },
+    {
+      "photo": "IMG_20251206_075834",
+      "caption": "His right arm was still good, so it showed us how the joint should look.",
+      "crop": [
+        0,
+        0.12,
+        1,
+        0.5419
+      ],
+      "fit": false,
+      "dur": 6,
+      "part": "Stage 1: the shoulder"
+    },
+    {
+      "photo": "export/clean/arm-joint.jpg",
+      "caption": "The broken tube in his arm joint was rebuilt with PC-11 epoxy.",
+      "circle": [
+        0.495,
+        0.49,
+        0.17,
+        0.31
+      ],
+      "dur": 6.5,
+      "part": "Stage 1: the shoulder"
+    },
+    {
+      "photo": "IMG_20251220_134130",
+      "caption": "The cracked shoulder got a metal strip, screws and steel wire.",
+      "crop": [
+        0,
+        0.25,
+        1,
+        0.6719
+      ],
+      "fit": false,
+      "dur": 6,
+      "part": "Stage 1: the shoulder"
+    },
+    {
+      "clip": "20260128_214739",
+      "ss": 0.3,
+      "t": 6.2,
+      "caption": "Body back together, and the speaker wire is joined for now. Time to test arms and sound!",
+      "crop": [
+        0,
+        0.19,
+        1,
+        0.5064
+      ],
+      "fit": false,
+      "sound": true,
+      "part": "Testing the body"
+    },
+    {
+      "photo": "IMG_20260124_200311",
+      "caption": "Now the neck. The broken joint is rebuilt with epoxy...",
+      "crop": [
+        0,
+        0.3,
+        1,
+        0.7219
+      ],
+      "fit": false,
+      "dur": 6,
+      "part": "The neck joint"
+    },
+    {
+      "photo": "IMG_20251219_183900",
+      "caption": "...and held with metal brackets and screws.",
+      "dur": 6.5,
+      "part": "The neck joint"
+    },
+    {
+      "photo": "IMG_20260124_200138",
+      "caption": "And his head goes back on.",
+      "dur": 5,
+      "part": "The neck joint"
+    },
+    {
+      "photo": "IMG_20251219_235841",
+      "caption": "Next, the base. His feet had come away from it. Many of the screw holes had broken.",
+      "crop": [
+        0,
+        0.3,
+        1,
+        0.7219
+      ],
+      "fit": false,
+      "rotate": 180,
+      "dur": 6.5,
+      "part": "Fixing the base"
+    },
+    {
+      "photo": "IMG_20251220_000150",
+      "caption": "The circuit board lives inside the base.",
+      "crop": [
+        0,
+        0.55,
+        1,
+        0.9719
+      ],
+      "fit": false,
+      "dur": 5,
+      "part": "Fixing the base"
+    },
+    {
+      "photo": "IMG_20251220_000727",
+      "caption": "And we found an old tenant. A spider had moved in, a long time ago.",
+      "crop": [
+        0,
+        0.25,
+        1,
+        0.6719
+      ],
+      "fit": false,
+      "dur": 6,
+      "part": "Fixing the base"
+    },
+    {
+      "photo": "IMG_20260125_012717",
+      "caption": "The base was too light and flimsy for all that dancing.",
+      "crop": [
+        0,
+        0,
+        0.9,
+        0.8
+      ],
+      "fit": true,
+      "dur": 6,
+      "part": "Fixing the base"
+    },
+    {
+      "photo": "IMG_20260125_012717",
+      "caption": "So we added a piece of pine inside, for strength and extra weight.",
+      "crop": [
+        0.1,
+        0.08,
+        0.9,
+        0.4175
+      ],
+      "fit": false,
+      "dur": 6,
+      "part": "Fixing the base"
+    },
+    {
+      "photo": "IMG_20260125_013021",
+      "caption": "Screws go right through the base into the timber.",
+      "crop": [
+        0,
+        0.12,
+        1,
+        0.5419
+      ],
+      "fit": false,
+      "dur": 5.5,
+      "part": "Fixing the base"
+    },
+    {
+      "clip": "export/clean/first-test.mp4",
+      "ss": 0.3,
+      "t": 8,
+      "caption": "A first test, with everything just held together for now. He sings and dances again!",
+      "sound": true,
+      "fit": true,
+      "part": "First test"
+    },
+    {
+      "clip": "export/clean/first-test.mp4",
+      "ss": 8.4,
+      "t": 6.3,
+      "caption": "It is so good to hear his voice again!",
+      "crop": [
+        0,
+        0.085,
+        1,
+        0.4014
+      ],
+      "fit": false,
+      "sound": true,
+      "part": "First test"
+    },
+    {
+      "clip": "export/clean/first-test.mp4",
+      "ss": 14.8,
+      "t": 6,
+      "caption": "But look closely. His head hardly turns.",
+      "crop": [
+        0.05,
+        0.08,
+        0.95,
+        0.3648
+      ],
+      "fit": false,
+      "part": "First test"
+    },
+    {
+      "clip": "20260124_173848",
+      "ss": 113.5,
+      "t": 6.5,
+      "caption": "So, apart he comes again, lol! A good chance to show you how it is done.",
+      "crop": [
+        0.09,
+        0.28,
+        0.75,
+        0.4888
+      ],
+      "fit": false,
+      "part": "Taking him apart again"
+    },
+    {
+      "clip": "20260124_173848",
+      "ss": 121,
+      "t": 8,
+      "caption": "He was only put together for the test, so his head just unscrews.",
+      "crop": [
+        0.09,
+        0.28,
+        0.75,
+        0.4888
+      ],
+      "fit": false,
+      "speed": 1.3,
+      "part": "Taking him apart again"
+    },
+    {
+      "clip": "20260124_174408",
+      "ss": 9.6,
+      "t": 2.6,
+      "caption": "And off it comes.",
+      "crop": [
+        0,
+        0.31,
+        1,
+        0.6264
+      ],
+      "fit": false,
+      "part": "Taking him apart again"
+    },
+    {
+      "clip": "20260124_174408",
+      "ss": 52,
+      "t": 8,
+      "caption": "The coat rolls up, so we can reach his arms.",
+      "crop": [
+        0,
+        0.29,
+        0.8,
+        0.5431
+      ],
+      "fit": false,
+      "speed": 1.3,
+      "part": "Taking him apart again"
+    },
+    {
+      "clip": "20260124_174559",
+      "ss": 3.5,
+      "t": 2.3,
+      "caption": "The arm is fixed deep inside.",
+      "crop": [
+        0,
+        0.12,
+        1,
+        0.4364
+      ],
+      "fit": false,
+      "speed": 0.7,
+      "part": "Taking him apart again"
+    },
+    {
+      "clip": "20260124_174620",
+      "ss": 110,
+      "t": 8,
+      "caption": "One screw at the shoulder sets it free.",
+      "crop": [
+        0,
+        0.12,
+        1,
+        0.4364
+      ],
+      "fit": false,
+      "speed": 1.3,
+      "part": "Taking him apart again"
+    },
+    {
+      "clip": "20260124_174620",
+      "ss": 205,
+      "t": 8,
+      "caption": "More screws are hiding under the foam on his shoulders.",
+      "crop": [
+        0,
+        0.12,
+        1,
+        0.4364
+      ],
+      "fit": false,
+      "speed": 1.3,
+      "part": "Taking him apart again"
+    },
+    {
+      "clip": "20260124_174620",
+      "ss": 270,
+      "t": 8,
+      "caption": "And a few more at the front.",
+      "crop": [
+        0,
+        0.14,
+        1,
+        0.4564
+      ],
+      "fit": false,
+      "speed": 1.4,
+      "part": "Taking him apart again"
+    },
+    {
+      "clip": "20260124_174620",
+      "ss": 369.0,
+      "t": 2.4,
+      "caption": "The shell lifts off, and there is the frame again.",
+      "crop": [
+        0,
+        0.18,
+        1,
+        0.4964
+      ],
+      "fit": false,
+      "speed": 0.57,
+      "part": "Taking him apart again"
+    },
+    {
+      "clip": "20260124_174620",
+      "ss": 402,
+      "t": 8,
+      "caption": "The speaker wire is on a temporary connector, so it comes off easily. We'll solder it at the end.",
+      "crop": [
+        0,
+        0.34,
+        1,
+        0.6564
+      ],
+      "fit": false,
+      "speed": 1.3,
+      "part": "Taking him apart again"
+    },
+    {
+      "photo": "IMG_20251219_205059",
+      "caption": "This small motor turns his head, through a gearbox in his neck.",
+      "crop": [
+        0,
+        0.4,
+        1,
+        0.8219
+      ],
+      "fit": false,
+      "dur": 5,
+      "part": "The neck gearbox"
+    },
+    {
+      "clip": "20260124_175505",
+      "ss": 2.5,
+      "t": 7,
+      "caption": "To open the gearbox: more screws!",
+      "crop": [
+        0,
+        0.18,
+        1,
+        0.4964
+      ],
+      "fit": false,
+      "speed": 1.3,
+      "part": "The neck gearbox"
+    },
+    {
+      "clip": "20260124_175505",
+      "ss": 48.5,
+      "t": 6,
+      "caption": "The collar comes off...",
+      "crop": [
+        0,
+        0.32,
+        1,
+        0.6364
+      ],
+      "fit": false,
+      "speed": 1.2,
+      "part": "The neck gearbox"
+    },
+    {
+      "clip": "20260124_175505",
+      "ss": 84,
+      "t": 7,
+      "caption": "...then the last screws in the lid...",
+      "crop": [
+        0,
+        0.32,
+        1,
+        0.6364
+      ],
+      "fit": false,
+      "speed": 1.3,
+      "part": "The neck gearbox"
+    },
+    {
+      "clip": "20260124_175505",
+      "ss": 121,
+      "t": 9,
+      "caption": "...and the lid is off.",
+      "crop": [
+        0,
+        0.4,
+        1,
+        0.7164
+      ],
+      "fit": false,
+      "speed": 1.3,
+      "part": "The neck gearbox"
+    },
+    {
+      "photo": "IMG_20251221_233511",
+      "caption": "Can you see it? The small gear next to the motor had cracked.",
+      "crop": [
+        0,
+        0.3,
+        0.8,
+        0.6375
+      ],
+      "fit": false,
+      "circle": [
+        0.254,
+        0.51,
+        0.065,
+        0.12
+      ],
+      "dur": 6,
+      "part": "The neck gearbox"
+    },
+    {
+      "clip": "20260124_175854",
+      "ss": 9,
+      "t": 9.5,
+      "caption": "We took the gears out one by one.",
+      "crop": [
+        0,
+        0.42,
+        1,
+        0.7364
+      ],
+      "fit": false,
+      "speed": 1.4,
+      "part": "The neck gearbox"
+    },
+    {
+      "clip": "20260124_175854",
+      "ss": 31.6,
+      "t": 2.4,
+      "caption": "Here it is, split right through.",
+      "crop": [
+        0,
+        0.4,
+        1,
+        0.7164
+      ],
+      "fit": false,
+      "speed": 0.52,
+      "part": "The neck gearbox"
+    },
+    {
+      "clip": "20260124_180708",
+      "ss": 3,
+      "t": 8,
+      "caption": "A new gear goes onto the motor shaft.",
+      "crop": [
+        0,
+        0.48,
+        1,
+        0.7964
+      ],
+      "fit": false,
+      "speed": 1.3,
+      "part": "The neck gearbox"
+    },
+    {
+      "clip": "20260124_180708",
+      "ss": 21,
+      "t": 6,
+      "caption": "Then the other gears go back in...",
+      "crop": [
+        0,
+        0.48,
+        1,
+        0.7964
+      ],
+      "fit": false,
+      "speed": 1.2,
+      "part": "The neck gearbox"
+    },
+    {
+      "clip": "20260124_180708",
+      "ss": 45,
+      "t": 10,
+      "caption": "...each one in its place.",
+      "crop": [
+        0,
+        0.48,
+        1,
+        0.7964
+      ],
+      "fit": false,
+      "speed": 1.4,
+      "part": "The neck gearbox"
+    },
+    {
+      "clip": "export/clean/body-test.mp4",
+      "ss": 1,
+      "t": 8,
+      "caption": "Head back on, and a second test. The new belt we fitted earlier is working well.",
+      "crop": [
+        0,
+        0.02,
+        0.72,
+        0.62
+      ],
+      "fit": true,
+      "part": "Second test"
+    },
+    {
+      "clip": "export/clean/body-test.mp4",
+      "ss": 10,
+      "t": 8.5,
+      "caption": "It took some trial and error, until his body moved smoothly.",
+      "crop": [
+        0,
+        0.02,
+        0.72,
+        0.62
+      ],
+      "fit": true,
+      "part": "Second test"
+    },
+    {
+      "clip": "export/clean/head-turning.mp4",
+      "ss": 2,
+      "t": 8.5,
+      "caption": "And now his head turns properly!",
+      "crop": [
+        0,
+        0.03,
+        1,
+        0.3464
+      ],
+      "fit": false,
+      "part": "Second test"
+    },
+    {
+      "photo": "IMG_20260124_192524",
+      "caption": "Stage two, the looks. The sun had probably faded his face.",
+      "crop": [
+        0.045,
+        0,
+        0.95,
+        1
+      ],
+      "fit": true,
+      "dur": 6.5,
+      "part": "Stage 2: the cosmetics"
+    },
+    {
+      "photo": "IMG_20260124_192331",
+      "caption": "His eyes were dirty and yellowed.",
+      "dur": 5,
+      "part": "Stage 2: the cosmetics"
+    },
+    {
+      "photo": "IMG_20260126_162753",
+      "caption": "There were marks on his hands, so they got a good clean.",
+      "crop": [
+        0,
+        0,
+        1,
+        0.9
+      ],
+      "fit": true,
+      "dur": 6,
+      "part": "Stage 2: the cosmetics"
+    },
+    {
+      "photo": "IMG_20251222_111553",
+      "caption": "And his suit showed some wear and tear.",
+      "crop": [
+        0,
+        0.3,
+        1,
+        0.7219
+      ],
+      "fit": false,
+      "dur": 5,
+      "part": "Stage 2: the cosmetics"
+    },
+    {
+      "photo": "IMG_20260127_170027",
+      "caption": "The head comes off one more time, for a new paint job.",
+      "crop": [
+        0.25,
+        0.1,
+        0.85,
+        0.3531
+      ],
+      "fit": false,
+      "dur": 6,
+      "part": "Stage 2: the cosmetics"
+    },
+    {
+      "clip": "20260127_170105",
+      "ss": 9.3,
+      "t": 6.5,
+      "caption": "First, a light sanding, so the new paint will stick.",
+      "crop": [
+        0.12,
+        0.17,
+        0.97,
+        0.4389
+      ],
+      "fit": false,
+      "part": "Stage 2: the cosmetics"
+    },
+    {
+      "clip": "20260127_170847",
+      "ss": 3,
+      "t": 6.5,
+      "caption": "Masking tape protects the yellow around his beard.",
+      "crop": [
+        0.12,
+        0.2,
+        0.97,
+        0.4689
+      ],
+      "fit": false,
+      "part": "Stage 2: the cosmetics"
+    },
+    {
+      "clip": "20260127_170917",
+      "ss": 5,
+      "t": 5.4,
+      "caption": "It has to follow every curve.",
+      "crop": [
+        0,
+        0.16,
+        1,
+        0.4764
+      ],
+      "fit": false,
+      "part": "Stage 2: the cosmetics"
+    },
+    {
+      "photo": "20260127_180450",
+      "caption": "Everything is covered, except the beard.",
+      "crop": [
+        0,
+        0.3,
+        1,
+        0.6165
+      ],
+      "fit": false,
+      "dur": 5.5,
+      "part": "Stage 2: the cosmetics"
+    },
+    {
+      "clip": "20260127_180612",
+      "ss": 17.8,
+      "t": 4.6,
+      "caption": "Outside, a coat of grey primer goes on.",
+      "crop": [
+        0,
+        0.25,
+        1,
+        0.5664
+      ],
+      "fit": false,
+      "part": "Stage 2: the cosmetics"
+    },
+    {
+      "clip": "20260127_180721",
+      "ss": 3.9,
+      "t": 2.8,
+      "caption": "Light coats, from every side.",
+      "crop": [
+        0,
+        0.36,
+        0.85,
+        0.6289
+      ],
+      "fit": false,
+      "speed": 0.65,
+      "part": "Stage 2: the cosmetics"
+    },
+    {
+      "clip": "20260127_184933",
+      "ss": 11,
+      "t": 9,
+      "caption": "When the beard is dry, we mask around the eyes.",
+      "crop": [
+        0,
+        0.24,
+        1,
+        0.5564
+      ],
+      "fit": false,
+      "speed": 1.3,
+      "part": "Stage 2: the cosmetics"
+    },
+    {
+      "clip": "20260127_185557",
+      "ss": 3,
+      "t": 8,
+      "caption": "And the eyes get a fresh coat of white.",
+      "crop": [
+        0,
+        0.25,
+        1,
+        0.5664
+      ],
+      "fit": false,
+      "speed": 1.2,
+      "part": "Stage 2: the cosmetics"
+    },
+    {
+      "clip": "20260127_210852",
+      "ss": 0.8,
+      "t": 4.1,
+      "caption": "His teeth are touched up by hand...",
+      "crop": [
+        0.1,
+        0.18,
+        0.82,
+        0.4078
+      ],
+      "fit": false,
+      "part": "Stage 2: the cosmetics"
+    },
+    {
+      "clip": "20260127_211831",
+      "ss": 0,
+      "t": 1.35,
+      "caption": "...and so are his pupils.",
+      "crop": [
+        0.1,
+        0.2,
+        0.9,
+        0.4531
+      ],
+      "fit": false,
+      "speed": 0.4,
+      "part": "Stage 2: the cosmetics"
+    },
+    {
+      "split": {
+        "before": "IMG_20260124_192524",
+        "after": "IMG_20260128_225821",
+        "before_crop": [
+          0,
+          0.05,
+          1,
+          0.88
+        ],
+        "after_crop": [
+          0.355,
+          0.075,
+          0.625,
+          0.304
+        ]
+      },
+      "caption": "What a difference!",
+      "dur": 6,
+      "part": "Stage 2: the cosmetics"
+    },
+    {
+      "photo": "20260128_224926",
+      "caption": "With his face done, his head goes back on and the suit is tied in place.",
+      "crop": [
+        0.2,
+        0.3,
+        0.7,
+        0.4583
+      ],
+      "fit": false,
+      "dur": 6,
+      "part": "Putting him back together"
+    },
+    {
+      "photo": "20260128_224934",
+      "caption": "And this time, the speaker wire is soldered for good.",
+      "crop": [
+        0.1,
+        0.42,
+        0.6,
+        0.5783
+      ],
+      "fit": false,
+      "dur": 6.5,
+      "part": "Putting him back together"
+    },
+    {
+      "clip": "20260131_084754",
+      "ss": 0.3,
+      "t": 10.5,
+      "caption": "The final test. Walk past him, and his sensor starts the show.",
+      "crop": [
+        0.0,
+        0.0,
+        0.86,
+        0.96
+      ],
+      "sound": true,
+      "fit": true,
+      "part": "The final test"
+    },
+    {
+      "clip": "20260131_084754",
+      "ss": 95.5,
+      "t": 8.5,
+      "caption": "And his head turns all the way, left and right.",
+      "crop": [
+        0.0,
+        0.07,
+        0.95,
+        0.3706
+      ],
+      "fit": false,
+      "sound": true,
+      "part": "The final test"
+    },
+    {
+      "clip": "20260131_084754",
+      "ss": 105,
+      "t": 12,
+      "caption": "Head, arms and hips, all moving together.",
+      "crop": [
+        0.0,
+        0.0,
+        0.86,
+        0.96
+      ],
+      "sound": true,
+      "fit": true,
+      "part": "The final test"
+    },
+    {
+      "clip": "20260131_084754",
+      "ss": 146.1,
+      "t": 9.5,
+      "caption": "No more problems!",
+      "crop": [
+        0.0,
+        0.0,
+        0.86,
+        0.96
+      ],
+      "sound": true,
+      "fit": true,
+      "part": "The final test"
+    },
+    {
+      "photo": "IMG_20260128_225821",
+      "caption": "From a pile of broken parts to a dancing Santa. Ready for many more Christmases!",
+      "crop": [
+        0,
+        0.05,
+        0.8,
+        0.3875
+      ],
+      "fit": false,
+      "dur": 7,
+      "part": "The final test"
+    },
+    {
+      "photo": "IMG_20260128_225821",
+      "caption": "Please subscribe to follow more of our toy repairs.",
+      "crop": [
+        0,
+        0,
+        0.85,
+        1
+      ],
+      "fit": true,
+      "dur": 6.5,
+      "part": "The final test"
+    }
+  ],
+  "bgm": {
+    "main": {
+      "track": "/Users/devon/Downloads/toy repair/bgm/cafe/Musics For everyday - Typical New York Jazz.mp3",
+      "start": 0,
+      "length": 534.4333333333333,
+      "loop": true
+    }
+  }
+}

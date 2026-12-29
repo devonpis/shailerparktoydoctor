@@ -12,17 +12,26 @@ Usage:
   python3 -I scripts/video/build_repair_video.py noddy shorts          # all Shorts (1080x1920)
   python3 -I scripts/video/build_repair_video.py noddy shorts --only 1
   python3 -I scripts/video/build_repair_video.py noddy sheet main      # one frame per shot
+  python3 -I scripts/video/build_repair_video.py noddy storyboard 1    # small picture of every shot, to review first
+  python3 -I scripts/video/build_repair_video.py noddy sound           # only the sound again (new music), picture kept
   python3 -I scripts/video/build_repair_video.py noddy srt             # captions .srt again for exported videos
 
 Every build also writes <video>.srt next to the .mp4 (the captions for YouTube Studio > Subtitles).
 
-Job fields (besides folder, main, shorts, music):
+Job fields (besides folder, main, shorts):
+  music_level    how loud the music is next to a voice-level video, in dB (default -2)
+  music          track file name (job folder, or anywhere in the bgm folder). Leave it out
+                 for a random track from bgm/cafe; the pick is saved in the job's "bgm",
+                 so building again keeps the same music
   photo_zoom     "in" (default), "out" or "none": a very subtle centred zoom on every
                  photo slide, the same direction for the whole video
-  zoom_amount    how far the zoom goes over one slide (default 0.04 = 4%)
+  zoom_amount    how far the zoom goes over one slide (default 0.08 = 8%); a photo shot
+                 can set its own, e.g. a little more on the damage
   voiceover      narration audio file in the job folder; each shot's "vo" pieces are
                  cut from it and played from the start of that shot, with the music
                  ducked under the voice
+  dissolve       seconds of soft cross-fade between shots (default 0 = straight cuts);
+                 neighbouring shots overlap by this much
 
 Shot fields:
   photo / clip   file name or unique prefix in the job folder (e.g. "IMG_5922")
@@ -34,8 +43,12 @@ Shot fields:
                  for a video frame; crops are fractions of that picture. Side by side
                  in the main video, stacked in a Short, labelled BEFORE and AFTER
                  ("labels" to change) with the thumbnail's badge style.
+                 "badge_y": [before, after] moves the badges: the top of each one as a
+                 fraction of its own half, when a badge would cover the face.
                  Takes caption, dur and zoom like a photo.
   caption        one sentence ("" or missing = no caption)
+  caption_y      Short: height of the caption's middle (default 0.73); only for a shot where
+                 the usual place would hide the thing to look at
   dur            photo seconds (default: reading time, at least 3.5)
   zoom           photo: "none" keeps this one slide still; otherwise it follows the
                  job's "photo_zoom" (one direction per video, never mixed)
@@ -50,8 +63,25 @@ Shot fields:
   zoom           clip: a number above 1 crops that much closer around focus/focus_y
   crop           photo: [x0, y0, x1, y1] fractions to zoom into first (e.g. one paint
                  bottle); then cropped to the frame as usual
+                 clip: the same, cut out first (e.g. to leave a person or a wall out)
+  pan            photo: [[x0, y0, x1, y1], [x0, y0, x1, y1]]: a slow camera move from the first
+                 part of the photo to the second (instead of the zoom)
+  circle         photo: [cx, cy, rx, ry] fractions of the output frame: a red ring fades in
+                 around the part to look at and moves with the zoom
   blur           list of [x0, y0, x1, y1] boxes (fractions of the output frame) to blur,
                  e.g. computer screens; check frames across the whole shot
+  blur_left      clip: {"bottom": y, "edge": [[t, x], ...]} blurs the wall left of a moving toy:
+                 everything from the left side of the frame to x at time t (fractions).
+                 Better: blur_behind.py makes a copy of the clip where the blur follows the toy
+  level          clip: degrees to turn it clockwise so a tilted table edge is horizontal
+                 (minus = anticlockwise); zooms in just enough to hide the corners
+  soft           [cx, cy, rx, ry] (fractions of the output frame): keep this oval sharp and
+                 softly blur the rest, like a shallow camera focus
+  sound_t        with sound: keep only the first N seconds of it (e.g. someone speaks later)
+  sound          clip: true = keep the clip's own sound (a talking toy), levelled, with the
+                 music turned down to a quarter under it. The clip then plays at normal speed.
+  duck           with sound: how far the music goes down under it, 0 to 1 (default: the job's
+                 "duck", or 0.75 = down to a quarter; 1 = no music at all, e.g. when the toy sings)
   vo             list of [start, end] seconds in the job's voiceover file, played one
                  after another from the start of the shot (cut out stumbles by
                  splitting a line into pieces). The shot is lengthened to fit: photos
@@ -62,6 +92,7 @@ import argparse
 import json
 import math
 import os
+import random
 import subprocess
 import sys
 import tempfile
@@ -146,6 +177,11 @@ def wrap(draw, text, font, max_w):
             lines.append(cur)
             cur = w
     lines.append(cur)
+    if len(lines) == 2:  # even out the two lines instead of leaving one word on the second
+        fits = [(" ".join(words[:k]), " ".join(words[k:])) for k in range(1, len(words))]
+        fits = [f for f in fits if max(draw.textlength(l, font=font) for l in f) <= max_w]
+        if fits:
+            lines = list(min(fits, key=lambda f: abs(draw.textlength(f[0], font=font) - draw.textlength(f[1], font=font))))
     if len(lines) > 2:
         raise SystemExit(f"caption too long for two lines: {text}")
     return lines
@@ -261,15 +297,26 @@ def split_comp(folder, spec, out, W, H, vertical, tmp):
         x, y = (0, n * (ph + line)) if vertical else (n * (pw + line), 0)
         # Top badge of a Short sits below the Shorts header.
         top = y + round((300 if vertical and n == 0 else 50) * k)
+        if spec.get("badge_y"):  # height of each badge in its own half
+            top = round(((ph + line) * n if vertical else 0) + spec["badge_y"][n] * ph)
         split_badge(S, labels[n].upper(), x, top, pw, after=n == 1, k=k * (1.3 if vertical else 1))
     S.convert("RGB").save(out, quality=95)
 
 
-def zoom_frames(comp, out, W, H, D, direction, amount):
+def zoom_frames(comp, out, W, H, D, direction, amount, circle=None):
     """Centred zoom on a W x H photo: scale 1 -> 1+amount ("in") or back ("out"),
     at a constant speed, written losslessly enough to re-encode later."""
-    im = Image.open(comp).convert("RGB")
+    im = Image.open(comp).convert("RGB")  # may be larger than the frame, so zooming in stays sharp
+    iw, ih = im.size
     n = max(1, round(D * FPS))
+    ringed = None
+    if circle:
+        cx, cy, rx, ry = circle
+        mask = Image.new("L", (iw, ih), 0)
+        ImageDraw.Draw(mask).ellipse(((cx - rx) * iw, (cy - ry) * ih, (cx + rx) * iw, (cy + ry) * ih),
+                                     outline=255, width=max(3, round(iw / 160)))
+        ringed = Image.composite(Image.new("RGB", (iw, ih), (230, 30, 30)), im,
+                                 mask.filter(ImageFilter.GaussianBlur(iw / 1600)))
     p = subprocess.Popen([FFMPEG, "-nostdin", "-v", "error", "-y", "-f", "rawvideo",
                           "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "pipe:0",
                           "-c:v", "libx264", "-preset", "veryfast", "-crf", "12",
@@ -277,13 +324,47 @@ def zoom_frames(comp, out, W, H, D, direction, amount):
     for k in range(n):
         f = k / max(1, n - 1)
         z = 1 + amount * (f if direction == "in" else 1 - f)
-        bw, bh = W / z, H / z
-        x0, y0 = (W - bw) / 2, (H - bh) / 2
-        p.stdin.write(im.transform((W, H), Image.EXTENT, (x0, y0, x0 + bw, y0 + bh),
+        bw, bh = iw / z, ih / z
+        x0, y0 = (iw - bw) / 2, (ih - bh) / 2
+        pic = im
+        if ringed:  # the ring fades in between 0.9 and 1.5 seconds
+            a = min(1, max(0, (k / FPS - 0.9) / 0.6))
+            pic = ringed if a == 1 else Image.blend(im, ringed, a) if a else im
+        p.stdin.write(pic.transform((W, H), Image.EXTENT, (x0, y0, x0 + bw, y0 + bh),
                                    Image.BICUBIC).tobytes())
     p.stdin.close()
     if p.wait():
         raise SystemExit("ffmpeg failed while writing zoom frames")
+
+
+def pan_frames(src, out, W, H, D, start, end, rotate=0):
+    """Slow camera move over a photo, from box `start` to box `end` (fractions [x0, y0, x1, y1]),
+    easing in and out. Each box is trimmed to the frame's shape, so nothing is stretched."""
+    im = ImageOps.exif_transpose(Image.open(src)).convert("RGB")
+    if rotate:
+        im = im.rotate(-rotate, expand=True)
+
+    def box(c):
+        x0, y0, x1, y1 = c[0] * im.width, c[1] * im.height, c[2] * im.width, c[3] * im.height
+        w = min(x1 - x0, (y1 - y0) * W / H)
+        cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
+        return cx - w / 2, cy - w * H / W / 2, cx + w / 2, cy + w * H / W / 2
+    a, b = box(start), box(end)
+    k = min(1, 2 * W / (a[2] - a[0]))
+    im = im.resize((round(im.width * k), round(im.height * k)), Image.LANCZOS)
+    n = max(2, round(D * FPS))
+    p = subprocess.Popen([FFMPEG, "-nostdin", "-v", "error", "-y", "-f", "rawvideo",
+                          "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "pipe:0",
+                          "-c:v", "libx264", "-preset", "veryfast", "-crf", "12",
+                          "-pix_fmt", "yuv420p", out], stdin=subprocess.PIPE)
+    for i in range(n):
+        f = min(1, max(0, (i / (n - 1) - 0.08) / 0.8))  # rest briefly at both ends
+        f = f * f * (3 - 2 * f)
+        q = [(u + (v - u) * f) * k for u, v in zip(a, b)]
+        p.stdin.write(im.transform((W, H), Image.EXTENT, q, Image.BICUBIC).tobytes())
+    p.stdin.close()
+    if p.wait():
+        raise SystemExit("ffmpeg failed while writing pan frames")
 
 
 # ---------- shots ----------
@@ -293,11 +374,34 @@ def frame_filter(w, h, W, H, shot, vertical):
     rot = {0: "", 90: "transpose=1,", 180: "hflip,vflip,", 270: "transpose=2,"}[shot.get("rotate", 0)]
     if shot.get("rotate", 0) in (90, 270):
         w, h = h, w
+    if "crop" in shot:
+        x0, y0, x1, y1 = shot["crop"]
+        cw, ch = round((x1 - x0) * w / 2) * 2, round((y1 - y0) * h / 2) * 2
+        rot += f"crop={cw}:{ch}:{round(x0 * w)}:{round(y0 * h)},"
+        w, h = cw, ch
     fx, fy = shot.get("focus", 0.5), shot.get("focus_y", 0.5)
     fit = shot.get("fit")
     if fit is None:
         # landscape clip in a vertical frame is cropped; portrait clip in a 16:9 frame is filled
         fit = (not vertical) and h > w
+    turn = math.radians(shot.get("level", 0))
+    if turn and not fit:
+        # Cut out a slightly larger piece around the wanted view, then turn it about its middle.
+        ca, sa = math.cos(turn), abs(math.sin(turn))
+        pw, ph = math.ceil((W * ca + H * sa) / 2) * 2 + 4, math.ceil((H * ca + W * sa) / 2) * 2 + 4
+        z = shot.get("zoom")
+        s = max(pw / w, ph / h, max(W / w, H / h) * (z if isinstance(z, (int, float)) and z > 1 else 1))
+        sw, sh = math.ceil(w * s / 2) * 2, math.ceil(h * s / 2) * 2
+        x = min(max(0, round(sw * fx - pw / 2)), sw - pw)
+        y = min(max(0, round(sh * fy - ph / 2)), sh - ph)
+        return f"{rot}scale={sw}:{sh},crop={pw}:{ph}:{x}:{y},rotate={turn:.6f}:ow={W}:oh={H},setsar=1"
+    if turn:
+        # Whole clip: keep its full height, trim the sides a little, and fill the thin
+        # corner wedges by mirroring the picture at its edge.
+        p = math.ceil(h * abs(math.sin(turn)) / 2 / 2) * 2 + 4
+        rot += (f"pad={w + 2 * p}:{h + 2 * p}:{p}:{p},"
+                f"fillborders=left={p}:right={p}:top={p}:bottom={p}:mode=mirror,"
+                f"rotate={turn:.6f}:ow={round(w * 0.94 / 2) * 2}:oh={h},")
     if not fit:
         z = shot.get("zoom")
         s = max(W / w, H / h) * (z if isinstance(z, (int, float)) and z > 1 else 1)
@@ -355,15 +459,21 @@ def render_shot(job, shot, i, W, H, vertical, tmp, crf, preset):
             src = shot["split"]["before"] + " | " + shot["split"]["after"]
         else:
             src = find(folder, shot["photo"])
-            photo_comp(src, comp, W, H, fit=shot.get("fit"),
+            big = 1 if zoom == "none" else 1.2
+            photo_comp(src, comp, round(W * big), round(H * big), fit=shot.get("fit"),
                        focus=shot.get("focus", 0.5), focus_y=shot.get("focus_y", 0.5),
                        rotate=shot.get("rotate", 0), crop=shot.get("crop"))
-        if zoom == "none":
+        if "pan" in shot:
+            raw = os.path.join(tmp, f"z{tag}.mp4")
+            pan_frames(src, raw, W, H, D, *shot["pan"], rotate=shot.get("rotate", 0))
+            inputs += ["-i", raw]
+        elif zoom == "none":
             inputs += ["-loop", "1", "-framerate", str(FPS), "-t", f"{D:.3f}", "-i", comp]
         else:
             # Rendered frame by frame with sub-pixel sampling so a slow zoom doesn't judder.
             raw = os.path.join(tmp, f"z{tag}.mp4")
-            zoom_frames(comp, raw, W, H, D, zoom, job.get("zoom_amount", 0.04))
+            zoom_frames(comp, raw, W, H, D, zoom,
+                        shot.get("zoom_amount", job.get("zoom_amount", 0.08)), shot.get("circle"))
             inputs += ["-i", raw]
         chain = f"[0:v]scale={W}:{H},setsar=1,format=yuv420p[v0]"
         info = {"src": os.path.basename(src)}
@@ -372,7 +482,7 @@ def render_shot(job, shot, i, W, H, vertical, tmp, crf, preset):
         w, h, full = probe(src)
         ss = shot.get("ss", 0)
         t = min(shot.get("t", full - ss), full - ss)
-        speed = shot.get("speed", 1)
+        speed = 1 if shot.get("sound") else shot.get("speed", 1)
         need = max(read_time(cap), vo_need(shot))
         if need and t / speed < need:
             speed = max(1, t / need)
@@ -399,12 +509,40 @@ def render_shot(job, shot, i, W, H, vertical, tmp, crf, preset):
         chain += (f";{last}split[bb{n}][bs{n}];[bs{n}]crop={bw}:{bh}:{bx}:{by},"
                   f"boxblur={r}:3[bz{n}];[bb{n}][bz{n}]overlay={bx}:{by}[vb{n}]")
         last = f"[vb{n}]"
+    if "blur_left" in shot:
+        # One blurred strip with a soft right and bottom side that slides along the toy's edge.
+        import numpy as np
+        pts = shot["blur_left"]["edge"]
+        bw, bh = round(max(x for _, x in pts) * W / 2) * 2, round(shot["blur_left"]["bottom"] * H / 2) * 2
+        edge = f"{pts[-1][1]}"
+        for (t0, x0), (t1, x1) in reversed(list(zip(pts, pts[1:]))):
+            edge = f"if(lt(t,{t1}),{x0}+({x1 - x0:.4f})*(t-{t0})/{t1 - t0:.3f},{edge})"
+        side = np.clip((bw - np.arange(bw)) / (W * 0.02), 0, 1)[None, :]
+        foot = np.clip((bh - np.arange(bh)) / (H * 0.12), 0, 1)[:, None]
+        mask = os.path.join(tmp, f"l{tag}.png")
+        Image.fromarray((255 * side * foot).astype("uint8")).save(mask)
+        chain += (f";movie='{mask}',loop=-1:1,format=gray[lm];{last}split[la][lb];[lb]crop={bw}:{bh}:0:0,"
+                  f"boxblur={max(8, W // 40)}:3[lc];[lc][lm]alphamerge=shortest=1[ld];"
+                  f"[la][ld]overlay=x='W*({edge})-w':y=0:shortest=1,format=yuv420p[vl]")
+        last = "[vl]"
+    if "soft" in shot:
+        import numpy as np
+        cx, cy, rx, ry = shot["soft"]
+        yy, xx = np.mgrid[0:H, 0:W]
+        far = np.hypot((xx / W - cx) / rx, (yy / H - cy) / ry)
+        m = np.clip((far - 1) / 0.7, 0, 1)
+        mask = os.path.join(tmp, f"f{tag}.png")
+        Image.fromarray((255 * m * m * (3 - 2 * m)).astype("uint8")).save(mask)
+        inputs += ["-loop", "1", "-framerate", str(FPS), "-t", f"{D:.3f}", "-i", mask]
+        chain += (f";{last}split[fa][fb];[fb]gblur=sigma={W / 1080 * shot.get('soft_blur', 7):.1f}[fc];"
+                  f"[1:v]format=gray[fm];[fc][fm]alphamerge[fd];[fa][fd]overlay=shortest=1,format=yuv420p[vf]")
+        last = "[vf]"
     if cap:
         png = os.path.join(tmp, f"c{tag}.png")
         bw, bh = caption_png(cap, png, W, vertical)
-        y = round(1400 * H / 1920 - bh / 2) if vertical else H - bh - round(60 * H / 1080)
+        y = round(shot.get("caption_y", 1400 / 1920) * H - bh / 2) if vertical else H - bh - round(60 * H / 1080)
         inputs += ["-loop", "1", "-framerate", str(FPS), "-t", f"{D:.3f}", "-i", png]
-        ci = 1  # caption input index (input 0 is the photo/clip)
+        ci = 2 if "soft" in shot else 1  # caption input index (0 is the photo/clip, then the focus mask)
         chain += (f";[{ci}:v]format=rgba,fade=t=in:st=0:d={FADE}:alpha=1,"
                   f"fade=t=out:st={max(0, D - FADE):.3f}:d={FADE}:alpha=1[c];"
                   f"{last}[c]overlay=(W-w)/2:{y}:format=auto,format=yuv420p[v1]")
@@ -415,22 +553,77 @@ def render_shot(job, shot, i, W, H, vertical, tmp, crf, preset):
     info.update({"caption": cap, "dur": round(D, 2)})
     if shot.get("vo"):
         info["vo"] = shot["vo"]
+    if shot.get("sound") and "clip" in shot:
+        info["sound"] = src
+        if "sound_t" in shot:
+            info["sound_t"] = shot["sound_t"]
     return out, D, info
+
+
+def cached_shot(job, shot, i, W, H, vertical, tmp, crf, preset):
+    """render_shot, but a shot that hasn't changed since an earlier build is reused.
+    The key covers the shot, the size and quality, its source files and this script."""
+    import hashlib
+    import shutil
+    folder = os.path.expanduser(job["folder"])
+    names = []
+    for s in [shot, *shot.get("montage", [])]:
+        names += [s[k] for k in ("photo", "clip") if k in s]
+        names += [s["split"][k].rsplit("@", 1)[0] for k in ("before", "after") if "split" in s]
+    files = [(p, os.path.getsize(p), os.path.getmtime(p)) for p in (find(folder, n) for n in names)]
+    with open(os.path.abspath(__file__), "rb") as f:
+        code = hashlib.sha256(f.read()).hexdigest()
+    key = hashlib.sha256(json.dumps([shot, W, H, vertical, crf, preset, job.get("photo_zoom"),
+                                     job.get("zoom_amount"), files, code],
+                                    sort_keys=True).encode()).hexdigest()[:24]
+    cache = os.path.join(tempfile.gettempdir(), "repairvid-shots")
+    os.makedirs(cache, exist_ok=True)
+    video, meta = os.path.join(cache, key + ".mp4"), os.path.join(cache, key + ".json")
+    if os.path.exists(video) and os.path.exists(meta):
+        with open(meta) as f:
+            D, info = json.load(f)
+        return video, D, info
+    path, D, info = render_shot(job, shot, i, W, H, vertical, tmp, crf, preset)
+    shutil.copy(path, video)
+    with open(meta, "w") as f:  # written last: a half-finished copy is never reused
+        json.dump([D, info], f)
+    return path, D, info
 
 
 # ---------- music ----------
 
-BGM_DIR = os.path.expanduser("~/Downloads/toy repair/bgm")  # the owner's music library
+BGM_DIR = os.path.expanduser("~/Downloads/toy repair/bgm")  # the owner's music library, in folders by mood
+DEFAULT_BGM = "cafe"  # videos without a "music" field get a random track from here
+
+
+def bgm_find(name):
+    """The track's path in the bgm folder or one of its subfolders, or None."""
+    for folder in [BGM_DIR, *sorted(e.path for e in os.scandir(BGM_DIR) if e.is_dir())]:
+        if os.path.exists(os.path.join(folder, name)):
+            return os.path.join(folder, name)
+    return None
+
+
+def random_bgm():
+    folder = os.path.join(BGM_DIR, DEFAULT_BGM)
+    return random.choice([os.path.join(folder, f) for f in sorted(os.listdir(folder))
+                          if f.lower().endswith((".mp3", ".m4a", ".wav")) and f[0] != "."])
+
 
 def bgm_pick(job, job_path, key, length):
     picks = job.setdefault("bgm", {})
     p = picks.get(key)
+    if p and not os.path.exists(p["track"]):  # the track was moved to another folder
+        moved = bgm_find(os.path.basename(p["track"]))
+        p = picks[key] = {**p, "track": moved} if moved else None
     track = os.path.expanduser(job["music"]) if job.get("music") else None
     if track and not os.path.isabs(track):
-        # A bare file name: the job folder first, then the shared bgm folder.
+        # A bare file name: the job folder first, then the shared bgm folders.
         folder = os.path.expanduser(job["folder"])
-        track = os.path.join(BGM_DIR, track) if not os.path.exists(os.path.join(folder, track)) \
-            and os.path.exists(os.path.join(BGM_DIR, track)) else find(folder, track)
+        in_job = os.path.exists(os.path.join(folder, track))
+        track = (None if in_job else bgm_find(track)) or find(folder, track)
+    if not track:
+        track = p["track"] if p else random_bgm()
     if track and (not p or p["track"] != track or p["length"] < length) \
             and probe_duration(track) < length + 15:
         # Track shorter than the video: loop it from the top with crossfades.
@@ -466,6 +659,11 @@ LOOP_XFADE = 3.0
 
 def looped_track(track, length, tmp):
     """The track repeated with LOOP_XFADE-second crossfades until it covers length."""
+    # Many tracks start or end with seconds of silence, which would leave a gap at every repeat.
+    cut = "silenceremove=start_periods=1:start_threshold=-45dB"
+    trimmed = os.path.join(tmp, "music-trimmed.wav")
+    run([FFMPEG, "-nostdin", "-v", "error", "-y", "-i", track, "-af", f"{cut},areverse,{cut},areverse", trimmed])
+    track = trimmed
     d = probe_duration(track)
     n = max(1, math.ceil((length - LOOP_XFADE) / (d - LOOP_XFADE)))
     out = os.path.join(tmp, "music-loop.wav")
@@ -485,8 +683,11 @@ def build(job, job_path, key, shots, W, H, vertical, out, final, lufs):
     tmp = tempfile.mkdtemp(prefix="repairvid-")
     crf, preset = (18, "medium") if final else (23, "veryfast")
     parts, index, t0 = [], [], 0.0
+    dis = job.get("dissolve", 0)
     for i, shot in enumerate(shots):
-        path, D, info = render_shot(job, shot, i, W, H, vertical, tmp, crf, preset)
+        path, D, info = cached_shot(job, shot, i, W, H, vertical, tmp, 12 if dis else crf, preset)
+        if dis:
+            D = round(D * FPS) / FPS - (dis if i < len(shots) - 1 else 0)
         parts.append(path)
         index.append({"shot": i, "start": round(t0, 2), "end": round(t0 + D, 2), **info})
         t0 += D
@@ -495,8 +696,16 @@ def build(job, job_path, key, shots, W, H, vertical, out, final, lufs):
     with open(lst, "w") as f:
         f.writelines(f"file '{p}'\n" for p in parts)
     silent = os.path.join(tmp, "silent.mp4")
-    run([FFMPEG, "-nostdin", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", silent])
-    total = t0
+    run([FFMPEG, "-nostdin", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", silent]) \
+        if not dis else None
+    total = join_dissolve(parts, W, H, dis, silent, crf, preset) if dis else t0
+    if abs(total - t0) > 0.2:
+        raise SystemExit(f"shots add up to {t0:.2f}s but the video is {total:.2f}s")
+    add_sound(job, job_path, key, shots, index, silent, total, out, lufs, tmp)
+
+
+def add_sound(job, job_path, key, shots, index, silent, total, out, lufs, tmp):
+    """Music, voiceover and the clips' own sound put onto the finished picture."""
     p = bgm_pick(job, job_path, key, total + 5)
     music = looped_track(p["track"], total + 5, tmp) if p.get("loop") else p["track"]
     fades = f"afade=t=in:st=0:d=1.5,afade=t=out:st={total - 3.5:.2f}:d=3.5"
@@ -509,6 +718,18 @@ def build(job, job_path, key, shots, W, H, vertical, out, final, lufs):
                  f"[1:a]{fades},loudnorm=I={lufs - 5}:TP=-2:LRA=11[mus];"
                  f"[mus][key]sidechaincompress=threshold=0.015:ratio=6:attack=20:release=700[bed];"
                  f"[bed][vo]amix=inputs=2:duration=longest:normalize=0,alimiter=limit=0.89[a]")
+    elif any("sound" in s for s in index):
+        vo_in = ["-i", clip_sound_track(index, total, lufs, tmp)]
+        bed = "1"
+        for s in index:  # music down over a second before each talking shot, up again after it
+            if "sound" in s:
+                amount = shots[s["shot"]].get("duck", job.get("duck", 0.75))
+                bed = (f"min({bed},1-{amount}*clip(min(t-{s['start'] - 1:.2f},"
+                       f"{s['start'] + s.get('sound_t', s['end'] - s['start']) + 1:.2f}-t),0,1))")
+        # Music evened out and a little under the toy's voice, so the talking stands out.
+        graph = (f"[1:a]dynaudnorm=f=500:g=31:m=6:p=0.5,{fades},loudnorm=I={lufs + job.get('music_level', -2)}:TP=-3:LRA=6,aresample=48000,"
+                 f"volume='{bed}':eval=frame[bed];"
+                 f"[2:a]pan=stereo|c0=c0|c1=c0[own];[bed][own]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.84:level=false[a]")
     else:
         graph = f"[1:a]{fades},loudnorm=I={lufs}:TP=-1.5:LRA=11,alimiter=limit=0.89[a]"
     os.makedirs(os.path.dirname(out), exist_ok=True)
@@ -579,6 +800,83 @@ def voice_track(job, index, total, tmp):
     return out
 
 
+def clip_sound_track(index, total, lufs, tmp):
+    """One mono WAV the length of the video with the own sound of every "sound" shot,
+    each levelled to `lufs` (at most +24 dB) and faded at its ends."""
+    import re
+    import wave
+    import numpy as np
+    sr = 48000
+    track = np.zeros(int((total + 1) * sr), dtype=np.float32)
+    for s in index:
+        if "sound" not in s:
+            continue
+        raw = os.path.join(tmp, f"own{s['shot']}.wav")
+        log = subprocess.run([FFMPEG, "-nostdin", "-y", "-ss", f"{s['ss']:.3f}", "-t", f"{min(s['dur'], s.get('sound_t', s['dur'])):.3f}",
+                              "-i", s["sound"], "-vn", "-af", "highpass=f=120,acompressor=threshold=-32dB:ratio=5:attack=3:release=120,ebur128", "-ac", "1",
+                              "-ar", str(sr), "-c:a", "pcm_s16le", raw], capture_output=True, text=True)
+        if log.returncode:
+            raise SystemExit(f"no sound could be read from {s['src']}")
+        level = float(re.findall(r"I:\s+(-?[\d.]+) LUFS", log.stderr)[-1])
+        gain = min(24.0, lufs - level)
+        with wave.open(raw) as w:
+            a = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32)
+        a = a * 10 ** (gain / 20)
+        n = min(len(a) // 2, int(0.4 * sr))
+        a[:n] *= np.linspace(0, 1, n)
+        a[-n:] *= np.linspace(1, 0, n)
+        i = int(s["start"] * sr)
+        a = a[:len(track) - i]
+        track[i:i + len(a)] += a
+        print(f"  own sound, shot {s['shot']}: {level:.1f} LUFS, {gain:+.1f} dB")
+    peak = float(np.abs(track).max())
+    if peak > 60000:  # keep rare clicks from forcing hard clipping
+        print(f"  own sound peaks {20 * math.log10(peak / 32768):.1f} dB over full scale, soft-limited")
+    track = np.where(np.abs(track) > 24000,
+                     np.sign(track) * (24000 + 8000 * np.tanh((np.abs(track) - 24000) / 8000)), track)
+    out = os.path.join(tmp, "own.wav")
+    with wave.open(out, "wb") as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(sr)
+        w.writeframes(track.astype(np.int16).tobytes())
+    return out
+
+
+def join_dissolve(parts, W, H, d, out, crf, preset):
+    """Join the shots with a d-second cross-fade at every cut. Returns the length."""
+    import numpy as np
+    k, size, total, tail = round(d * FPS), W * H * 3, 0, []
+    enc = subprocess.Popen([FFMPEG, "-nostdin", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24",
+                            "-s", f"{W}x{H}", "-r", str(FPS), "-i", "pipe:0", "-c:v", "libx264",
+                            "-preset", preset, "-crf", str(crf), "-pix_fmt", "yuv420p", out],
+                           stdin=subprocess.PIPE)
+    for path in parts:
+        dec = subprocess.Popen([FFMPEG, "-nostdin", "-v", "error", "-i", path, "-f", "rawvideo",
+                                "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
+        n, hold, prev = 0, [], tail
+        while len(b := dec.stdout.read(size)) == size:
+            f = np.frombuffer(b, np.uint8)
+            if n < len(prev):
+                m = (n + 1) / (len(prev) + 1)
+                f = (prev[n] * (1 - m) + f * m + 0.5).astype(np.uint8)
+            hold.append(f)
+            n += 1
+            if len(hold) > k:
+                enc.stdin.write(hold.pop(0).tobytes())
+                total += 1
+        if dec.wait() or n <= 2 * k:
+            raise SystemExit(f"could not cross-fade {path} ({n} frames)")
+        tail = hold
+    for f in tail:
+        enc.stdin.write(f.tobytes())
+        total += 1
+    enc.stdin.close()
+    if enc.wait():
+        raise SystemExit("ffmpeg failed while joining the shots")
+    return total / FPS
+
+
 def sheet(video, out):
     idx = json.load(open(os.path.splitext(video)[0] + ".index.json"))
     tmp = tempfile.mkdtemp(prefix="sheet-")
@@ -603,11 +901,60 @@ def sheet(video, out):
     print(f"-> {out}")
 
 
+def storyboard(job, shots, vertical, out):
+    """Every shot small, with its real crop, blur and caption, before the full build:
+    photos at the end of their zoom, clips at their start, middle and end."""
+    from concurrent.futures import ThreadPoolExecutor
+    W, H = (360, 640) if vertical else (640, 360)
+    tmp = tempfile.mkdtemp(prefix="story-")
+
+    def one(a):
+        i, shot = a
+        path, D, info = cached_shot(job, shot, i, W, H, vertical, tmp, 20, "veryfast")
+        ims = []
+        for f in ((0.12, 0.5, 0.88) if "clip" in shot else (0.88,)):
+            jpg = os.path.join(tmp, f"{i}-{f}.jpg")
+            run([FFMPEG, "-nostdin", "-v", "error", "-y", "-ss", f"{D * f:.2f}", "-i", path,
+                 "-frames:v", "1", jpg])
+            ims.append(Image.open(jpg).convert("RGB"))
+        return [(im, i, D, info["src"]) for im in ims]
+
+    with ThreadPoolExecutor(3) as ex:
+        rows = list(ex.map(one, enumerate(shots)))
+    total = sum(row[0][2] for row in rows) - job.get("dissolve", 0) * (len(rows) - 1)
+    print(f"{len(rows)} shots, about {total:.0f}s")
+    # A long video goes over several pages, about 45 pictures each.
+    pages, page = [], []
+    for row in rows:
+        if page and len(page) + len(row) > 45:
+            pages.append(page)
+            page = []
+        page += row
+    pages.append(page)
+    for n, page in enumerate(pages, 1):
+        name = out if len(pages) == 1 else out.replace(".jpg", f"-{n}.jpg")
+        storyboard_page(page, vertical, W, H, name)
+
+
+def storyboard_page(cells, vertical, W, H, out):
+    cols = 8 if vertical else 5
+    S = Image.new("RGB", (cols * W, math.ceil(len(cells) / cols) * (H + 24)), "white")
+    d = ImageDraw.Draw(S)
+    font = ImageFont.truetype(FONT, 17)
+    for n, (im, i, D, src) in enumerate(cells):
+        x, y = n % cols * W, n // cols * (H + 24)
+        S.paste(im, (x, y + 24))
+        d.text((x + 4, y + 2), f"{i}  {D:.1f}s  {src[-25:]}", font=font, fill="black")
+    os.makedirs(os.path.dirname(out), exist_ok=True)
+    S.save(out, quality=85)
+    print(f"-> {out}")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("job")
-    ap.add_argument("what", choices=["main", "shorts", "sheet", "srt"])
-    ap.add_argument("which", nargs="?", help="for sheet: main or short number")
+    ap.add_argument("what", choices=["storyboard", "main", "shorts", "sound", "sheet", "srt"])
+    ap.add_argument("which", nargs="?", help="for storyboard and sheet: main or short number")
     ap.add_argument("--final", action="store_true")
     ap.add_argument("--only", type=int, help="Short number to build")
     a = ap.parse_args()
@@ -615,7 +962,11 @@ def main():
     job = json.load(open(job_path))
     exp = os.path.join(os.path.expanduser(job["folder"]), "export")
     name = job["name"]
-    if a.what == "main":
+    if a.what == "storyboard":
+        which = a.which or ("main" if "main" in job else "1")
+        shots = job["main"] if which == "main" else job["shorts"][int(which) - 1]["shots"]
+        storyboard(job, shots, which != "main", os.path.join(exp, f"storyboard-{which}.jpg"))
+    elif a.what == "main":
         W, H = (1920, 1080) if a.final else (960, 540)
         out = os.path.join(exp, f"{name}-main-{'final' if a.final else 'preview'}.mp4")
         build(job, job_path, "main", job["main"], W, H, False, out, a.final, -16)
@@ -625,6 +976,17 @@ def main():
                 continue
             out = os.path.join(exp, "shorts", f"{name}-short-{n}-{sh['slug']}.mp4")
             build(job, job_path, f"short-{n}", sh["shots"], 1080, 1920, True, out, True, -14)
+    elif a.what == "sound":
+        # New music or music levels on an exported main video; the picture is copied as it is.
+        out = os.path.join(exp, f"{name}-main-{'final' if a.final else 'preview'}.mp4")
+        with open(os.path.splitext(out)[0] + ".index.json") as f:
+            ix = json.load(f)
+        if [s["caption"] for s in ix["shots"]] != [s.get("caption", "") for s in job["main"]]:
+            raise SystemExit("the shots have changed since this video was built; build it again with main")
+        tmp = tempfile.mkdtemp(prefix="repairvid-")
+        silent = os.path.join(tmp, "silent.mp4")
+        run([FFMPEG, "-nostdin", "-v", "error", "-y", "-i", out, "-map", "0:v", "-c", "copy", silent])
+        add_sound(job, job_path, "main", job["main"], ix["shots"], silent, ix["length"], out, -16, tmp)
     elif a.what == "srt":
         # Captions file again from an exported video's index (new builds write it themselves).
         vids = [os.path.join(exp, f"{name}-main-final.mp4")] + [

@@ -1,0 +1,522 @@
+{
+  "name": "my-pal-2",
+  "folder": "~/Downloads/toy repair/my pal 2",
+  "photo_zoom": "in",
+  "dissolve": 0.5,
+  "music": "Musicas Para O Dia a Dia - Café e Leitura.mp3",
+  "main": [
+    {
+      "clip": "VID_20260302_202528",
+      "ss": 31.5,
+      "t": 7,
+      "caption": "This is “My Pal 2”, a talking robot made by Toy Biz in 1991.",
+      "fit": false,
+      "focus_y": 0.29,
+      "sound": true,
+      "part": "Hello",
+      "level": -0.9
+    },
+    {
+      "photo": "manual/manual-page-1.png",
+      "caption": "His manual calls him the first talking, interactive robot that asks a child to play.",
+      "dur": 7.5,
+      "part": "Meet the toy",
+      "fit": true
+    },
+    {
+      "photo": "manual/manual-page-1.png",
+      "caption": "There's a ring toss on his head, and a nightlight button on the side.",
+      "dur": 7,
+      "part": "Meet the toy",
+      "crop": [
+        0.33,
+        0.13879999999999998,
+        0.99,
+        0.4172
+      ]
+    },
+    {
+      "photo": "manual/manual-page-1.png",
+      "caption": "He has a throwing arm, and a basketball hoop that clips onto his tummy.",
+      "dur": 7,
+      "part": "Meet the toy",
+      "crop": [
+        0.0,
+        0.3891,
+        1.0,
+        0.8109
+      ]
+    },
+    {
+      "photo": "manual/manual-page-2.png",
+      "caption": "And these are some of the things he says.",
+      "dur": 7.5,
+      "part": "Meet the toy",
+      "crop": [
+        0.0,
+        0.1191,
+        1.0,
+        0.5409
+      ]
+    },
+    {
+      "photo": "IMG_20260128_203836",
+      "caption": "His chest buttons play games like “Follow Me” and “My Pal 2 Says”.",
+      "crop": [
+        0.14,
+        0.3892,
+        0.76,
+        0.6508
+      ],
+      "dur": 6.5,
+      "part": "Hello"
+    },
+    {
+      "photo": "IMG_20260128_203810",
+      "caption": "But this one arrived dead, with no sound and no movement. He couldn't stand up either, only sit.",
+      "fit": true,
+      "dur": 7.5,
+      "part": "What was wrong"
+    },
+    {
+      "photo": "IMG_20260128_203824",
+      "caption": "His battery contacts were badly corroded by leaking batteries.",
+      "crop": [
+        0.17,
+        0.3692,
+        0.79,
+        0.6308
+      ],
+      "dur": 6.5,
+      "part": "What was wrong"
+    },
+    {
+      "photo": "IMG_20260128_205543",
+      "caption": "Let's open him up and have a look inside.",
+      "crop": [
+        0.04,
+        0.15,
+        0.76,
+        0.69
+      ],
+      "dur": 6.0,
+      "part": "What was wrong"
+    },
+    {
+      "photo": "IMG_20260227_162604",
+      "caption": "Here he is, taken apart on the workbench.",
+      "rotate": 270,
+      "dur": 6.5,
+      "part": "What was wrong"
+    },
+    {
+      "photo": "IMG_20260128_210147",
+      "caption": "A plastic clip in his hip had broken, so he couldn't stand.",
+      "dur": 7.0,
+      "part": "What was wrong"
+    },
+    {
+      "photo": "IMG_20260224_025627",
+      "caption": "On an external power supply, still no sound and no movement.",
+      "dur": 7.0,
+      "part": "Circuit board"
+    },
+    {
+      "photo": "IMG_20260221_230354",
+      "caption": "So the battery contacts weren't the only problem. Next, the circuit board.",
+      "dur": 6.5,
+      "part": "Circuit board"
+    },
+    {
+      "photo": "~/Projects/shailerparktoydoctor/projects/0095 - My Pal 2 robot/WIP-015.jpeg",
+      "caption": "The transistors that drive the speaker and the motor were faulty.",
+      "crop": [
+        0.0,
+        0.1191,
+        1.0,
+        0.5409
+      ],
+      "dur": 6.5,
+      "part": "Circuit board"
+    },
+    {
+      "photo": "~/Projects/shailerparktoydoctor/projects/0095 - My Pal 2 robot/WIP-016.jpeg",
+      "caption": "They were all replaced with new ones.",
+      "crop": [
+        0.0,
+        0.0891,
+        1.0,
+        0.5109
+      ],
+      "dur": 6.0,
+      "part": "Circuit board"
+    },
+    {
+      "photo": "IMG_20260302_134736",
+      "caption": "Hot glue holds the wires in place, so they won't pull loose.",
+      "dur": 6.5,
+      "part": "Circuit board"
+    },
+    {
+      "clip": "VID_20260227_105520",
+      "ss": 24,
+      "t": 9,
+      "caption": "Now he talks! But his head only moves a little, and very slowly.",
+      "fit": false,
+      "focus_y": 0.395,
+      "sound": true,
+      "part": "Circuit board"
+    },
+    {
+      "photo": "IMG_20260227_152411",
+      "caption": "This is the main gearbox, which moves his head.",
+      "crop": [
+        0.0,
+        0.5228,
+        0.84,
+        0.8772
+      ],
+      "dur": 6.5,
+      "part": "Gearbox"
+    },
+    {
+      "photo": "IMG_20260227_150023",
+      "caption": "The gears looked fine inside. No cracks, no splits.",
+      "crop": [
+        0.0,
+        0.5091,
+        1.0,
+        0.9309
+      ],
+      "dur": 6.5,
+      "part": "Gearbox"
+    },
+    {
+      "caption": "But some had slipped out of position, and they were a bit dry.",
+      "dur": 6.5,
+      "part": "Gearbox",
+      "photo": "IMG_20260227_114946"
+    },
+    {
+      "caption": "We put them all back in place, and added some lubricant.",
+      "dur": 6.5,
+      "part": "Gearbox",
+      "photo": "IMG_20260227_150005",
+      "crop": [
+        0.0,
+        0.3891,
+        1.0,
+        0.8109
+      ]
+    },
+    {
+      "photo": "IMG_20260224_012351",
+      "caption": "The parts linking the gearbox to his head were out of line too.",
+      "dur": 7.0,
+      "part": "Gearbox"
+    },
+    {
+      "photo": "IMG_20260227_113907",
+      "caption": "Now they all line up again.",
+      "rotate": 270,
+      "dur": 6.5,
+      "part": "Gearbox"
+    },
+    {
+      "clip": "VID_20260227_152856",
+      "ss": 32,
+      "t": 9,
+      "caption": "The gearbox goes back in...",
+      "fit": false,
+      "focus_y": 0.43,
+      "speed": 1.25,
+      "part": "Gearbox"
+    },
+    {
+      "clip": "VID_20260227_152856",
+      "ss": 112,
+      "t": 8,
+      "caption": "...and is screwed down.",
+      "fit": false,
+      "focus_y": 0.42,
+      "speed": 1.25,
+      "part": "Gearbox"
+    },
+    {
+      "photo": "IMG_20260227_123830",
+      "caption": "But the button on the side of his head didn't respond, and his eyes and mouth hardly moved.",
+      "crop": [
+        0.0,
+        0.3891,
+        1.0,
+        0.8109
+      ],
+      "dur": 8.0,
+      "part": "Head"
+    },
+    {
+      "photo": "IMG_20260227_124500",
+      "caption": "So we opened his head. A wire had come off the switch, and we soldered it back on.",
+      "rotate": 270,
+      "dur": 7.5,
+      "part": "Head"
+    },
+    {
+      "photo": "IMG_20260227_124500",
+      "caption": "The moving head drives his eyes and mouth through small teeth. We realigned and lubricated them.",
+      "crop": [
+        0.05,
+        0.0612,
+        0.85,
+        0.3988
+      ],
+      "dur": 8.0,
+      "part": "Head"
+    },
+    {
+      "photo": "IMG_20260227_123624",
+      "caption": "Then his head went back together.",
+      "crop": [
+        0.0,
+        0.3091,
+        1.0,
+        0.7309
+      ],
+      "dur": 6.0,
+      "part": "Head"
+    },
+    {
+      "clip": "VID_20260227_154647",
+      "ss": 59,
+      "t": 12,
+      "caption": "Now his head moves smoothly as he talks.",
+      "fit": false,
+      "focus_y": 0.46,
+      "sound": true,
+      "part": "Gearbox"
+    },
+    {
+      "photo": "IMG_20260227_163103",
+      "caption": "The broken hip joint was repaired.",
+      "crop": [
+        0.0,
+        0.0591,
+        1.0,
+        0.4809
+      ],
+      "dur": 6.0,
+      "part": "Putting him back together"
+    },
+    {
+      "photo": "IMG_20260301_191743",
+      "caption": "The wires were tidied up, and the battery contacts were cleaned.",
+      "rotate": 270,
+      "dur": 6.5,
+      "part": "Putting him back together"
+    },
+    {
+      "photo": "IMG_20260301_191924",
+      "caption": "After a good clean all over, it was time to put him back together.",
+      "rotate": 270,
+      "dur": 6.5,
+      "part": "Putting him back together"
+    },
+    {
+      "photo": "IMG_20260301_204637",
+      "caption": "And here he is, standing on his own two feet.",
+      "fit": true,
+      "dur": 6.5,
+      "part": "He works again"
+    },
+    {
+      "clip": "VID_20260301_211321",
+      "ss": 1,
+      "t": 9,
+      "caption": "Let's see how he works now. Every chest button gets an answer.",
+      "sound": true,
+      "part": "He works again",
+      "fit": false,
+      "focus_y": 0.395,
+      "level": 5.6
+    },
+    {
+      "clip": "VID_20260302_202528",
+      "ss": 17,
+      "t": 12,
+      "caption": "He turns his head and lights up his nose as he talks.",
+      "fit": false,
+      "focus_y": 0.29,
+      "sound": true,
+      "part": "He works again",
+      "level": -0.9
+    },
+    {
+      "clip": "VID_20260301_211321",
+      "ss": 15.3,
+      "t": 8,
+      "caption": "“My Pal 2 Says” starts a game like Simon Says.",
+      "sound": true,
+      "part": "He works again",
+      "fit": false,
+      "focus_y": 0.395,
+      "level": 5.6
+    },
+    {
+      "clip": "VID_20260301_211321",
+      "ss": 22.8,
+      "t": 10.5,
+      "caption": "He calls out what to press, and waits for you to play.",
+      "sound": true,
+      "part": "He works again",
+      "fit": false,
+      "focus_y": 0.395,
+      "level": 5.6
+    },
+    {
+      "clip": "VID_20260301_211321",
+      "ss": 36.3,
+      "t": 16.5,
+      "caption": "Press the tickle spot on his side, and he can't stop laughing.",
+      "sound": true,
+      "part": "He works again",
+      "fit": true,
+      "level": 5.6
+    },
+    {
+      "clip": "VID_20260301_211321",
+      "ss": 53.2,
+      "t": 8.8,
+      "caption": "Ring toss: land a ring on this lever, and he reacts.",
+      "sound": true,
+      "part": "He works again",
+      "fit": false,
+      "focus_y": 0.2,
+      "level": 5.6
+    },
+    {
+      "clip": "VID_20260302_202528",
+      "ss": 90,
+      "t": 10,
+      "caption": "Originally, a basketball hoop clipped onto this hatch on his tummy.",
+      "fit": false,
+      "focus_y": 0.55,
+      "sound": true,
+      "part": "He works again",
+      "level": -0.9
+    },
+    {
+      "clip": "VID_20260301_211321",
+      "ss": 62.6,
+      "t": 11,
+      "caption": "If the ball hit the hoop or went through it, it set off a sound.",
+      "sound": true,
+      "part": "He works again",
+      "fit": false,
+      "focus_y": 0.5,
+      "level": 5.6
+    },
+    {
+      "clip": "VID_20260301_211321",
+      "ss": 74,
+      "t": 8,
+      "caption": "Roll him along on his wheels, and he makes sounds as he goes.",
+      "sound": true,
+      "part": "He works again",
+      "fit": true,
+      "level": 5.6
+    },
+    {
+      "clip": "VID_20260301_211321",
+      "ss": 82,
+      "t": 5,
+      "caption": "This knob on his hip switches between barking and chattering.",
+      "sound": true,
+      "part": "He works again",
+      "fit": false,
+      "focus_y": 0.62,
+      "level": 5.6
+    },
+    {
+      "clip": "VID_20260301_211321",
+      "ss": 87,
+      "t": 10.5,
+      "caption": "Roll him again, and the sound changes.",
+      "sound": true,
+      "part": "He works again",
+      "fit": true,
+      "level": 5.6
+    },
+    {
+      "clip": "VID_20260301_211321",
+      "ss": 98,
+      "t": 10.5,
+      "caption": "His throwing arm swings up to toss a ball.",
+      "sound": true,
+      "part": "He works again",
+      "fit": false,
+      "focus_y": 0.395,
+      "level": 5.6
+    },
+    {
+      "clip": "VID_20260301_211321",
+      "ss": 109.5,
+      "t": 9.3,
+      "caption": "Leave him alone and he goes to sleep. Move him, and he wakes up.",
+      "sound": true,
+      "part": "He works again",
+      "fit": true,
+      "level": 5.6
+    },
+    {
+      "clip": "VID_20260301_211321",
+      "ss": 119.6,
+      "t": 6.2,
+      "caption": "The nightlight button works again. Press once for on, again for off.",
+      "sound": true,
+      "part": "He works again",
+      "fit": false,
+      "focus_y": 0.3,
+      "level": 5.6
+    },
+    {
+      "clip": "VID_20260301_211321",
+      "ss": 129,
+      "t": 10.8,
+      "caption": "One more turn of the knob, and off he goes!",
+      "sound": true,
+      "part": "He works again",
+      "fit": true,
+      "sound_t": 7.9,
+      "level": 5.6
+    },
+    {
+      "photo": "IMG_20260329_181829",
+      "caption": "One last touch: his old nose bulb was swapped for a yellow LED.",
+      "crop": [
+        0.14,
+        0.0881,
+        0.86,
+        0.3919
+      ],
+      "dur": 7.0,
+      "part": "He works again"
+    },
+    {
+      "photo": "IMG_20260329_181829",
+      "caption": "Please subscribe to follow more of our toy repairs.",
+      "fit": true,
+      "dur": 7.5,
+      "part": "He works again"
+    }
+  ],
+  "shorts": [],
+  "bgm": {
+    "main": {
+      "track": "/Users/devon/Downloads/toy repair/bgm/Musicas Para O Dia a Dia - Café e Leitura.mp3",
+      "start": 73.75,
+      "length": 378.2,
+      "seed": 308285
+    }
+  },
+  "zoom_amount": 0.03
+}
