@@ -51,6 +51,10 @@ Shot fields:
   caption        one sentence ("" or missing = no caption)
   caption_y      Short: height of the caption's middle (default 0.73); only for a shot where
                  the usual place would hide the thing to look at
+  big            list of large comic-style words over the shot, e.g. countdown numbers or "HAPPY\nNEW YEAR":
+                 {"text": ..., "at": [start, end] seconds in the shot, "x", "y": centre (fractions of
+                 the frame, default 0.5), "size": letter height in px on a 1080-wide Short
+                 (1920-wide main video)}. Not written to the .srt
   dur            photo seconds (default: reading time, at least 3.5)
   zoom           photo: "none" keeps this one slide still; otherwise it follows the
                  job's "photo_zoom" (one direction per video, never mixed)
@@ -240,6 +244,28 @@ def caption_png(text, out, W, vertical):
     return bw, bh
 
 
+def big_png(text, out, W, vertical, size):
+    """Large yellow title letters with a dark outline and shadow, like the thumbnails."""
+    k = W / (1080 if vertical else 1920)
+    size = round(size * k)
+    edge, drop, gap = max(2, round(size * 0.07)), round(size * 0.05), round(size * 0.12)
+    font = ImageFont.truetype(BIG_FONT, size)
+    d = ImageDraw.Draw(Image.new("RGBA", (8, 8)))
+    boxes = [(line, *d.textbbox((0, 0), line, font=font)) for line in text.split("\n")]
+    bw = max(r - l for _, l, _, r, _ in boxes) + 2 * edge + drop
+    bh = sum(b - t for _, _, t, _, b in boxes) + gap * (len(boxes) - 1) + 2 * edge + drop
+    im = Image.new("RGBA", (bw, bh), (0, 0, 0, 0))
+    dr = ImageDraw.Draw(im)
+    for off, fill in ((drop, INK), (0, YELLOW)):
+        y = edge + off
+        for line, l, t, r, b in boxes:
+            x = (bw - drop - (r - l)) / 2 + off
+            dr.text((x - l, y - t), line, font=font, fill=fill, stroke_width=edge, stroke_fill=INK)
+            y += b - t + gap
+    im.save(out)
+    return bw, bh
+
+
 # ---------- photos ----------
 
 def photo_comp(src, out, W, H, fit=None, focus=0.5, focus_y=0.5, rotate=0, crop=None):
@@ -287,6 +313,7 @@ def split_picture(folder, name, crop, tmp, hdr=False):
 
 
 BADGE_FONT = os.path.join(REPO, "scripts", "fonts", "Bangers-Regular.ttf")
+BIG_FONT = os.path.join(REPO, "scripts", "fonts", "LuckiestGuy-Regular.ttf")
 INK, YELLOW = (22, 20, 38), (255, 217, 26)
 
 
@@ -707,6 +734,17 @@ def render_shot(job, shot, i, W, H, vertical, tmp, crf, preset):
                   f"fade=t=out:st={max(0, D - FADE):.3f}:d={FADE}:alpha=1[c];"
                   f"{last}[c]overlay=(W-w)/2:{y}:format=auto,format=yuv420p[v1]")
         last = "[v1]"
+    for n, b in enumerate(shot.get("big", [])):
+        png = os.path.join(tmp, f"b{tag}-{n}.png")
+        bw, bh = big_png(b["text"], png, W, vertical, b.get("size", 200))
+        t0, t1 = b.get("at", [0, D])
+        x, y = round(b.get("x", 0.5) * W - bw / 2), round(b.get("y", 0.5) * H - bh / 2)
+        k = inputs.count("-i")
+        inputs += ["-loop", "1", "-framerate", str(FPS), "-t", f"{D:.3f}", "-i", png]
+        chain += (f";[{k}:v]format=rgba,fade=t=in:st={t0:.3f}:d=0.12:alpha=1,"
+                  f"fade=t=out:st={max(t0, t1 - 0.15):.3f}:d=0.15:alpha=1[g{n}];"
+                  f"{last}[g{n}]overlay={x}:{y}:format=auto:enable='between(t,{t0:.3f},{t1:.3f})',format=yuv420p[w{n}]")
+        last = f"[w{n}]"
     chain += f";{last}setparams=range=tv:color_primaries=bt709:color_trc=bt709:colorspace=bt709[vz]"
     last = "[vz]"
     run([FFMPEG, "-nostdin", "-v", "error", "-y", *inputs, "-filter_complex", chain,

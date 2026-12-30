@@ -1,0 +1,235 @@
+{
+ "name": "times-tower-2027",
+ "folder": "~/Downloads/toy repair/Times_Tower_dept56",
+ "photo_zoom": "in",
+ "zoom_amount": 0.08,
+ "dissolve": 0.5,
+ "music": "Musics For everyday - Typical New York Jazz.mp3",
+ "shorts": [
+  {
+   "slug": "new-year-countdown",
+   "shots": [
+    {
+     "clip": "VID_20261218_213452",
+     "ss": 3.5,
+     "t": 8.5,
+     "move": [
+      [
+       0.012,
+       0.078,
+       0.934,
+       1.0
+      ],
+      [
+       0.012,
+       0.078,
+       0.934,
+       1.0
+      ]
+     ],
+     "caption": "Ready to count down to 2027?"
+    },
+    {
+     "clip": "VID_20261218_213452",
+     "ss": 11.5,
+     "t": 11.5,
+     "move": [
+      [
+       0.012,
+       0.078,
+       0.934,
+       1.0
+      ],
+      [
+       0.02,
+       0.078,
+       0.87,
+       0.928
+      ]
+     ],
+     "big": [
+      {
+       "text": "10",
+       "at": [
+        1.0,
+        2.0
+       ],
+       "x": 0.8,
+       "y": 0.17,
+       "size": 330
+      },
+      {
+       "text": "9",
+       "at": [
+        2.0,
+        3.0
+       ],
+       "x": 0.8,
+       "y": 0.17,
+       "size": 330
+      },
+      {
+       "text": "8",
+       "at": [
+        3.0,
+        4.0
+       ],
+       "x": 0.8,
+       "y": 0.17,
+       "size": 330
+      },
+      {
+       "text": "7",
+       "at": [
+        4.0,
+        5.0
+       ],
+       "x": 0.8,
+       "y": 0.17,
+       "size": 330
+      },
+      {
+       "text": "6",
+       "at": [
+        5.0,
+        6.0
+       ],
+       "x": 0.8,
+       "y": 0.17,
+       "size": 330
+      },
+      {
+       "text": "5",
+       "at": [
+        6.0,
+        7.0
+       ],
+       "x": 0.8,
+       "y": 0.17,
+       "size": 330
+      },
+      {
+       "text": "4",
+       "at": [
+        7.0,
+        8.0
+       ],
+       "x": 0.8,
+       "y": 0.17,
+       "size": 330
+      },
+      {
+       "text": "3",
+       "at": [
+        8.0,
+        9.0
+       ],
+       "x": 0.8,
+       "y": 0.17,
+       "size": 330
+      },
+      {
+       "text": "2",
+       "at": [
+        9.0,
+        10.0
+       ],
+       "x": 0.8,
+       "y": 0.17,
+       "size": 330
+      },
+      {
+       "text": "1",
+       "at": [
+        10.0,
+        11.0
+       ],
+       "x": 0.8,
+       "y": 0.17,
+       "size": 330
+      }
+     ]
+    },
+    {
+     "clip": "VID_20261218_213452",
+     "ss": 22.5,
+     "t": 7.0,
+     "move": [
+      [
+       0.02,
+       0.078,
+       0.87,
+       0.928
+      ],
+      [
+       0.02,
+       0.078,
+       0.87,
+       0.928
+      ]
+     ],
+     "caption": "Happy New Year 2027!"
+    },
+    {
+     "photo": "IMG_20261218_213133",
+     "crop": [
+      0.27,
+      0.108,
+      0.6,
+      0.55
+     ],
+     "dur": 5.5,
+     "caption": "This 1999 Times Tower was repaired just in time!",
+     "blur": [
+      [
+       0,
+       0,
+       0.33,
+       0.13
+      ]
+     ]
+    },
+    {
+     "photo": "IMG_20261218_213133",
+     "crop": [
+      0.13,
+      0.655,
+      0.385,
+      0.995
+     ],
+     "dur": 5.5,
+     "caption": "Thank you for watching our toy repairs this year.",
+     "caption_y": 0.78
+    },
+    {
+     "clip": "VID_20261218_213452",
+     "ss": 38.0,
+     "t": 8.5,
+     "move": [
+      [
+       0.012,
+       0.078,
+       0.934,
+       1.0
+      ],
+      [
+       0.012,
+       0.078,
+       0.934,
+       1.0
+      ]
+     ],
+     "caption": "Please subscribe for more toy repairs in 2027!"
+    }
+   ]
+  }
+ ],
+ "bgm": {
+  "short-1": {
+   "track": "/Users/devon/Downloads/toy repair/bgm/cafe/Musics For everyday - Typical New York Jazz.mp3",
+   "start": 299.25,
+   "length": 49.0,
+   "seed": 388779
+  }
+ }
+}

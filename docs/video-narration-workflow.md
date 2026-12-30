@@ -183,6 +183,7 @@ This is the default for every new Short (owner, 2026-12-28). Do it all without w
 - **Frame:** 1080×1920 at 30 fps. Crop each landscape clip to the subject with a per-shot horizontal focus. Show whole landscape photos ("fit") over a blurred fill.
 - **Few captions in assembly Shorts:** a title, "All done!" and the closing lines are enough. Don't describe each step when the picture already shows it (owner, 2026-12-29).
 - **Captions:** the same black rounded box, larger text, centred at about y = 1400, which is clear of the Shorts interface.
+- **Big words on the picture** (`big`) are only for something like countdown numbers. Greetings and messages stay normal captions, so the toy stays in view (owner, 2026-12-30, New Year Short: `jobs/times-tower-2027.json`).
 - **Sound:** music starts at an interesting point in the track. The demo keeps its own sound.
 - If the owner already posted a demo Short, don't make another plain demo.
 
