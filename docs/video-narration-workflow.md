@@ -60,8 +60,10 @@ Every job and shot option (`split`, `crop`, `pan`, `move`, `grade`, `blur`, `sof
 | `motion_focus.py` | find the busiest part of long clips and where to crop it |
 | `plan_cuts.py`, `sharpness.py` | pick sharp, active sections and avoid blurry ones |
 | `steady_sections.py` | find the sharp, steady sections of many long painting clips, with the part's position (run without `-I`) |
+| `smooth_object.py` | camera path smoothing for a shot's `glide`; tried and not wanted (2026-12-30) |
+| `tool_sounds.py` | clean and turn up the clips' own clicks and snips; the builder runs it for `tool_sound` |
 | `follow_part.py` | hold the part being painted still on the screen; the builder runs it for a shot's `follow` |
-| `quick_preview.py` | a 640x360 preview made from the storyboard's saved shots: the fastest way to check story, captions and pace (owner asked for speed over quality, 2026-12-30) |
+| `quick_preview.py` | a 640x360, 20 fps preview made from the storyboard's saved shots: the fastest way to check story, captions and pace (owner asked for speed over quality, 2026-12-30) |
 | `blur_behind.py` | blur papers or photos on the wall behind a moving toy (run without `-I`) |
 | `song_offset.py` | check whether two recordings of the same song can be joined (run without `-I`) |
 | `read_captions.py` | make an `.srt` from an old video that has no job file |
@@ -137,6 +139,19 @@ ffmpeg and ffprobe live in `~/.local/bin`. Always pass **`-nostdin`** in loops, 
 - **Keep the same music between previews.** The random pick is saved in the job file's `bgm`. If a script rewrites the job file, set `music` to that track, or the next build picks a new one (this happened on 2026-12-29).
 - **A song in several shots:** start each shot's `ss` one dissolve before the previous one ends, so the song runs on without a jump.
 - Cropping far into a 1080p clip gets soft. Keep a landscape box at least about 0.4 wide.
+
+**Calm restoration style: tried on Sinanju, not the default** (owner, 2026-12-30). The owner compared a full preview (`jobs/sinanju-recut.json`) with the original and kept the original. **For now, make every future video in the previous relaxing style** (as in `jobs/sinanju-long.json`), from intro to ending. Notes from the trial:
+- **Intro and working scenes:** the original style is better. Keep its longer shots and soft fades; don't switch to many short hard cuts unless the owner asks.
+- **Reveal:** the owner liked the new one better, but it is not the default. Offer it as an option at the storyboard: a full second of black first (`black`), fade up, then slow, calm shots with a simple soft fade between them, and the music a little louder. No unpainted "before" shot and no speed in/out. Close-ups go on the front, low enough to show the face and chest, never on the back.
+- **No smooth path:** don't use `glide` (camera path smoothing around the toy), in the reveal or anywhere else.
+- **Sound:** never add made-up tool sounds; they sounded fake. If tool sounds are wanted, use only the clips' own, cleaned and turned up (`tool_sound`), and check that nobody talks in the shot.
+- **Keep shots authentic:** never darken, replace or restyle the background. No black bars. Captions keep the usual black box.
+- **Good footage matters more than editing.** The owner plans to film more still shots for future videos. Filming tips that help the edit most:
+  - Phone on a stand, focus and exposure locked, 4K if there is space (a close crop from 1080p goes soft).
+  - Film each step twice, wide and then close, and hold still for about 10 seconds each time.
+  - Keep the part in the middle of the frame, with the brush hand not covering it.
+  - For the reveal: a turntable or a still phone, not a hand-held walk around the toy.
+  - Don't talk while clicking parts together, and keep the phone close if the sound matters.
 
 **Demo:**
 - Plays at normal speed, **with its own sound** when the sound matters, as when sound was part of the repair.

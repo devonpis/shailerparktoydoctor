@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""A very small (640x360) preview of a main video, built from the storyboard's own shots.
+"""A very small (640x360, 20 fps) preview of a main video, built from the storyboard's own shots.
 
 Draw the storyboard first. Its shots are already rendered at this size, so only changed shots are
 rendered again and the rest is joining them and adding the music. For checking story, captions and pace;
@@ -29,5 +29,6 @@ b.cached_shot = cached_shot
 job_path = os.path.join(HERE, "jobs", f"{sys.argv[1]}.json")
 with open(job_path) as f:
     job = json.load(f)
+b.FPS = job.get("quick_fps", b.QUICK_FPS)
 out = os.path.join(os.path.expanduser(job["folder"]), "export", f"{job['name']}-main-quick.mp4")
 b.build(job, job_path, "main", job["main"], 640, 360, False, out, False, -16)

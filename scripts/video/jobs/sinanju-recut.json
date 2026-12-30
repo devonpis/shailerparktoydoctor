@@ -1,0 +1,2319 @@
+{
+ "name": "sinanju-recut",
+ "folder": "~/Downloads/toy repair/sinanju",
+ "photo_zoom": "in",
+ "dissolve": 0,
+ "music_level": -15,
+ "music": "Musicas Para O Dia a Dia - Café e Leitura.mp3",
+ "bgm": {
+  "main": {
+   "track": "/Users/devon/Downloads/toy repair/bgm/cafe/Musicas Para O Dia a Dia - Café e Leitura.mp3",
+   "start": 2017.26,
+   "length": 1164.9,
+   "seed": 158375
+  }
+ },
+ "main": [
+  {
+   "split": {
+    "before": "IMG_6096@2",
+    "after": "IMG_6387@0.4",
+    "before_crop": [
+     0.29,
+     0,
+     0.79,
+     1
+    ],
+    "after_crop": [
+     0.245,
+     0,
+     0.745,
+     1
+    ],
+    "hdr": [
+     "after"
+    ]
+   },
+   "dur": 6,
+   "zoom_amount": 0.12,
+   "caption": "An SD Gundam EX-Standard Sinanju, before and after hand painting.",
+   "part": "The kit",
+   "music_db": 8
+  },
+  {
+   "photo": "art-box-front",
+   "dur": 6.5,
+   "caption": "Bandai's SD Gundam EX-Standard Sinanju, a small kit from Hong Kong. About six Australian dollars.",
+   "pan": [
+    [
+     0.14,
+     0,
+     0.66,
+     0.52
+    ],
+    [
+     0.14,
+     0.36,
+     0.66,
+     0.88
+    ]
+   ],
+   "dissolve": 0.8,
+   "music_db": 8
+  },
+  {
+   "photo": "art-manual-shield",
+   "dur": 5.5,
+   "caption": "It is the red machine Full Frontal pilots in Mobile Suit Gundam Unicorn.",
+   "pan": [
+    [
+     0.06,
+     0.0,
+     0.81,
+     0.75
+    ],
+    [
+     0.2,
+     0.08,
+     0.95,
+     0.83
+    ]
+   ],
+   "dissolve": 0.8,
+   "music_db": 8
+  },
+  {
+   "clip": "IMG_6096",
+   "ss": 42.5,
+   "t": 6,
+   "focus": 0.5,
+   "focus_y": 0.5,
+   "caption": "It's a cheap kit, but the quality is good. Nearly all of it is one red.",
+   "stabilise": true,
+   "dissolve": 0.8,
+   "music_db": 8
+  },
+  {
+   "clip": "IMG_6096",
+   "ss": 57.9,
+   "t": 5.6,
+   "focus": 0.5,
+   "focus_y": 0.5,
+   "caption": "My kid put it together plain, and it sat on my desk for a while.",
+   "stabilise": true,
+   "dissolve": 0.8,
+   "music_db": 8
+  },
+  {
+   "clip": "IMG_6096",
+   "ss": 51.4,
+   "t": 5.8,
+   "focus": 0.5,
+   "focus_y": 0.5,
+   "caption": "Now I want to paint it further, by hand, adding only the missing colours.",
+   "stabilise": true,
+   "dissolve": 0.8,
+   "music_db": 8
+  },
+  {
+   "clip": "IMG_6097",
+   "ss": 0.2,
+   "t": 2.8,
+   "part": "Clean-up",
+   "tool_sound": true
+  },
+  {
+   "clip": "IMG_6099",
+   "ss": 0.3,
+   "t": 2.2,
+   "caption": "First, a tidy-up. The leftover plastic is clipped away."
+  },
+  {
+   "clip": "IMG_6099",
+   "ss": 2.5,
+   "t": 2.4,
+   "zoom": 1.35,
+   "focus": 0.8,
+   "focus_y": 1.0,
+   "caption": "First, a tidy-up. The leftover plastic is clipped away.",
+   "tool_sound": true
+  },
+  {
+   "clip": "IMG_6100",
+   "ss": 0.7,
+   "t": 2.8,
+   "follow": [
+    0.62,
+    0.45,
+    1.4
+   ]
+  },
+  {
+   "clip": "IMG_6101",
+   "ss": 0.2,
+   "t": 2.6
+  },
+  {
+   "clip": "IMG_6102",
+   "ss": 21.3,
+   "t": 2.6,
+   "follow": [
+    0.6,
+    0.4,
+    1.6
+   ],
+   "tool_sound": true
+  },
+  {
+   "clip": "IMG_6105",
+   "ss": 4.8,
+   "t": 3.0,
+   "caption": "A sharp blade trims what is left.",
+   "tool_sound": -6
+  },
+  {
+   "clip": "IMG_6105",
+   "ss": 13.4,
+   "t": 2.8,
+   "zoom": 1.5,
+   "focus": 0.52,
+   "focus_y": 0.5,
+   "caption": "A sharp blade trims what is left.",
+   "tool_sound": true
+  },
+  {
+   "clip": "IMG_6105",
+   "ss": 28.3,
+   "t": 2.6,
+   "zoom": 1.4,
+   "focus": 0.55,
+   "focus_y": 0.65
+  },
+  {
+   "clip": "IMG_6109",
+   "ss": 1.6,
+   "t": 2.8,
+   "caption": "Then a sanding stick smooths the marks."
+  },
+  {
+   "clip": "IMG_6109",
+   "ss": 8.6,
+   "t": 2.8,
+   "zoom": 1.5,
+   "focus": 0.62,
+   "focus_y": 0.85,
+   "caption": "Then a sanding stick smooths the marks.",
+   "tool_sound": true
+  },
+  {
+   "clip": "IMG_6109",
+   "ss": 22.4,
+   "t": 3.0,
+   "zoom": 1.35,
+   "focus": 0.75,
+   "focus_y": 0.7
+  },
+  {
+   "clip": "IMG_6110",
+   "ss": 1.1,
+   "t": 3.0,
+   "zoom": 1.2,
+   "focus": 0.45,
+   "focus_y": 0.5,
+   "tool_sound": true
+  },
+  {
+   "clip": "IMG_6110",
+   "ss": 5.4,
+   "t": 2.2
+  },
+  {
+   "clip": "IMG_6113",
+   "ss": 15.7,
+   "t": 2.8,
+   "zoom": 1.4,
+   "focus": 0.48,
+   "focus_y": 0.5,
+   "tool_sound": true
+  },
+  {
+   "clip": "IMG_6114",
+   "ss": 1.7,
+   "t": 2.6
+  },
+  {
+   "clip": "IMG_6114",
+   "ss": 11.7,
+   "t": 2.8,
+   "follow": [
+    0.43,
+    0.4,
+    1.5
+   ],
+   "tool_sound": true
+  },
+  {
+   "clip": "IMG_6116",
+   "ss": 1.3,
+   "t": 3.0,
+   "caption": "One leg peg had been cut off, so a piece of sprue takes its place."
+  },
+  {
+   "clip": "IMG_6116",
+   "ss": 7.3,
+   "t": 3.0,
+   "follow": [
+    0.46,
+    0.48,
+    1.35
+   ],
+   "caption": "One leg peg had been cut off, so a piece of sprue takes its place."
+  },
+  {
+   "clip": "IMG_6117",
+   "ss": 0.7,
+   "t": 3.8,
+   "caption": "Plastic epoxy holds it. It came out pretty strong.",
+   "tool_sound": true
+  },
+  {
+   "clip": "IMG_6118",
+   "ss": 0,
+   "t": 5.8,
+   "focus": 0.5,
+   "focus_y": 0.5,
+   "caption": "Then it all comes apart, ready for paint.",
+   "stabilise": true
+  },
+  {
+   "clip": "IMG_6119",
+   "ss": 4,
+   "t": 6.0,
+   "focus": 0.5,
+   "focus_y": 0.5,
+   "caption": "The manual shows the colours to aim for.",
+   "stabilise": true
+  },
+  {
+   "photo": "IMG_6120",
+   "dur": 4.6,
+   "caption": "A primer helps the paint grip.",
+   "crop": [
+    0,
+    0.25,
+    1,
+    1
+   ],
+   "part": "Primer"
+  },
+  {
+   "clip": "IMG_6121",
+   "ss": 6.0,
+   "t": 2.8,
+   "caption": "Only the parts that will change colour are primed."
+  },
+  {
+   "clip": "IMG_6121",
+   "ss": 11.3,
+   "t": 3.0,
+   "follow": [
+    0.57,
+    0.42,
+    1.6
+   ],
+   "caption": "Only the parts that will change colour are primed."
+  },
+  {
+   "clip": "IMG_6122",
+   "ss": 3.7,
+   "t": 2.6
+  },
+  {
+   "clip": "IMG_6122",
+   "ss": 20.0,
+   "t": 2.6,
+   "follow": [
+    0.35,
+    0.33,
+    1.4
+   ]
+  },
+  {
+   "clip": "IMG_6123",
+   "ss": 15.3,
+   "t": 3.0,
+   "follow": [
+    0.42,
+    0.42,
+    1.5
+   ]
+  },
+  {
+   "clip": "IMG_6124",
+   "ss": 11.3,
+   "t": 2.8,
+   "caption": "It is all done by hand, with a small brush."
+  },
+  {
+   "clip": "IMG_6124",
+   "ss": 25.3,
+   "t": 3.0,
+   "follow": [
+    0.43,
+    0.5,
+    1.6
+   ],
+   "caption": "It is all done by hand, with a small brush."
+  },
+  {
+   "clip": "IMG_6125",
+   "ss": 20.7,
+   "t": 2.6
+  },
+  {
+   "clip": "IMG_6125",
+   "ss": 26.0,
+   "t": 3.0,
+   "follow": [
+    0.42,
+    0.5,
+    1.6
+   ]
+  },
+  {
+   "clip": "IMG_6127",
+   "ss": 5.0,
+   "t": 3.0,
+   "caption": "If some goes over the edge, a toothpick lifts it off once dry."
+  },
+  {
+   "clip": "IMG_6127",
+   "ss": 17.3,
+   "t": 3.0,
+   "follow": [
+    0.3,
+    0.5,
+    1.4
+   ],
+   "caption": "If some goes over the edge, a toothpick lifts it off once dry."
+  },
+  {
+   "clip": "IMG_6130",
+   "ss": 13.0,
+   "t": 2.6
+  },
+  {
+   "clip": "IMG_6132",
+   "ss": 13.0,
+   "t": 2.8,
+   "follow": [
+    0.35,
+    0.42,
+    1.4
+   ]
+  },
+  {
+   "clip": "IMG_6139",
+   "ss": 46.0,
+   "t": 2.8,
+   "follow": [
+    0.3,
+    0.5,
+    1.4
+   ]
+  },
+  {
+   "photo": "IMG_6143",
+   "dur": 4.6,
+   "caption": "White primer goes on the parts that will be white.",
+   "crop": [
+    0,
+    0.25,
+    1,
+    1
+   ]
+  },
+  {
+   "clip": "IMG_6144",
+   "ss": 4.3,
+   "t": 2.8
+  },
+  {
+   "clip": "IMG_6144",
+   "ss": 10.0,
+   "t": 3.0,
+   "follow": [
+    0.48,
+    0.4,
+    1.5
+   ]
+  },
+  {
+   "clip": "IMG_6144",
+   "ss": 16.7,
+   "t": 2.8
+  },
+  {
+   "clip": "IMG_6145",
+   "ss": 9.7,
+   "t": 2.8
+  },
+  {
+   "clip": "IMG_6145",
+   "ss": 15.0,
+   "t": 3.0,
+   "follow": [
+    0.32,
+    0.4,
+    1.5
+   ]
+  },
+  {
+   "clip": "IMG_6157",
+   "ss": 4.7,
+   "t": 2.8,
+   "caption": "The shield gets a dark base too."
+  },
+  {
+   "clip": "IMG_6157",
+   "ss": 24.0,
+   "t": 2.8,
+   "follow": [
+    0.57,
+    0.4,
+    1.4
+   ],
+   "caption": "The shield gets a dark base too."
+  },
+  {
+   "clip": "IMG_6158",
+   "ss": 4.7,
+   "t": 2.8
+  },
+  {
+   "clip": "IMG_6158",
+   "ss": 13.3,
+   "t": 3.0,
+   "follow": [
+    0.42,
+    0.52,
+    1.4
+   ]
+  },
+  {
+   "clip": "IMG_6159",
+   "ss": 3.0,
+   "t": 3.2
+  },
+  {
+   "photo": "IMG_6162",
+   "dur": 4.6,
+   "caption": "Red with a little brown makes Sinanju's deeper red.",
+   "crop": [
+    0,
+    0.25,
+    1,
+    1
+   ],
+   "part": "Red"
+  },
+  {
+   "clip": "IMG_6163",
+   "ss": 4.7,
+   "t": 2.6,
+   "caption": "It covers the pale marks left by the clean-up."
+  },
+  {
+   "clip": "IMG_6163",
+   "ss": 14.3,
+   "t": 3.2,
+   "follow": [
+    0.45,
+    0.45,
+    1.5
+   ],
+   "caption": "It covers the pale marks left by the clean-up."
+  },
+  {
+   "clip": "IMG_6164",
+   "ss": 20.7,
+   "t": 2.6
+  },
+  {
+   "clip": "IMG_6164",
+   "ss": 26.3,
+   "t": 3.0,
+   "follow": [
+    0.35,
+    0.45,
+    1.5
+   ]
+  },
+  {
+   "clip": "IMG_6165",
+   "ss": 8.3,
+   "t": 2.8,
+   "follow": [
+    0.5,
+    0.52,
+    1.5
+   ]
+  },
+  {
+   "clip": "IMG_6167",
+   "ss": 4.0,
+   "t": 2.8,
+   "caption": "Then the grey backpack turns red."
+  },
+  {
+   "clip": "IMG_6167",
+   "ss": 14.0,
+   "t": 3.0,
+   "follow": [
+    0.37,
+    0.5,
+    1.5
+   ],
+   "caption": "Then the grey backpack turns red."
+  },
+  {
+   "clip": "IMG_6167",
+   "ss": 21.7,
+   "t": 2.6
+  },
+  {
+   "clip": "IMG_6167",
+   "ss": 27.7,
+   "t": 3.0,
+   "follow": [
+    0.33,
+    0.48,
+    1.5
+   ]
+  },
+  {
+   "clip": "IMG_6169",
+   "ss": 19.7,
+   "t": 2.6
+  },
+  {
+   "clip": "IMG_6171",
+   "ss": 5.7,
+   "t": 2.6,
+   "caption": "Three thin coats, with time to dry in between."
+  },
+  {
+   "clip": "IMG_6171",
+   "ss": 23.7,
+   "t": 3.0,
+   "follow": [
+    0.35,
+    0.45,
+    1.5
+   ],
+   "caption": "Three thin coats, with time to dry in between."
+  },
+  {
+   "clip": "IMG_6171",
+   "ss": 14.3,
+   "t": 2.6
+  },
+  {
+   "clip": "IMG_6174",
+   "ss": 9.3,
+   "t": 3.0,
+   "follow": [
+    0.33,
+    0.3,
+    1.4
+   ]
+  },
+  {
+   "clip": "IMG_6172",
+   "ss": 0.2,
+   "t": 2.6
+  },
+  {
+   "photo": "IMG_6175",
+   "dur": 4.6,
+   "caption": "Next, black.",
+   "crop": [
+    0,
+    0.25,
+    1,
+    1
+   ],
+   "part": "Black"
+  },
+  {
+   "clip": "IMG_6176",
+   "ss": 1.3,
+   "t": 2.6,
+   "caption": "Thin coats again, so the fine detail stays crisp."
+  },
+  {
+   "clip": "IMG_6176",
+   "ss": 18.0,
+   "t": 3.0,
+   "follow": [
+    0.33,
+    0.3,
+    1.5
+   ],
+   "caption": "Thin coats again, so the fine detail stays crisp."
+  },
+  {
+   "clip": "IMG_6177",
+   "ss": 12.3,
+   "t": 2.8
+  },
+  {
+   "clip": "IMG_6177",
+   "ss": 20.0,
+   "t": 3.2,
+   "follow": [
+    0.35,
+    0.4,
+    1.5
+   ]
+  },
+  {
+   "clip": "IMG_6177",
+   "ss": 29.7,
+   "t": 2.6
+  },
+  {
+   "clip": "IMG_6177",
+   "ss": 35.8,
+   "t": 6.5,
+   "follow": [
+    0.35,
+    0.4,
+    1.5
+   ]
+  },
+  {
+   "clip": "IMG_6178",
+   "ss": 4.0,
+   "t": 2.6
+  },
+  {
+   "clip": "IMG_6179",
+   "ss": 15.3,
+   "t": 2.8,
+   "follow": [
+    0.42,
+    0.4,
+    1.4
+   ]
+  },
+  {
+   "clip": "IMG_6180",
+   "ss": 2.0,
+   "t": 2.6
+  },
+  {
+   "clip": "IMG_6180",
+   "ss": 13.0,
+   "t": 2.8,
+   "follow": [
+    0.25,
+    0.35,
+    1.4
+   ]
+  },
+  {
+   "clip": "IMG_6187",
+   "ss": 4.7,
+   "t": 2.8,
+   "caption": "Then the black on the feet."
+  },
+  {
+   "clip": "IMG_6187",
+   "ss": 39.3,
+   "t": 3.0,
+   "follow": [
+    0.32,
+    0.35,
+    1.5
+   ],
+   "caption": "Then the black on the feet."
+  },
+  {
+   "clip": "IMG_6189",
+   "ss": 7.7,
+   "t": 2.8,
+   "caption": "The chest has the most black of all."
+  },
+  {
+   "clip": "IMG_6189",
+   "ss": 19.7,
+   "t": 3.0,
+   "follow": [
+    0.33,
+    0.45,
+    1.5
+   ],
+   "caption": "The chest has the most black of all."
+  },
+  {
+   "clip": "IMG_6191",
+   "ss": 8.7,
+   "t": 2.8
+  },
+  {
+   "clip": "IMG_6192",
+   "ss": 4.7,
+   "t": 2.8,
+   "follow": [
+    0.42,
+    0.4,
+    1.4
+   ]
+  },
+  {
+   "clip": "IMG_6192",
+   "ss": 26.3,
+   "t": 3.0,
+   "follow": [
+    0.35,
+    0.4,
+    1.6
+   ]
+  },
+  {
+   "clip": "IMG_6193",
+   "ss": 3.5,
+   "t": 2.8
+  },
+  {
+   "photo": "IMG_6194",
+   "dur": 4.6,
+   "caption": "Silver for the small metal parts.",
+   "crop": [
+    0,
+    0.14,
+    1,
+    0.89
+   ],
+   "part": "Silver"
+  },
+  {
+   "clip": "IMG_6195",
+   "ss": 3.3,
+   "t": 2.6
+  },
+  {
+   "clip": "IMG_6195",
+   "ss": 27.3,
+   "t": 3.0,
+   "follow": [
+    0.33,
+    0.32,
+    1.6
+   ]
+  },
+  {
+   "clip": "IMG_6198",
+   "ss": 4.3,
+   "t": 2.6
+  },
+  {
+   "clip": "IMG_6199",
+   "ss": 3.7,
+   "t": 3.0,
+   "follow": [
+    0.34,
+    0.45,
+    1.6
+   ],
+   "caption": "Even the eye gets a silver base."
+  },
+  {
+   "clip": "IMG_6200",
+   "ss": 12.3,
+   "t": 2.6
+  },
+  {
+   "clip": "IMG_6200",
+   "ss": 17.7,
+   "t": 3.0,
+   "follow": [
+    0.38,
+    0.48,
+    1.6
+   ]
+  },
+  {
+   "clip": "IMG_6203",
+   "ss": 4.0,
+   "t": 2.6
+  },
+  {
+   "clip": "IMG_6203",
+   "ss": 28.7,
+   "t": 2.8,
+   "follow": [
+    0.38,
+    0.3,
+    1.5
+   ]
+  },
+  {
+   "clip": "IMG_6205",
+   "ss": 11.3,
+   "t": 3.0,
+   "follow": [
+    0.36,
+    0.36,
+    1.5
+   ]
+  },
+  {
+   "clip": "IMG_6206",
+   "ss": 10.7,
+   "t": 2.6
+  },
+  {
+   "clip": "IMG_6206",
+   "ss": 16.0,
+   "t": 3.0,
+   "follow": [
+    0.33,
+    0.35,
+    1.5
+   ]
+  },
+  {
+   "clip": "IMG_6209",
+   "ss": 1.3,
+   "t": 2.8,
+   "caption": "Then the thrusters on the back."
+  },
+  {
+   "clip": "IMG_6209",
+   "ss": 13.7,
+   "t": 3.2,
+   "follow": [
+    0.45,
+    0.45,
+    1.6
+   ],
+   "caption": "Then the thrusters on the back."
+  },
+  {
+   "clip": "IMG_6210",
+   "ss": 2.0,
+   "t": 3.0
+  },
+  {
+   "clip": "IMG_6212",
+   "ss": 1.3,
+   "t": 2.6
+  },
+  {
+   "clip": "IMG_6215",
+   "ss": 7.0,
+   "t": 2.8
+  },
+  {
+   "clip": "IMG_6215",
+   "ss": 41.3,
+   "t": 3.0,
+   "follow": [
+    0.36,
+    0.4,
+    1.5
+   ]
+  },
+  {
+   "photo": "IMG_6216",
+   "dur": 4.6,
+   "caption": "Black and white mixed together make the grey.",
+   "crop": [
+    0,
+    0.25,
+    1,
+    1
+   ],
+   "part": "Grey"
+  },
+  {
+   "clip": "IMG_6217",
+   "ss": 5.3,
+   "t": 2.6
+  },
+  {
+   "clip": "IMG_6217",
+   "ss": 20.7,
+   "t": 3.0,
+   "follow": [
+    0.4,
+    0.32,
+    1.4
+   ]
+  },
+  {
+   "clip": "IMG_6219",
+   "ss": 13.7,
+   "t": 2.8,
+   "caption": "Two coats were enough this time."
+  },
+  {
+   "clip": "IMG_6219",
+   "ss": 24.3,
+   "t": 3.0,
+   "follow": [
+    0.42,
+    0.5,
+    1.5
+   ],
+   "caption": "Two coats were enough this time."
+  },
+  {
+   "clip": "IMG_6221",
+   "ss": 9.3,
+   "t": 2.6
+  },
+  {
+   "clip": "IMG_6221",
+   "ss": 15.0,
+   "t": 3.0,
+   "follow": [
+    0.36,
+    0.45,
+    1.4
+   ]
+  },
+  {
+   "clip": "IMG_6223",
+   "ss": 2.0,
+   "t": 2.6
+  },
+  {
+   "clip": "IMG_6223",
+   "ss": 21.0,
+   "t": 3.0,
+   "follow": [
+    0.42,
+    0.36,
+    1.4
+   ]
+  },
+  {
+   "clip": "IMG_6225",
+   "ss": 13.0,
+   "t": 3.0,
+   "follow": [
+    0.42,
+    0.4,
+    1.5
+   ]
+  },
+  {
+   "clip": "IMG_6225",
+   "ss": 26.7,
+   "t": 2.6
+  },
+  {
+   "clip": "IMG_6227",
+   "ss": 64.7,
+   "t": 3.0,
+   "follow": [
+    0.48,
+    0.4,
+    1.5
+   ]
+  },
+  {
+   "clip": "IMG_6230",
+   "ss": 3.3,
+   "t": 2.6
+  },
+  {
+   "clip": "IMG_6230",
+   "ss": 16.7,
+   "t": 3.0,
+   "follow": [
+    0.5,
+    0.5,
+    1.4
+   ]
+  },
+  {
+   "photo": "IMG_6233",
+   "dur": 4.6,
+   "caption": "A clean white for the tubes and the wing tips.",
+   "crop": [
+    0,
+    0.25,
+    1,
+    1
+   ],
+   "part": "White"
+  },
+  {
+   "clip": "IMG_6234",
+   "ss": 14.0,
+   "t": 2.8
+  },
+  {
+   "clip": "IMG_6234",
+   "ss": 64.0,
+   "t": 3.0,
+   "follow": [
+    0.42,
+    0.5,
+    1.4
+   ]
+  },
+  {
+   "clip": "IMG_6235",
+   "ss": 22.0,
+   "t": 2.6
+  },
+  {
+   "clip": "IMG_6235",
+   "ss": 54.3,
+   "t": 3.0,
+   "follow": [
+    0.45,
+    0.38,
+    1.5
+   ]
+  },
+  {
+   "clip": "IMG_6236",
+   "ss": 1.0,
+   "t": 2.6
+  },
+  {
+   "clip": "IMG_6236",
+   "ss": 9.3,
+   "t": 3.0,
+   "follow": [
+    0.42,
+    0.4,
+    1.5
+   ]
+  },
+  {
+   "clip": "IMG_6236",
+   "ss": 24.3,
+   "t": 2.8
+  },
+  {
+   "clip": "IMG_6239",
+   "ss": 2.7,
+   "t": 2.8,
+   "caption": "The toothpick keeps the edges neat."
+  },
+  {
+   "clip": "IMG_6239",
+   "ss": 15.0,
+   "t": 3.0,
+   "follow": [
+    0.5,
+    0.4,
+    1.4
+   ],
+   "caption": "The toothpick keeps the edges neat."
+  },
+  {
+   "clip": "IMG_6240",
+   "ss": 4.5,
+   "t": 2.6
+  },
+  {
+   "clip": "IMG_6237",
+   "ss": 6.7,
+   "t": 2.8,
+   "caption": "Tiny red markings bring the tubes to life."
+  },
+  {
+   "clip": "IMG_6237",
+   "ss": 13.0,
+   "t": 3.0,
+   "follow": [
+    0.5,
+    0.5,
+    1.4
+   ],
+   "caption": "Tiny red markings bring the tubes to life."
+  },
+  {
+   "clip": "IMG_6238",
+   "ss": 7.0,
+   "t": 2.4
+  },
+  {
+   "clip": "IMG_6241",
+   "ss": 3.3,
+   "t": 2.8,
+   "caption": "A small white crest in the middle of the chest."
+  },
+  {
+   "clip": "IMG_6241",
+   "ss": 11.0,
+   "t": 3.2,
+   "follow": [
+    0.34,
+    0.55,
+    1.6
+   ],
+   "caption": "A small white crest in the middle of the chest."
+  },
+  {
+   "clip": "IMG_6242",
+   "ss": 7.7,
+   "t": 2.6
+  },
+  {
+   "clip": "IMG_6243",
+   "ss": 0.3,
+   "t": 3.2
+  },
+  {
+   "photo": "IMG_6248",
+   "dur": 4.6,
+   "caption": "Now the slow part: the gold.",
+   "crop": [
+    0,
+    0.25,
+    1,
+    1
+   ],
+   "part": "Gold lines"
+  },
+  {
+   "clip": "IMG_6249",
+   "ss": 16.3,
+   "t": 2.6
+  },
+  {
+   "clip": "IMG_6250",
+   "ss": 23.0,
+   "t": 3.0,
+   "caption": "The gold lines are raised and bevelled, so they can be painted by hand."
+  },
+  {
+   "clip": "IMG_6250",
+   "ss": 30.0,
+   "t": 3.4,
+   "follow": [
+    0.48,
+    0.48,
+    1.6
+   ],
+   "caption": "The gold lines are raised and bevelled, so they can be painted by hand."
+  },
+  {
+   "clip": "IMG_6250",
+   "ss": 44.3,
+   "t": 2.6
+  },
+  {
+   "clip": "IMG_6250",
+   "ss": 50.7,
+   "t": 3.0,
+   "follow": [
+    0.36,
+    0.45,
+    1.6
+   ]
+  },
+  {
+   "clip": "IMG_6251",
+   "ss": 22.7,
+   "t": 2.8
+  },
+  {
+   "clip": "IMG_6251",
+   "ss": 38.4,
+   "t": 7.0,
+   "follow": [
+    0.37,
+    0.48,
+    1.7
+   ]
+  },
+  {
+   "clip": "IMG_6252",
+   "ss": 6.3,
+   "t": 2.8,
+   "caption": "One short stroke at a time."
+  },
+  {
+   "clip": "IMG_6252",
+   "ss": 33.3,
+   "t": 3.2,
+   "follow": [
+    0.3,
+    0.42,
+    1.6
+   ],
+   "caption": "One short stroke at a time."
+  },
+  {
+   "clip": "IMG_6253",
+   "ss": 14.7,
+   "t": 2.6
+  },
+  {
+   "clip": "IMG_6253",
+   "ss": 23.7,
+   "t": 3.0,
+   "follow": [
+    0.32,
+    0.4,
+    1.6
+   ]
+  },
+  {
+   "clip": "IMG_6255",
+   "ss": 7.3,
+   "t": 2.6
+  },
+  {
+   "clip": "IMG_6255",
+   "ss": 26.3,
+   "t": 3.2,
+   "follow": [
+    0.42,
+    0.48,
+    1.5
+   ]
+  },
+  {
+   "clip": "IMG_6256",
+   "ss": 10.3,
+   "t": 3.0,
+   "follow": [
+    0.36,
+    0.45,
+    1.6
+   ]
+  },
+  {
+   "clip": "IMG_6257",
+   "ss": 6.7,
+   "t": 2.8,
+   "caption": "It's doable, but it's not an easy feat. It takes patience."
+  },
+  {
+   "clip": "IMG_6257",
+   "ss": 1.3,
+   "t": 3.2,
+   "follow": [
+    0.4,
+    0.42,
+    1.6
+   ],
+   "caption": "It's doable, but it's not an easy feat. It takes patience."
+  },
+  {
+   "clip": "IMG_6259",
+   "ss": 4.7,
+   "t": 2.6
+  },
+  {
+   "clip": "IMG_6259",
+   "ss": 16.7,
+   "t": 3.0,
+   "follow": [
+    0.35,
+    0.5,
+    1.6
+   ]
+  },
+  {
+   "clip": "IMG_6261",
+   "ss": 1.4,
+   "t": 7.0,
+   "follow": [
+    0.36,
+    0.5,
+    1.6
+   ]
+  },
+  {
+   "clip": "IMG_6263",
+   "ss": 24.7,
+   "t": 2.6
+  },
+  {
+   "clip": "IMG_6264",
+   "ss": 8.3,
+   "t": 3.0,
+   "follow": [
+    0.35,
+    0.5,
+    1.6
+   ]
+  },
+  {
+   "clip": "IMG_6265",
+   "ss": 2.0,
+   "t": 2.6
+  },
+  {
+   "clip": "IMG_6266",
+   "ss": 5.5,
+   "t": 3.2,
+   "caption": "The chest is done."
+  },
+  {
+   "clip": "IMG_6267",
+   "ss": 13.7,
+   "t": 2.8,
+   "caption": "The same gold goes around the waist."
+  },
+  {
+   "clip": "IMG_6267",
+   "ss": 30.4,
+   "t": 7.0,
+   "follow": [
+    0.45,
+    0.45,
+    1.6
+   ],
+   "caption": "The same gold goes around the waist."
+  },
+  {
+   "clip": "IMG_6268",
+   "ss": 57.0,
+   "t": 3.0,
+   "follow": [
+    0.48,
+    0.45,
+    1.5
+   ]
+  },
+  {
+   "clip": "IMG_6269",
+   "ss": 1.3,
+   "t": 2.6
+  },
+  {
+   "clip": "IMG_6270",
+   "ss": 6.3,
+   "t": 2.8,
+   "follow": [
+    0.32,
+    0.5,
+    1.5
+   ]
+  },
+  {
+   "clip": "IMG_6271",
+   "ss": 8.3,
+   "t": 2.6
+  },
+  {
+   "clip": "IMG_6271",
+   "ss": 18.0,
+   "t": 3.0,
+   "follow": [
+    0.38,
+    0.4,
+    1.5
+   ]
+  },
+  {
+   "clip": "IMG_6272",
+   "ss": 5.5,
+   "t": 3.2
+  },
+  {
+   "clip": "IMG_6274",
+   "ss": 39.7,
+   "t": 2.8,
+   "caption": "Then the cuffs."
+  },
+  {
+   "clip": "IMG_6274",
+   "ss": 46.3,
+   "t": 3.0,
+   "follow": [
+    0.33,
+    0.5,
+    1.6
+   ],
+   "caption": "Then the cuffs."
+  },
+  {
+   "clip": "IMG_6275",
+   "ss": 26.7,
+   "t": 2.6
+  },
+  {
+   "clip": "IMG_6275",
+   "ss": 31.4,
+   "t": 7.0,
+   "follow": [
+    0.43,
+    0.5,
+    1.6
+   ]
+  },
+  {
+   "clip": "IMG_6276",
+   "ss": 37.0,
+   "t": 2.8,
+   "follow": [
+    0.36,
+    0.5,
+    1.6
+   ]
+  },
+  {
+   "clip": "IMG_6280",
+   "ss": 21.0,
+   "t": 2.8,
+   "follow": [
+    0.37,
+    0.5,
+    1.5
+   ]
+  },
+  {
+   "clip": "IMG_6282",
+   "ss": 20.7,
+   "t": 2.6
+  },
+  {
+   "clip": "IMG_6282",
+   "ss": 45.3,
+   "t": 3.2,
+   "follow": [
+    0.48,
+    0.45,
+    1.6
+   ]
+  },
+  {
+   "clip": "IMG_6286",
+   "ss": 28.7,
+   "t": 3.0,
+   "follow": [
+    0.36,
+    0.42,
+    1.6
+   ]
+  },
+  {
+   "clip": "IMG_6288",
+   "ss": 13.3,
+   "t": 2.6
+  },
+  {
+   "clip": "IMG_6289",
+   "ss": 2.5,
+   "t": 3.0
+  },
+  {
+   "clip": "IMG_6307",
+   "ss": 4.0,
+   "t": 2.8,
+   "caption": "And the little details on the skirt and legs."
+  },
+  {
+   "clip": "IMG_6307",
+   "ss": 15.7,
+   "t": 3.0,
+   "follow": [
+    0.3,
+    0.42,
+    1.4
+   ],
+   "caption": "And the little details on the skirt and legs."
+  },
+  {
+   "clip": "IMG_6309",
+   "ss": 36.7,
+   "t": 2.6
+  },
+  {
+   "clip": "IMG_6309",
+   "ss": 59.3,
+   "t": 3.0,
+   "follow": [
+    0.35,
+    0.4,
+    1.4
+   ]
+  },
+  {
+   "clip": "IMG_6310",
+   "ss": 75.3,
+   "t": 2.6
+  },
+  {
+   "clip": "IMG_6310",
+   "ss": 87.3,
+   "t": 3.0,
+   "follow": [
+    0.36,
+    0.4,
+    1.4
+   ]
+  },
+  {
+   "clip": "IMG_6311",
+   "ss": 1.3,
+   "t": 2.6
+  },
+  {
+   "clip": "IMG_6313",
+   "ss": 33.3,
+   "t": 2.8,
+   "follow": [
+    0.3,
+    0.45,
+    1.5
+   ]
+  },
+  {
+   "clip": "IMG_6316",
+   "ss": 58.3,
+   "t": 2.6
+  },
+  {
+   "clip": "IMG_6316",
+   "ss": 65.7,
+   "t": 3.0,
+   "follow": [
+    0.4,
+    0.33,
+    1.6
+   ]
+  },
+  {
+   "clip": "IMG_6318",
+   "ss": 3.7,
+   "t": 2.6
+  },
+  {
+   "clip": "IMG_6318",
+   "ss": 24.0,
+   "t": 3.0,
+   "follow": [
+    0.47,
+    0.52,
+    1.6
+   ]
+  },
+  {
+   "clip": "IMG_6319",
+   "ss": 27.0,
+   "t": 2.6
+  },
+  {
+   "clip": "IMG_6319",
+   "ss": 33.8,
+   "t": 7.0,
+   "follow": [
+    0.35,
+    0.45,
+    1.6
+   ]
+  },
+  {
+   "clip": "IMG_6320",
+   "ss": 4.0,
+   "t": 3.0
+  },
+  {
+   "clip": "IMG_6328",
+   "ss": 11.0,
+   "t": 2.8,
+   "caption": "The shield has the longest lines of all.",
+   "part": "The shield"
+  },
+  {
+   "clip": "IMG_6328",
+   "ss": 17.0,
+   "t": 3.0,
+   "follow": [
+    0.28,
+    0.3,
+    1.4
+   ],
+   "caption": "The shield has the longest lines of all."
+  },
+  {
+   "clip": "IMG_6332",
+   "ss": 44.3,
+   "t": 2.6
+  },
+  {
+   "clip": "IMG_6332",
+   "ss": 60.0,
+   "t": 3.0,
+   "follow": [
+    0.25,
+    0.3,
+    1.4
+   ]
+  },
+  {
+   "clip": "IMG_6333",
+   "ss": 3.3,
+   "t": 2.6
+  },
+  {
+   "clip": "IMG_6333",
+   "ss": 29.7,
+   "t": 3.0,
+   "follow": [
+    0.33,
+    0.3,
+    1.4
+   ]
+  },
+  {
+   "clip": "IMG_6335",
+   "ss": 0.7,
+   "t": 2.6
+  },
+  {
+   "clip": "IMG_6335",
+   "ss": 13.0,
+   "t": 3.2,
+   "follow": [
+    0.42,
+    0.4,
+    1.5
+   ]
+  },
+  {
+   "clip": "IMG_6336",
+   "ss": 16.3,
+   "t": 2.8,
+   "caption": "A toothpick tidies anything that wandered."
+  },
+  {
+   "clip": "IMG_6336",
+   "ss": 33.7,
+   "t": 3.2,
+   "follow": [
+    0.3,
+    0.5,
+    1.4
+   ],
+   "caption": "A toothpick tidies anything that wandered."
+  },
+  {
+   "clip": "IMG_6337",
+   "ss": 5.3,
+   "t": 2.8,
+   "caption": "Then the emblem in the middle."
+  },
+  {
+   "clip": "IMG_6337",
+   "ss": 46.7,
+   "t": 7.5,
+   "follow": [
+    0.32,
+    0.35,
+    1.6
+   ],
+   "caption": "Then the emblem in the middle."
+  },
+  {
+   "clip": "IMG_6338",
+   "ss": 13.7,
+   "t": 2.6
+  },
+  {
+   "clip": "IMG_6338",
+   "ss": 25.0,
+   "t": 7.0,
+   "follow": [
+    0.4,
+    0.32,
+    1.7
+   ]
+  },
+  {
+   "clip": "IMG_6338",
+   "ss": 34.0,
+   "t": 2.6
+  },
+  {
+   "clip": "IMG_6339",
+   "ss": 21.0,
+   "t": 2.6
+  },
+  {
+   "clip": "IMG_6340",
+   "ss": 4.3,
+   "t": 3.0,
+   "follow": [
+    0.42,
+    0.3,
+    1.6
+   ]
+  },
+  {
+   "clip": "IMG_6340",
+   "ss": 24.7,
+   "t": 2.6
+  },
+  {
+   "clip": "IMG_6341",
+   "ss": 0.2,
+   "t": 2.6,
+   "caption": "The shield is finished."
+  },
+  {
+   "clip": "IMG_6341",
+   "ss": 6.2,
+   "t": 3.2,
+   "follow": [
+    0.46,
+    0.4,
+    1.2
+   ],
+   "caption": "The shield is finished."
+  },
+  {
+   "photo": "IMG_6345",
+   "dur": 4.6,
+   "caption": "A dark wash goes into the panel lines.",
+   "crop": [
+    0,
+    0.25,
+    1,
+    1
+   ],
+   "part": "Finishing"
+  },
+  {
+   "clip": "IMG_6343",
+   "ss": 2.7,
+   "t": 2.6
+  },
+  {
+   "clip": "IMG_6343",
+   "ss": 24.0,
+   "t": 2.8,
+   "follow": [
+    0.25,
+    0.4,
+    1.5
+   ]
+  },
+  {
+   "clip": "IMG_6344",
+   "ss": 17.0,
+   "t": 2.6
+  },
+  {
+   "clip": "IMG_6347",
+   "ss": 0.7,
+   "t": 2.6
+  },
+  {
+   "clip": "IMG_6347",
+   "ss": 11.7,
+   "t": 3.2,
+   "follow": [
+    0.4,
+    0.26,
+    1.6
+   ]
+  },
+  {
+   "clip": "IMG_6356",
+   "ss": 4.3,
+   "t": 2.6,
+   "hdr": true
+  },
+  {
+   "clip": "IMG_6356",
+   "ss": 27.3,
+   "t": 3.0,
+   "hdr": true,
+   "follow": [
+    0.38,
+    0.5,
+    1.4
+   ]
+  },
+  {
+   "clip": "IMG_6357",
+   "ss": 105.3,
+   "t": 2.8,
+   "hdr": true
+  },
+  {
+   "clip": "IMG_6365",
+   "ss": 14.3,
+   "t": 2.6,
+   "hdr": true
+  },
+  {
+   "clip": "IMG_6365",
+   "ss": 28.7,
+   "t": 3.0,
+   "hdr": true,
+   "follow": [
+    0.4,
+    0.32,
+    1.4
+   ]
+  },
+  {
+   "photo": "IMG_6366",
+   "dur": 4.6,
+   "caption": "All the painted parts, up on toothpicks.",
+   "pan": [
+    [
+     0.0,
+     0.02,
+     0.85,
+     0.66
+    ],
+    [
+     0.1,
+     0.12,
+     0.95,
+     0.76
+    ]
+   ]
+  },
+  {
+   "photo": "IMG_6368",
+   "dur": 4.6,
+   "caption": "A flat clear coat protects the paint and softens the shine.",
+   "crop": [
+    0,
+    0.2,
+    1,
+    0.95
+   ]
+  },
+  {
+   "clip": "IMG_6370",
+   "ss": 7,
+   "t": 5.0,
+   "focus": 0.5,
+   "focus_y": 0.5,
+   "hdr": true,
+   "caption": "Then outside to airbrush and dry.",
+   "stabilise": true
+  },
+  {
+   "photo": "IMG_6371",
+   "dur": 4.6,
+   "caption": "One last colour: a bright green for the eye.",
+   "crop": [
+    0,
+    0.1,
+    1,
+    0.85
+   ]
+  },
+  {
+   "clip": "IMG_6372",
+   "ss": 0.2,
+   "t": 2.8,
+   "hdr": true
+  },
+  {
+   "clip": "IMG_6372",
+   "ss": 9.7,
+   "t": 3.0,
+   "hdr": true,
+   "follow": [
+    0.44,
+    0.62,
+    1.6
+   ]
+  },
+  {
+   "clip": "IMG_6373",
+   "ss": 8.3,
+   "t": 2.6,
+   "hdr": true
+  },
+  {
+   "clip": "IMG_6373",
+   "ss": 15.3,
+   "t": 3.4,
+   "hdr": true,
+   "follow": [
+    0.44,
+    0.64,
+    1.8
+   ]
+  },
+  {
+   "photo": "IMG_6374",
+   "dur": 8,
+   "pan": [
+    [
+     0.02,
+     0.06,
+     0.98,
+     0.47
+    ],
+    [
+     0.02,
+     0.42,
+     0.98,
+     0.83
+    ]
+   ],
+   "caption": "Every part, painted and ready.",
+   "part": "Assembly"
+  },
+  {
+   "clip": "IMG_6375",
+   "ss": 13.0,
+   "t": 2.6,
+   "hdr": true,
+   "caption": "Now it all goes back together.",
+   "tool_sound": true
+  },
+  {
+   "clip": "IMG_6375",
+   "ss": 19.3,
+   "t": 2.8,
+   "hdr": true,
+   "zoom": 1.3,
+   "focus": 0.53,
+   "focus_y": 0.5,
+   "caption": "Now it all goes back together.",
+   "tool_sound": true
+  },
+  {
+   "clip": "IMG_6376",
+   "ss": 20.6,
+   "t": 2.8,
+   "hdr": true,
+   "zoom": 1.2,
+   "focus": 0.5,
+   "focus_y": 0.75,
+   "tool_sound": true
+  },
+  {
+   "clip": "IMG_6376",
+   "ss": 35.0,
+   "t": 2.8,
+   "hdr": true,
+   "zoom": 1.3,
+   "focus": 0.52,
+   "focus_y": 0.5,
+   "tool_sound": true
+  },
+  {
+   "clip": "IMG_6377",
+   "ss": 7.0,
+   "t": 2.4,
+   "hdr": true,
+   "tool_sound": true
+  },
+  {
+   "clip": "IMG_6379",
+   "ss": 4.4,
+   "t": 2.6,
+   "hdr": true,
+   "tool_sound": true
+  },
+  {
+   "clip": "IMG_6380",
+   "ss": 3.2,
+   "t": 3.2,
+   "hdr": true,
+   "zoom": 1.25,
+   "focus": 0.5,
+   "focus_y": 0.5,
+   "tool_sound": true
+  },
+  {
+   "clip": "IMG_6381",
+   "ss": 0.7,
+   "t": 2.8,
+   "hdr": true
+  },
+  {
+   "clip": "IMG_6381",
+   "ss": 10.6,
+   "t": 3.0,
+   "hdr": true,
+   "zoom": 1.1,
+   "focus": 0.45,
+   "focus_y": 0.4
+  },
+  {
+   "clip": "IMG_6382",
+   "ss": 23.0,
+   "t": 2.4,
+   "hdr": true,
+   "zoom": 1.2,
+   "focus": 0.42,
+   "focus_y": 0.3,
+   "tool_sound": -6
+  },
+  {
+   "clip": "IMG_6382",
+   "ss": 28.1,
+   "t": 2.4,
+   "hdr": true,
+   "zoom": 1.2,
+   "focus": 0.4,
+   "focus_y": 0.4,
+   "tool_sound": true
+  },
+  {
+   "clip": "IMG_6382",
+   "ss": 44.6,
+   "t": 2.4,
+   "hdr": true,
+   "tool_sound": -6
+  },
+  {
+   "clip": "IMG_6383",
+   "ss": 6.3,
+   "t": 2.8,
+   "hdr": true
+  },
+  {
+   "clip": "IMG_6383",
+   "ss": 12.3,
+   "t": 2.6,
+   "hdr": true,
+   "zoom": 1.25,
+   "focus": 0.35,
+   "focus_y": 0.4
+  },
+  {
+   "clip": "IMG_6383",
+   "ss": 36.0,
+   "t": 2.8,
+   "hdr": true,
+   "zoom": 1.2,
+   "focus": 0.45,
+   "focus_y": 0.4,
+   "tool_sound": true
+  },
+  {
+   "clip": "IMG_6384",
+   "ss": 2.7,
+   "t": 2.2,
+   "hdr": true
+  },
+  {
+   "clip": "IMG_6384",
+   "ss": 19.7,
+   "t": 2.8,
+   "hdr": true,
+   "tool_sound": true
+  },
+  {
+   "clip": "IMG_6384",
+   "ss": 25.2,
+   "t": 2.6,
+   "hdr": true,
+   "zoom": 1.15,
+   "focus": 0.45,
+   "focus_y": 0.6
+  },
+  {
+   "clip": "IMG_6385",
+   "ss": 5.7,
+   "t": 1.95,
+   "hdr": true,
+   "zoom": 1.1,
+   "focus": 0.5,
+   "focus_y": 0.5
+  },
+  {
+   "clip": "IMG_6385",
+   "ss": 14.1,
+   "t": 1.9,
+   "hdr": true
+  },
+  {
+   "clip": "IMG_6385",
+   "ss": 22.3,
+   "t": 2.8,
+   "hdr": true,
+   "zoom": 1.2,
+   "focus": 0.4,
+   "focus_y": 0.4
+  },
+  {
+   "clip": "IMG_6385",
+   "ss": 25.5,
+   "t": 2.8,
+   "hdr": true
+  },
+  {
+   "clip": "IMG_6385",
+   "ss": 40.3,
+   "t": 2.3,
+   "hdr": true,
+   "fade_out": 0.8,
+   "black": 1
+  },
+  {
+   "clip": "IMG_6387",
+   "ss": 0,
+   "t": 7,
+   "hdr": true,
+   "glide": [
+    0.28,
+    0.05,
+    0.8,
+    0.95
+   ],
+   "speed": 0.8,
+   "music_db": 11,
+   "blur": [
+    [
+     0,
+     0,
+     0.26,
+     0.24
+    ]
+   ],
+   "fade_in": 1.2,
+   "caption": "All done!",
+   "part": "All done"
+  },
+  {
+   "clip": "IMG_6386",
+   "ss": 0.2,
+   "t": 7.6,
+   "hdr": true,
+   "glide": [
+    0.28,
+    0.05,
+    0.75,
+    0.95
+   ],
+   "speed": 0.8,
+   "music_db": 11,
+   "dissolve": 0.8
+  },
+  {
+   "clip": "IMG_6388",
+   "ss": 0.2,
+   "t": 10.4,
+   "hdr": true,
+   "glide": [
+    0.25,
+    0.05,
+    0.85,
+    0.95
+   ],
+   "speed": 0.85,
+   "music_db": 11,
+   "dissolve": 0.8
+  },
+  {
+   "clip": "IMG_6389",
+   "ss": 10,
+   "t": 10,
+   "hdr": true,
+   "music_db": 11,
+   "move": [
+    [
+     0,
+     0,
+     1,
+     1
+    ],
+    [
+     0.05,
+     0.04,
+     0.95,
+     0.94
+    ]
+   ],
+   "dissolve": 0.8
+  },
+  {
+   "clip": "IMG_6389",
+   "ss": 29.6,
+   "t": 7.4,
+   "hdr": true,
+   "music_db": 11,
+   "move": [
+    [
+     0.2,
+     0.13,
+     0.76,
+     0.69
+    ],
+    [
+     0.24,
+     0.17,
+     0.72,
+     0.65
+    ]
+   ],
+   "dissolve": 0.8
+  },
+  {
+   "photo": "DSC_0006",
+   "dur": 6,
+   "caption": "Looking back, the white is a bit messy, and too translucent.",
+   "music_db": 11,
+   "dissolve": 0.8
+  },
+  {
+   "photo": "DSC_0003",
+   "dur": 6,
+   "caption": "The wash was too subtle as a panel liner.",
+   "music_db": 11,
+   "dissolve": 0.8
+  },
+  {
+   "photo": "DSC_0008",
+   "dur": 6,
+   "caption": "A bit lazy of me: I didn't scribe the lines or use Tamiya enamel panel liner.",
+   "music_db": 11,
+   "dissolve": 0.8
+  },
+  {
+   "clip": "IMG_6389",
+   "ss": 19,
+   "t": 8,
+   "focus": 0.5,
+   "focus_y": 0.5,
+   "hdr": true,
+   "caption": "Please comment if you have any suggestions to do this job better.",
+   "music_db": 11,
+   "dissolve": 0.8
+  },
+  {
+   "clip": "IMG_6389",
+   "ss": 0,
+   "t": 10,
+   "hdr": true,
+   "music_db": 11,
+   "move": [
+    [
+     0.05,
+     0.04,
+     0.95,
+     0.94
+    ],
+    [
+     0,
+     0,
+     1,
+     1
+    ]
+   ],
+   "fade_out": 1.8,
+   "caption": "Please subscribe to follow more of our toy repairs.",
+   "dissolve": 0.8
+  }
+ ],
+ "quick_fps": 30
+}

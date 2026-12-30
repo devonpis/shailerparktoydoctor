@@ -33,21 +33,21 @@ Job fields (besides folder, main, shorts):
   dissolve       seconds of soft cross-fade between shots (default 0 = straight cuts);
                  neighbouring shots overlap by this much
 
+
 Shot fields:
-  photo / clip   file name or unique prefix in the job folder (e.g. "IMG_5922")
-  montage        list of clip/photo shots played as quick hard cuts under this shot's
-                 one caption (a "dur" on each photo piece, "t"/"speed" on each clip)
-  split          before/after slide, the 0:00 hook of every video and Short:
-                 {"before": ..., "after": ..., "before_crop": [x0, y0, x1, y1],
-                 "after_crop": [...]}. Each picture is a photo name or "CLIP@seconds"
-                 for a video frame; crops are fractions of that picture. Side by side
-                 in the main video, stacked in a Short, labelled BEFORE and AFTER
-                 ("labels" to change) with the thumbnail's badge style.
-                 "badge_y": [before, after] moves the badges: the top of each one as a
-                 fraction of its own half, when a badge would cover the face.
-                 "hdr": ["after"] lists the sides taken from an iPhone HDR clip.
-                 Takes caption, dur, zoom and zoom_amount like a photo; only the two
-                 pictures zoom, the dividing line and the badges stay still.
+  dissolve       cross-fade from the shot before into this one, in seconds (default: the job's
+                 "dissolve"). For hard cuts while working and soft ones in the finished-toy scene
+  fade_in, fade_out  seconds from black at the start, or to black at the end of the shot
+  black          clip: seconds of black held after "fade_out" (1 before the finished-toy scene)
+  glide          clip: [x0, y0, x1, y1]: a box around the toy at "ss" (fractions). Takes the shake out of a
+                 hand-held move around a toy by following the toy itself (smooth_object.py); much steadier
+                 than "stabilise". Crops in up to 25%. With "speed" below 1 (0.8) the move is slowed down smoothly.
+                 Only when the toy stands still: when a hand turns it, the background seems to shake
+  music_db       music louder or quieter in this shot than the job's "music_level", in dB
+                 (e.g. 9 for the finished-toy scene); changes glide over 1.5 seconds
+  tool_sound     clip: true = the clip's own clicks and snips with the room noise taken out and turned up, with
+                 low music under it (tool_sounds.py); a number adds that many dB. Plays at normal speed.
+                 Real sound only, never added effects. Not for shots where someone talks
   caption        one sentence ("" or missing = no caption)
   caption_y      Short: height of the caption's middle (default 0.73); only for a shot where
                  the usual place would hide the thing to look at
@@ -132,6 +132,7 @@ FFMPEG = os.path.expanduser("~/.local/bin/ffmpeg")
 FFPROBE = os.path.expanduser("~/.local/bin/ffprobe")
 FONT = "/System/Library/Fonts/Supplemental/Arial Rounded Bold.ttf"
 FPS = 30
+QUICK_FPS = 20  # storyboard and quick_preview.py, unless the job sets "quick_fps"
 FADE = 0.35
 READ_CPS = 16
 VO_LEAD, VO_TAIL = 0.35, 0.75   # silence before a shot's line, and after it before the cut
@@ -650,7 +651,7 @@ def render_shot(job, shot, i, W, H, vertical, tmp, crf, preset):
         w, h, full = probe(src)
         ss = shot.get("ss", 0)
         t = min(shot.get("t", full - ss), full - ss)
-        speed = 1 if shot.get("sound") else shot.get("speed", 1)
+        speed = 1 if any(shot.get(k) for k in ("sound", "tool_sound")) else shot.get("speed", 1)
         need = max(read_time(cap), vo_need(shot))
         if need and t / speed < need:
             speed = max(1, t / need)
@@ -662,11 +663,21 @@ def render_shot(job, shot, i, W, H, vertical, tmp, crf, preset):
         if D < need - 0.01 and vo_need(shot):
             hold = f",tpad=stop_mode=clone:stop_duration={need - D:.3f}"
             D = need
+        if shot.get("black"):
+            hold = f",tpad=stop_mode=clone:stop_duration={D - t / speed + shot['black']:.3f}"
+            D += shot["black"]
         use, at = src, ss
         if shot.get("hdr"):
             use, at = natural(src, ss, t, tmp, tag), 0
         if shot.get("stabilise"):
             use, at = steady(use, at, t, tmp, tag), 0
+        if "glide" in shot:
+            held = os.path.join(tmp, f"g{tag}.mp4")
+            log = run([sys.executable, "-I", os.path.join(HERE, "smooth_object.py"), use, str(at), str(t),
+                       *map(str, shot["glide"]), "1.0", held, str(min(1, speed))]).stdout
+            print(f"  shot {i}: {log.strip()}")
+            use, at, w, h = held, 0, 1920, 1080
+            t, speed = t / min(1, speed), max(1, speed)
         if "follow" in shot:
             held = os.path.join(tmp, f"o{tag}.mp4")
             run([sys.executable, "-I", os.path.join(HERE, "follow_part.py"), use, str(at), str(t),
@@ -729,9 +740,12 @@ def render_shot(job, shot, i, W, H, vertical, tmp, crf, preset):
         bw, bh = caption_png(cap, png, W, vertical)
         y = round(shot.get("caption_y", 1400 / 1920) * H - bh / 2) if vertical else H - bh - round(60 * H / 1080)
         inputs += ["-loop", "1", "-framerate", str(FPS), "-t", f"{D:.3f}", "-i", png]
-        ci = 2 if "soft" in shot else 1  # caption input index (0 is the photo/clip, then the focus mask)
-        chain += (f";[{ci}:v]format=rgba,fade=t=in:st=0:d={FADE}:alpha=1,"
-                  f"fade=t=out:st={max(0, D - FADE):.3f}:d={FADE}:alpha=1[c];"
+        ci = inputs.count("-i") - 1
+        # A caption that carries on over a hard cut stays put instead of blinking.
+        before, after = shot.get("cap_runs", (False, False))
+        fades = ([] if before else [f"fade=t=in:st=0:d={FADE}:alpha=1"]) + (
+            [] if after else [f"fade=t=out:st={max(0, D - FADE):.3f}:d={FADE}:alpha=1"])
+        chain += (f";[{ci}:v]{','.join(['format=rgba', *fades])}[c];"
                   f"{last}[c]overlay=(W-w)/2:{y}:format=auto,format=yuv420p[v1]")
         last = "[v1]"
     for n, b in enumerate(shot.get("big", [])):
@@ -745,14 +759,20 @@ def render_shot(job, shot, i, W, H, vertical, tmp, crf, preset):
                   f"fade=t=out:st={max(t0, t1 - 0.15):.3f}:d=0.15:alpha=1[g{n}];"
                   f"{last}[g{n}]overlay={x}:{y}:format=auto:enable='between(t,{t0:.3f},{t1:.3f})',format=yuv420p[w{n}]")
         last = f"[w{n}]"
+    for way, st in (("in", 0), ("out", D - shot.get("fade_out", 0) - shot.get("black", 0))):
+        if shot.get(f"fade_{way}"):
+            chain += f";{last}fade=t={way}:st={st:.3f}:d={shot[f'fade_{way}']}[q{way}]"
+            last = f"[q{way}]"
     chain += f";{last}setparams=range=tv:color_primaries=bt709:color_trc=bt709:colorspace=bt709[vz]"
     last = "[vz]"
     run([FFMPEG, "-nostdin", "-v", "error", "-y", *inputs, "-filter_complex", chain,
-         "-map", last, "-an", "-t", f"{D:.3f}", "-r", str(FPS),
+         "-map", last, "-an", "-r", str(FPS), "-frames:v", str(round(D * FPS)),
          "-c:v", "libx264", "-preset", preset, "-crf", str(crf), "-pix_fmt", "yuv420p", out])
     info.update({"caption": cap, "dur": round(D, 2)})
     if shot.get("vo"):
         info["vo"] = shot["vo"]
+    if shot.get("tool_sound"):
+        info["tools"] = {"src": src, "tool_sound": shot["tool_sound"]}
     if shot.get("sound") and "clip" in shot:
         info["sound"] = src
         if "sound_t" in shot:
@@ -783,7 +803,7 @@ def cached_shot(job, shot, i, W, H, vertical, tmp, crf, preset):
     with open(os.path.abspath(__file__), "rb") as f:
         code = hashlib.sha256(f.read()).hexdigest()
     key = hashlib.sha256(json.dumps([shot, W, H, vertical, crf, preset, job.get("photo_zoom"),
-                                     job.get("zoom_amount"), files, code],
+                                     job.get("zoom_amount"), files, code, FPS],
                                     sort_keys=True).encode()).hexdigest()[:24]
     cache = os.path.join(tempfile.gettempdir(), "repairvid-shots")
     os.makedirs(cache, exist_ok=True)
@@ -890,16 +910,52 @@ def looped_track(track, length, tmp):
     return out
 
 
+def cap_runs(shots, joins):
+    """Mark captions that carry on from or into a neighbouring shot over a hard cut."""
+    out = []
+    for i, s in enumerate(shots):
+        cap = s.get("caption")
+        runs = [bool(cap) and i > 0 and not joins[i - 1] and shots[i - 1].get("caption") == cap,
+                bool(cap) and i + 1 < len(shots) and not joins[i] and shots[i + 1].get("caption") == cap]
+        out.append({**s, "cap_runs": runs} if any(runs) else s)
+    return out
+
+
+def music_curve(index, shots):
+    """ffmpeg volume expression for the shots' "music_db", gliding over 1.5 s at each change."""
+    expr, now = "0", 0
+    for s in index:
+        want = shots[s["shot"]].get("music_db", 0)
+        if want != now:
+            expr += f"+({want - now})*clip((t-{max(0, s['start'] - 0.5):.2f})/1.5,0,1)"
+            now = want
+    return f"pow(10,({expr})/20)"
+
+
+def tool_track(index, total, tmp):
+    spec, out = os.path.join(tmp, "tools.json"), os.path.join(tmp, "tools.wav")
+    with open(spec, "w") as f:
+        json.dump({"total": total, "shots": [{"start": s["start"], "ss": s.get("ss", 0), "dur": s["dur"], **s["tools"]}
+                                             for s in index if "tools" in s]}, f)
+    run([sys.executable, "-I", os.path.join(HERE, "tool_sounds.py"), spec, out])
+    return out
+
+
 def build(job, job_path, key, shots, W, H, vertical, out, final, lufs):
     drop_old_shots()
     tmp = work_dir(prefix="repairvid-")
     crf, preset = (18, "medium") if final else (23, "veryfast")
     parts, index, t0 = [], [], 0.0
-    dis = job.get("dissolve", 0)
+    # joins[i]: how long shot i cross-fades into the next one (0 = hard cut)
+    joins = [s.get("dissolve", job.get("dissolve", 0)) for s in shots[1:]] + [0]
+    dis = any(joins)
+    shots = cap_runs(shots, joins)
     for i, shot in enumerate(shots):
         path, D, info = cached_shot(job, shot, i, W, H, vertical, tmp, 12 if dis else crf, preset)
         if dis:
-            D = round(D * FPS) / FPS - (dis if i < len(shots) - 1 else 0)
+            D = round(D * FPS) / FPS - round(joins[i] * FPS) / FPS
+        else:
+            D = round(D * FPS) / FPS
         parts.append(path)
         index.append({"shot": i, "start": round(t0, 2), "end": round(t0 + D, 2), **info})
         t0 += D
@@ -910,7 +966,7 @@ def build(job, job_path, key, shots, W, H, vertical, out, final, lufs):
     silent = os.path.join(tmp, "silent.mp4")
     run([FFMPEG, "-nostdin", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", silent]) \
         if not dis else None
-    total = join_dissolve(parts, W, H, dis, silent, crf, preset) if dis else t0
+    total = join_dissolve(parts, W, H, joins, silent, crf, preset) if dis else t0
     if abs(total - t0) > 0.2:
         raise SystemExit(f"shots add up to {t0:.2f}s but the video is {total:.2f}s")
     add_sound(job, job_path, key, shots, index, silent, total, out, lufs, tmp)
@@ -926,7 +982,15 @@ def add_sound(job, job_path, key, shots, index, silent, total, out, lufs, tmp):
     music = looped_track(p["track"], total + 5, tmp) if p.get("loop") else p["track"]
     fades = f"afade=t=in:st=0:d=1.5,afade=t=out:st={total - 3.5:.2f}:d=3.5"
     vo_in = []
-    if job.get("voiceover") and any("vo" in s for s in index):
+    if any("tools" in s for s in index):
+        if job.get("voiceover") or any("sound" in s for s in index):
+            raise SystemExit('"tool_sound" can\'t be used with a voiceover or "sound" shots yet')
+        vo_in = ["-i", tool_track(index, total, tmp)]
+        graph = (f"[1:a]{fades},loudnorm=I={lufs + job.get('music_level', -2)}:TP=-3:LRA=7,aresample=48000,"
+                 f"volume='{music_curve(index, shots)}':eval=frame[bed];"
+                 f"[2:a]pan=stereo|c0=c0|c1=c0[own];[bed][own]amix=inputs=2:duration=first:normalize=0,"
+                 f"alimiter=limit=0.84:level=false[a]")
+    elif job.get("voiceover") and any("vo" in s for s in index):
         vo_in = ["-i", voice_track(job, index, total, tmp)]
         # Voice levelled to the target loudness; music sits lower and ducks under it.
         graph = (f"[2:a]highpass=f=90,acompressor=threshold=-24dB:ratio=3:attack=8:release=200,"
@@ -1060,14 +1124,16 @@ def clip_sound_track(index, total, lufs, tmp):
 
 
 def join_dissolve(parts, W, H, d, out, crf, preset):
-    """Join the shots with a d-second cross-fade at every cut. Returns the length."""
+    """Join the shots; d[i] is the cross-fade in seconds from shot i to the next (0 = hard cut).
+    Returns the length."""
     import numpy as np
-    k, size, total, tail = round(d * FPS), W * H * 3, 0, []
+    size, total, tail = W * H * 3, 0, []
     enc = subprocess.Popen([FFMPEG, "-nostdin", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24",
                             "-s", f"{W}x{H}", "-r", str(FPS), "-i", "pipe:0", "-c:v", "libx264",
                             "-preset", preset, "-crf", str(crf), "-pix_fmt", "yuv420p", out],
                            stdin=subprocess.PIPE)
-    for path in parts:
+    for path, join in zip(parts, d):
+        k = round(join * FPS)
         dec = subprocess.Popen([FFMPEG, "-nostdin", "-v", "error", "-i", path, "-f", "rawvideo",
                                 "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
         n, hold, prev = 0, [], tail
@@ -1081,9 +1147,9 @@ def join_dissolve(parts, W, H, d, out, crf, preset):
             if len(hold) > k:
                 enc.stdin.write(hold.pop(0).tobytes())
                 total += 1
-        if dec.wait() or n <= 2 * k:
+        if dec.wait() or n <= k + len(prev):
             raise SystemExit(f"could not cross-fade {path} ({n} frames)")
-        tail = hold
+        tail = hold[-k:] if k else []
     for f in tail:
         enc.stdin.write(f.tobytes())
         total += 1
@@ -1135,9 +1201,10 @@ def storyboard(job, shots, vertical, out):
             ims.append(Image.open(jpg).convert("RGB"))
         return [(im, i, D, info["src"]) for im in ims]
 
+    shots = cap_runs(shots, [s.get("dissolve", job.get("dissolve", 0)) for s in shots[1:]] + [0])
     with ThreadPoolExecutor(3) as ex:
         rows = list(ex.map(one, enumerate(shots)))
-    total = sum(row[0][2] for row in rows) - job.get("dissolve", 0) * (len(rows) - 1)
+    total = sum(row[0][2] for row in rows) - sum(s.get("dissolve", job.get("dissolve", 0)) for s in shots[1:])
     print(f"{len(rows)} shots, about {total:.0f}s")
     # A long video goes over several pages, about 45 pictures each.
     pages, page = [], []
@@ -1167,6 +1234,7 @@ def storyboard_page(cells, vertical, W, H, out):
 
 
 def main():
+    global FPS
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("job")
     ap.add_argument("what", choices=["storyboard", "main", "shorts", "sound", "sheet", "srt"])
@@ -1179,6 +1247,7 @@ def main():
     exp = os.path.join(os.path.expanduser(job["folder"]), "export")
     name = job["name"]
     if a.what == "storyboard":
+        FPS = job.get("quick_fps", QUICK_FPS)
         which = a.which or ("main" if "main" in job else "1")
         shots = job["main"] if which == "main" else job["shorts"][int(which) - 1]["shots"]
         storyboard(job, shots, which != "main", os.path.join(exp, f"storyboard-{which}.jpg"))
@@ -1202,6 +1271,12 @@ def main():
         tmp = work_dir(prefix="repairvid-")
         silent = os.path.join(tmp, "silent.mp4")
         run([FFMPEG, "-nostdin", "-v", "error", "-y", "-i", out, "-map", "0:v", "-c", "copy", silent])
+        for s, shot in zip(ix["shots"], job["main"]):  # tool sounds may have changed too
+            if "clip" in shot and shot.get("tool_sound"):
+                s["tools"] = {"src": find(os.path.expanduser(job["folder"]), shot["clip"]),
+                              "tool_sound": shot["tool_sound"]}
+            else:
+                s.pop("tools", None)
         add_sound(job, job_path, "main", job["main"], ix["shots"], silent, ix["length"], out, -16, tmp)
     elif a.what == "srt":
         # Captions file again from an exported video's index (new builds write it themselves).

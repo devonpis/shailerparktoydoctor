@@ -1,0 +1,526 @@
+{
+ "name": "sinanju-recut-sample",
+ "folder": "~/Downloads/toy repair/sinanju",
+ "photo_zoom": "in",
+ "dissolve": 0,
+ "music_level": -15,
+ "music": "Musicas Para O Dia a Dia - Café e Leitura.mp3",
+ "bgm": {
+  "main": {
+   "track": "/Users/devon/Downloads/toy repair/bgm/cafe/Musicas Para O Dia a Dia - Café e Leitura.mp3",
+   "start": 2017.26,
+   "length": 1164.9,
+   "seed": 158375
+  }
+ },
+ "main": [
+  {
+   "photo": "art-box-front",
+   "dur": 5,
+   "pan": [
+    [
+     0.14,
+     0.02,
+     0.66,
+     0.54
+    ],
+    [
+     0.14,
+     0.2,
+     0.66,
+     0.72
+    ]
+   ],
+   "fade_in": 1.2,
+   "music_db": 8,
+   "caption": "SD Gundam EX-Standard Sinanju"
+  },
+  {
+   "clip": "IMG_6096",
+   "ss": 34,
+   "t": 5,
+   "stabilise": true,
+   "dissolve": 0.8,
+   "music_db": 8,
+   "caption": "Built plain. A good little kit, but almost all one red."
+  },
+  {
+   "clip": "IMG_6096",
+   "ss": 52.2,
+   "t": 3.8,
+   "stabilise": true,
+   "dissolve": 0.8,
+   "music_db": 8
+  },
+  {
+   "clip": "IMG_6096",
+   "ss": 43.8,
+   "t": 4,
+   "stabilise": true,
+   "dissolve": 0.8,
+   "music_db": 8
+  },
+  {
+   "photo": "art-manual-rif",
+   "dur": 5.5,
+   "pan": [
+    [
+     0.03,
+     0.12,
+     0.78,
+     0.87
+    ],
+    [
+     0.16,
+     0.12,
+     0.91,
+     0.87
+    ]
+   ],
+   "dissolve": 0.8,
+   "music_db": 8,
+   "caption": "The plan: add the missing colours, all by hand.",
+   "fade_out": 0.6
+  },
+  {
+   "clip": "IMG_6099",
+   "ss": 0.3,
+   "t": 2.2,
+   "fade_in": 0.6,
+   "tool_sound": true,
+   "caption": "The leftover plastic comes off first."
+  },
+  {
+   "clip": "IMG_6099",
+   "ss": 2.5,
+   "t": 2.4,
+   "tool_sound": true,
+   "zoom": 1.35,
+   "focus": 0.8,
+   "focus_y": 1,
+   "caption": "The leftover plastic comes off first."
+  },
+  {
+   "clip": "IMG_6105",
+   "ss": 4.8,
+   "t": 3,
+   "tool_sound": true
+  },
+  {
+   "clip": "IMG_6105",
+   "ss": 13.4,
+   "t": 2.8,
+   "tool_sound": true,
+   "zoom": 1.5,
+   "focus": 0.52,
+   "focus_y": 0.5
+  },
+  {
+   "clip": "IMG_6109",
+   "ss": 1.6,
+   "t": 2.8,
+   "caption": "Then the marks are smoothed away."
+  },
+  {
+   "clip": "IMG_6109",
+   "ss": 8.6,
+   "t": 2.8,
+   "zoom": 1.5,
+   "focus": 0.62,
+   "focus_y": 0.85,
+   "caption": "Then the marks are smoothed away."
+  },
+  {
+   "clip": "IMG_6109",
+   "ss": 22.4,
+   "t": 3,
+   "zoom": 1.35,
+   "focus": 0.75,
+   "focus_y": 0.7
+  },
+  {
+   "clip": "IMG_6110",
+   "ss": 1.1,
+   "t": 3,
+   "zoom": 1.2,
+   "focus": 0.45,
+   "focus_y": 0.5
+  },
+  {
+   "clip": "IMG_6118",
+   "ss": 0,
+   "t": 5.8,
+   "stabilise": true,
+   "caption": "Everything comes apart, ready for paint."
+  },
+  {
+   "photo": "IMG_6162",
+   "dur": 5,
+   "crop": [
+    0,
+    0.25,
+    1,
+    1
+   ],
+   "caption": "Red, with a little brown."
+  },
+  {
+   "clip": "IMG_6163",
+   "ss": 13.3,
+   "t": 3.4,
+   "follow": [
+    0.42,
+    0.45,
+    1.25
+   ]
+  },
+  {
+   "clip": "IMG_6167",
+   "ss": 15.7,
+   "t": 3.2,
+   "follow": [
+    0.37,
+    0.6,
+    1.6
+   ]
+  },
+  {
+   "clip": "IMG_6177",
+   "ss": 14,
+   "t": 3.2,
+   "follow": [
+    0.37,
+    0.5,
+    1.25
+   ],
+   "caption": "Black for the darker panels."
+  },
+  {
+   "clip": "IMG_6192",
+   "ss": 24,
+   "t": 3.2,
+   "follow": [
+    0.35,
+    0.35,
+    1.6
+   ]
+  },
+  {
+   "clip": "IMG_6199",
+   "ss": 0.3,
+   "t": 3,
+   "follow": [
+    0.34,
+    0.42,
+    1.4
+   ]
+  },
+  {
+   "photo": "IMG_6248",
+   "dur": 5,
+   "crop": [
+    0,
+    0.25,
+    1,
+    1
+   ],
+   "caption": "Then the slow part: the gold lines."
+  },
+  {
+   "clip": "IMG_6250",
+   "ss": 22.3,
+   "t": 3.4,
+   "follow": [
+    0.38,
+    0.42,
+    1.25
+   ]
+  },
+  {
+   "clip": "IMG_6251",
+   "ss": 23.3,
+   "t": 3.4,
+   "follow": [
+    0.36,
+    0.45,
+    1.6
+   ]
+  },
+  {
+   "clip": "IMG_6252",
+   "ss": 4.3,
+   "t": 3.2,
+   "follow": [
+    0.24,
+    0.42,
+    1.3
+   ],
+   "caption": "One short stroke at a time."
+  },
+  {
+   "clip": "IMG_6337",
+   "ss": 2,
+   "t": 3.4,
+   "follow": [
+    0.35,
+    0.48,
+    1.6
+   ]
+  },
+  {
+   "clip": "IMG_6341",
+   "ss": 0.7,
+   "t": 3,
+   "follow": [
+    0.42,
+    0.42,
+    1.25
+   ]
+  },
+  {
+   "photo": "IMG_6374",
+   "dur": 8,
+   "pan": [
+    [
+     0.02,
+     0.06,
+     0.98,
+     0.47
+    ],
+    [
+     0.02,
+     0.42,
+     0.98,
+     0.83
+    ]
+   ],
+   "caption": "Every part, painted and ready."
+  },
+  {
+   "clip": "IMG_6376",
+   "ss": 20.6,
+   "t": 2.8,
+   "hdr": true,
+   "zoom": 1.2,
+   "focus": 0.5,
+   "focus_y": 0.75,
+   "tool_sound": true
+  },
+  {
+   "clip": "IMG_6379",
+   "ss": 4.4,
+   "t": 2.6,
+   "hdr": true,
+   "tool_sound": true
+  },
+  {
+   "clip": "IMG_6380",
+   "ss": 3.2,
+   "t": 3.2,
+   "hdr": true,
+   "zoom": 1.25,
+   "focus": 0.5,
+   "focus_y": 0.5,
+   "tool_sound": true
+  },
+  {
+   "clip": "IMG_6381",
+   "ss": 10.6,
+   "t": 3,
+   "hdr": true,
+   "zoom": 1.1,
+   "focus": 0.45,
+   "focus_y": 0.4
+  },
+  {
+   "clip": "IMG_6382",
+   "ss": 23,
+   "t": 2.4,
+   "hdr": true,
+   "zoom": 1.2,
+   "focus": 0.42,
+   "focus_y": 0.3
+  },
+  {
+   "clip": "IMG_6382",
+   "ss": 28.1,
+   "t": 2.4,
+   "hdr": true,
+   "zoom": 1.2,
+   "focus": 0.4,
+   "focus_y": 0.4,
+   "tool_sound": true
+  },
+  {
+   "clip": "IMG_6382",
+   "ss": 44.6,
+   "t": 2.4,
+   "tool_sound": -8,
+   "hdr": true
+  },
+  {
+   "clip": "IMG_6384",
+   "ss": 2.7,
+   "t": 2.2,
+   "hdr": true,
+   "tool_sound": true
+  },
+  {
+   "clip": "IMG_6384",
+   "ss": 25.2,
+   "t": 2.6,
+   "hdr": true,
+   "zoom": 1.15,
+   "focus": 0.45,
+   "focus_y": 0.6,
+   "tool_sound": true
+  },
+  {
+   "clip": "IMG_6385",
+   "ss": 5.7,
+   "t": 1.95,
+   "hdr": true,
+   "zoom": 1.1,
+   "focus": 0.5,
+   "focus_y": 0.5,
+   "tool_sound": true
+  },
+  {
+   "clip": "IMG_6385",
+   "ss": 14.1,
+   "t": 1.9,
+   "hdr": true,
+   "tool_sound": true
+  },
+  {
+   "clip": "IMG_6385",
+   "ss": 40.3,
+   "t": 2.3,
+   "hdr": true,
+   "fade_out": 0.8,
+   "black": 1
+  },
+  {
+   "clip": "IMG_6387",
+   "ss": 0,
+   "t": 7,
+   "hdr": true,
+   "glide": [
+    0.28,
+    0.05,
+    0.8,
+    0.95
+   ],
+   "speed": 0.8,
+   "music_db": 11,
+   "blur": [
+    [
+     0,
+     0,
+     0.26,
+     0.24
+    ]
+   ],
+   "fade_in": 1.2,
+   "caption": "All done!"
+  },
+  {
+   "clip": "IMG_6386",
+   "ss": 0.2,
+   "t": 7.6,
+   "hdr": true,
+   "glide": [
+    0.28,
+    0.05,
+    0.75,
+    0.95
+   ],
+   "speed": 0.8,
+   "music_db": 11,
+   "dissolve": 0.8
+  },
+  {
+   "clip": "IMG_6388",
+   "ss": 0.2,
+   "t": 10.4,
+   "hdr": true,
+   "glide": [
+    0.25,
+    0.05,
+    0.85,
+    0.95
+   ],
+   "speed": 0.85,
+   "music_db": 11,
+   "dissolve": 0.8
+  },
+  {
+   "clip": "IMG_6389",
+   "ss": 10,
+   "t": 10,
+   "hdr": true,
+   "music_db": 11,
+   "move": [
+    [
+     0,
+     0,
+     1,
+     1
+    ],
+    [
+     0.05,
+     0.04,
+     0.95,
+     0.94
+    ]
+   ],
+   "dissolve": 0.8
+  },
+  {
+   "clip": "IMG_6389",
+   "ss": 29.6,
+   "t": 7.4,
+   "hdr": true,
+   "music_db": 11,
+   "move": [
+    [
+     0.2,
+     0.13,
+     0.76,
+     0.69
+    ],
+    [
+     0.24,
+     0.17,
+     0.72,
+     0.65
+    ]
+   ],
+   "dissolve": 0.8
+  },
+  {
+   "clip": "IMG_6389",
+   "ss": 0,
+   "t": 10,
+   "hdr": true,
+   "music_db": 11,
+   "move": [
+    [
+     0.05,
+     0.04,
+     0.95,
+     0.94
+    ],
+    [
+     0,
+     0,
+     1,
+     1
+    ]
+   ],
+   "fade_out": 1.8,
+   "caption": "Please subscribe to follow more of our toy repairs.",
+   "dissolve": 0.8
+  }
+ ]
+}
