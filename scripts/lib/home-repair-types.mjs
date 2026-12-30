@@ -28,6 +28,7 @@ export const REPAIR_TYPES = [
   { type: 'Custom parts and outfits', doctors: ['needlework'], example: '0126' },
   { type: 'Battery contacts and power faults', doctors: ['electronic'], example: '0120' },
   { type: 'Circuit board repair', doctors: ['electronic'], example: '0022' },
+  { type: 'Circuit board rebuild and MCU programming', doctors: ['electronic'], example: '0145', label: 'Gemmy Mrs. Snowflakes' },
   { type: 'Talking and singing plush', doctors: ['needlework', 'electronic'], example: '0013' },
   { type: 'Motors, gears and gearboxes', doctors: ['mechanical'], example: '0129' },
   { type: 'Wind-ups and music boxes', doctors: ['mechanical'], example: '0003' },
