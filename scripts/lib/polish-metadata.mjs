@@ -41,7 +41,7 @@ export function stripMetaFooters(text) {
     .replace(USB_NOTE_RE, '')
     .replace(/\n{3,}/g, '\n\n')
     .replace(/[ \t]+\n/g, '\n')
-    .replace(/\s{2,}/g, ' ')
+    .replace(/[^\S\n]{2,}/g, ' ')
     .trim();
 }
 
