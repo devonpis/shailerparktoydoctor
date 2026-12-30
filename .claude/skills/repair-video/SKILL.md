@@ -9,18 +9,19 @@ All paths are from the repo root.
 
 1. Read `docs/video-narration-workflow.md` in full. It holds the owner's rules, and it wins over older habits or job files.
 2. For a thumbnail, also read `docs/youtube-thumbnail-style-guide.md`.
-3. Before writing a job file, read the notes at the top of `scripts/video/build_repair_video.py` (every job and shot option). For a recent example, see `scripts/video/jobs/homer.json` (long) or `scripts/video/jobs/donald-duck.json` (Short). Copy the format, not the choices.
+3. Before writing a job file, read the notes at the top of `scripts/video/build_repair_video.py` (every job and shot option). For a recent example, see `scripts/video/jobs/chantilly-hope.json` (long, story first) or `scripts/video/jobs/donald-duck.json` (Short). Copy the format, not the choices.
 
 ## Order for a new video or Short
 
-- Look at every clip and photo, and match them to the owner's story. Ask about anything you would have to guess.
-- Write `scripts/video/jobs/<name>.json`, draw the `storyboard`, and review and fix it yourself before building.
+- Look at every clip and photo, and match them to the owner's story and repair order (it wins over the dates in the filenames). Ask about anything you would have to guess.
+- Write `scripts/video/jobs/<name>.json`, draw the `storyboard`, and review and fix it yourself. For a long video, show it to the owner and wait for their go-ahead before building.
 - Long video: 960×540 preview, owner's feedback, then `main --final`. Short: `shorts` builds at full size.
 - Check the finished file (section 5 of the guide), then hand over the video, `.srt`, thumbnail options A/B/C and upload text.
 
 ## For feedback on an existing video
 
 - Find the shot by its time in the export's `.index.json`, and change only what was asked.
+- Keep the same music from one preview to the next, unless the owner asks for a change.
 - Music or sound levels on the main video only: use `sound`, which keeps the picture.
 - The owner deletes a job folder once its videos are uploaded and its repo project exists. That is normal. To change such a video, ask them to restore the folder; the job file alone can't rebuild it.
 

@@ -1,0 +1,1782 @@
+{
+  "name": "chantilly-hope",
+  "folder": "~/Downloads/toy repair/chantily lane bear",
+  "photo_zoom": "in",
+  "dissolve": 0.6,
+  "duck": 0.9,
+  "music_level": -5,
+  "music": "Casa Rosa - Mas Cafe.mp3",
+  "main": [
+    {
+      "split": {
+        "before": "IMG_20260502_201552",
+        "after": "IMG_20261020_134135",
+        "before_crop": [
+          0.14,
+          0.07,
+          0.86,
+          0.65
+        ],
+        "after_crop": [
+          0.335,
+          0.03,
+          0.7,
+          0.6
+        ]
+      },
+      "caption": "This little bear had been silent for over ten years.",
+      "dur": 6.5,
+      "part": "A bear named Hope"
+    },
+    {
+      "photo": "IMG_20260502_201552",
+      "pan": [
+        [
+          0.1164,
+          0.237,
+          0.9207,
+          0.5763
+        ],
+        [
+          0.1618,
+          0.1958,
+          0.8612,
+          0.4909
+        ]
+      ],
+      "caption": "Her name is Hope, and she is a Chantilly Lane singing bear.",
+      "dur": 7,
+      "part": "A bear named Hope"
+    },
+    {
+      "photo": "IMG_20260502_201552",
+      "pan": [
+        [
+          0.2894,
+          0.3327,
+          0.7506,
+          0.5273
+        ],
+        [
+          0.3995,
+          0.3304,
+          0.8005,
+          0.4996
+        ]
+      ],
+      "caption": "She was made to raise awareness of breast cancer, and wears a pink ribbon on her shawl.",
+      "dur": 7.5,
+      "part": "A bear named Hope"
+    },
+    {
+      "photo": "IMG_20260502_201552",
+      "pan": [
+        [
+          0.3887,
+          0.4273,
+          0.8391,
+          0.6173
+        ],
+        [
+          0.4402,
+          0.4751,
+          0.8319,
+          0.6403
+        ]
+      ],
+      "caption": "Squeeze her paw, and she would sway her head and sing \"I Hope You Dance\".",
+      "dur": 7,
+      "part": "A bear named Hope"
+    },
+    {
+      "clip": "VID_20260502_201600",
+      "ss": 0.3,
+      "t": 6.8,
+      "move": [
+        [
+          0.0367,
+          0.2134,
+          0.972,
+          0.5094
+        ],
+        [
+          0.0827,
+          0.2016,
+          0.9487,
+          0.4756
+        ]
+      ],
+      "caption": "She was passed down in the family, and she means the world to her owner.",
+      "part": "A bear named Hope"
+    },
+    {
+      "photo": "IMG_20260502_201552",
+      "pan": [
+        [
+          0.2794,
+          0.2127,
+          0.7406,
+          0.4073
+        ],
+        [
+          0.3095,
+          0.2254,
+          0.7105,
+          0.3946
+        ]
+      ],
+      "caption": "That makes her so much more than a toy.",
+      "dur": 6.5,
+      "part": "A bear named Hope",
+      "soft": [
+        0.51,
+        0.45,
+        0.35,
+        0.575
+      ],
+      "soft_blur": 9
+    },
+    {
+      "photo": "IMG_20260502_201552",
+      "pan": [
+        [
+          0.13,
+          0.3434,
+          0.73,
+          0.5966
+        ],
+        [
+          0.25,
+          0.3434,
+          0.85,
+          0.5966
+        ]
+      ],
+      "caption": "But time had not been kind. Her fur had turned grey, and her trim had fallen apart.",
+      "dur": 7.5,
+      "part": "A bear named Hope"
+    },
+    {
+      "photo": "IMG_20260502_201552",
+      "pan": [
+        [
+          0.1,
+          0.485,
+          0.9,
+          0.8226
+        ],
+        [
+          0.1,
+          0.4174,
+          0.9,
+          0.755
+        ]
+      ],
+      "caption": "And when you squeezed her paw, nothing happened. No song. No movement.",
+      "dur": 7,
+      "part": "A bear named Hope"
+    },
+    {
+      "photo": "IMG_20260502_201552",
+      "pan": [
+        [
+          0.081,
+          0.219,
+          0.939,
+          0.581
+        ],
+        [
+          0.137,
+          0.2026,
+          0.883,
+          0.5174
+        ]
+      ],
+      "caption": "Her owner had one wish: to see Hope move, and hear her sing again.",
+      "dur": 7,
+      "part": "A bear named Hope"
+    },
+    {
+      "photo": "IMG_20260508_133705",
+      "pan": [
+        [
+          0.0576,
+          0.3334,
+          0.9424,
+          0.7066
+        ],
+        [
+          0.0653,
+          0.4077,
+          0.8347,
+          0.7323
+        ]
+      ],
+      "caption": "Under a zip at the bottom, we found the secret behind her song.",
+      "dur": 6.5,
+      "part": "Looking inside"
+    },
+    {
+      "photo": "IMG_20260508_134340",
+      "pan": [
+        [
+          0.2193,
+          0.1694,
+          0.9807,
+          0.4907
+        ],
+        [
+          0.189,
+          0.1603,
+          0.851,
+          0.4397
+        ]
+      ],
+      "caption": "A small robot fills her whole body.",
+      "dur": 6,
+      "part": "Looking inside"
+    },
+    {
+      "photo": "IMG_20260508_135003",
+      "pan": [
+        [
+          0.1479,
+          0.3503,
+          0.9521,
+          0.6897
+        ],
+        [
+          0.3003,
+          0.4125,
+          0.9997,
+          0.7075
+        ]
+      ],
+      "caption": "This part at the top moves her head and mouth.",
+      "dur": 6,
+      "part": "Looking inside"
+    },
+    {
+      "photo": "IMG_20260508_135026",
+      "pan": [
+        [
+          0.071,
+          0.239,
+          0.929,
+          0.601
+        ],
+        [
+          0.097,
+          0.2026,
+          0.843,
+          0.5174
+        ]
+      ],
+      "caption": "We eased the stuffing aside, and set it free.",
+      "dur": 6,
+      "part": "Looking inside"
+    },
+    {
+      "photo": "IMG_20260508_135412",
+      "pan": [
+        [
+          0.01,
+          0.2195,
+          0.81,
+          0.8195
+        ],
+        [
+          0.17,
+          0.1605,
+          0.97,
+          0.7605
+        ]
+      ],
+      "caption": "Skin on one side, robot on the other.",
+      "dur": 7,
+      "part": "Looking inside"
+    },
+    {
+      "photo": "IMG_20260508_155258",
+      "pan": [
+        [
+          0.0979,
+          0.2984,
+          0.9021,
+          0.9016
+        ],
+        [
+          0.0703,
+          0.3977,
+          0.7697,
+          0.9223
+        ]
+      ],
+      "caption": "It looks a little sad, we know. But now, each half could get the care it needed.",
+      "dur": 7.5,
+      "part": "Looking inside"
+    },
+    {
+      "photo": "IMG_20260508_231527",
+      "pan": [
+        [
+          0.0259,
+          0.2769,
+          0.7601,
+          0.8275
+        ],
+        [
+          0.1993,
+          0.2295,
+          0.8667,
+          0.7301
+        ]
+      ],
+      "caption": "First, the robot. Everything it does is run by one tiny circuit board.",
+      "dur": 7.5,
+      "part": "A simple fault?"
+    },
+    {
+      "photo": "IMG_20261006_214547",
+      "pan": [
+        [
+          0.1062,
+          0.322,
+          0.9105,
+          0.6613
+        ],
+        [
+          0.222,
+          0.2808,
+          0.9213,
+          0.5759
+        ]
+      ],
+      "caption": "At first, it looked like a simple fault. Old batteries had leaked, and corroded the contacts.",
+      "dur": 7.5,
+      "part": "A simple fault?"
+    },
+    {
+      "photo": "IMG_20260508_231539",
+      "pan": [
+        [
+          0.2717,
+          0.2974,
+          0.9687,
+          0.8201
+        ],
+        [
+          0.2467,
+          0.234,
+          0.8529,
+          0.6885
+        ]
+      ],
+      "caption": "The leak had crept up the wires, too.",
+      "dur": 6,
+      "part": "A simple fault?"
+    },
+    {
+      "photo": "20260508_234300",
+      "pan": [
+        [
+          0.0389,
+          0.3741,
+          0.9611,
+          0.6659
+        ],
+        [
+          0.099,
+          0.3631,
+          0.901,
+          0.6169
+        ]
+      ],
+      "caption": "Most of them had broken away from the board.",
+      "dur": 6.5,
+      "part": "A simple fault?"
+    },
+    {
+      "photo": "IMG_20260509_011042",
+      "pan": [
+        [
+          0.1917,
+          0.3199,
+          0.8083,
+          0.5801
+        ],
+        [
+          0.2219,
+          0.3669,
+          0.7581,
+          0.5931
+        ]
+      ],
+      "caption": "So we cleaned it up, and joined the wires back, one by one.",
+      "dur": 6.5,
+      "part": "A simple fault?"
+    },
+    {
+      "photo": "IMG_20260509_011042",
+      "pan": [
+        [
+          0.22,
+          0.4283,
+          1.0,
+          0.7575
+        ],
+        [
+          0.1931,
+          0.3625,
+          0.9731,
+          0.6917
+        ]
+      ],
+      "caption": "Then we gave it power, straight from the bench. Surely, this was it...",
+      "dur": 7,
+      "part": "A simple fault?"
+    },
+    {
+      "photo": "IMG_20260508_231527",
+      "pan": [
+        [
+          0.09,
+          0.4325,
+          0.59,
+          0.8075
+        ],
+        [
+          0.09,
+          0.4325,
+          0.59,
+          0.8075
+        ]
+      ],
+      "caption": "Nothing. No sound. No movement.",
+      "dur": 6,
+      "part": "A simple fault?"
+    },
+    {
+      "photo": "IMG_20261015_215620",
+      "pan": [
+        [
+          0.0979,
+          0.2503,
+          0.9021,
+          0.5897
+        ],
+        [
+          0.1003,
+          0.2825,
+          0.7997,
+          0.5775
+        ]
+      ],
+      "caption": "More testing led us to the real problem. The microcontroller had died.",
+      "dur": 7,
+      "part": "The real problem"
+    },
+    {
+      "photo": "IMG_20261015_215620",
+      "pan": [
+        [
+          0.2348,
+          0.365,
+          0.6852,
+          0.555
+        ],
+        [
+          0.2742,
+          0.3924,
+          0.6658,
+          0.5576
+        ]
+      ],
+      "caption": "It hides under this black blob. It is her brain, and it holds her movements and her song.",
+      "dur": 7.5,
+      "part": "The real problem",
+      "soft": [
+        0.51,
+        0.5,
+        0.213,
+        0.375
+      ],
+      "soft_blur": 9
+    },
+    {
+      "photo": "IMG_20260508_155258",
+      "pan": [
+        [
+          0.2107,
+          0.433,
+          0.7093,
+          0.807
+        ],
+        [
+          0.1932,
+          0.4374,
+          0.6268,
+          0.7626
+        ]
+      ],
+      "caption": "When the brain is gone, a toy like this is usually beyond repair.",
+      "dur": 7,
+      "part": "The real problem"
+    },
+    {
+      "photo": "IMG_20260502_201552",
+      "pan": [
+        [
+          0.2365,
+          0.2146,
+          0.7835,
+          0.4454
+        ],
+        [
+          0.2722,
+          0.2097,
+          0.7478,
+          0.4103
+        ]
+      ],
+      "caption": "But this was not just any bear.",
+      "dur": 6.5,
+      "part": "The real problem",
+      "soft": [
+        0.51,
+        0.45,
+        0.35,
+        0.575
+      ],
+      "soft_blur": 9
+    },
+    {
+      "photo": "IMG_20260508_135412",
+      "pan": [
+        [
+          0.1103,
+          0.2202,
+          0.9897,
+          0.8798
+        ],
+        [
+          0.1677,
+          0.2633,
+          0.9323,
+          0.8367
+        ]
+      ],
+      "caption": "So we decided to go the extra mile, and build her a new brain.",
+      "dur": 7,
+      "part": "The real problem"
+    },
+    {
+      "photo": "IMG_20260516_113247",
+      "pan": [
+        [
+          0.219,
+          0.335,
+          0.579,
+          0.605
+        ],
+        [
+          0.291,
+          0.335,
+          0.651,
+          0.605
+        ]
+      ],
+      "caption": "First, her voice. We found a video of the same bear, and recorded her song...",
+      "dur": 7.5,
+      "part": "Her voice"
+    },
+    {
+      "photo": "IMG_20260516_113247",
+      "pan": [
+        [
+          0.384,
+          0.335,
+          0.744,
+          0.605
+        ],
+        [
+          0.456,
+          0.335,
+          0.816,
+          0.605
+        ]
+      ],
+      "caption": "...then cleaned up the sound, ready for its new home.",
+      "dur": 7,
+      "part": "Her voice"
+    },
+    {
+      "clip": "VID_20261006_170115",
+      "ss": 10.2,
+      "t": 4.7,
+      "move": [
+        [
+          0.0411,
+          0.6927,
+          0.9089,
+          0.9673
+        ],
+        [
+          0.0183,
+          0.7229,
+          0.8217,
+          0.9771
+        ]
+      ],
+      "caption": "And here is her new brain, made and programmed just for her.",
+      "part": "Her new brain",
+      "speed": 0.8,
+      "grade": [
+        1.12,
+        1.04,
+        0.94,
+        0.05
+      ]
+    },
+    {
+      "clip": "VID_20261006_170115",
+      "ss": 5.0,
+      "t": 6.5,
+      "move": [
+        [
+          0,
+          0.4645,
+          1.0,
+          0.7809
+        ],
+        [
+          0,
+          0.4391,
+          1.0,
+          0.7555
+        ]
+      ],
+      "caption": "Then came the first test.",
+      "part": "Her new brain",
+      "sound": true,
+      "grade": [
+        1.12,
+        1.04,
+        0.94,
+        0.05
+      ]
+    },
+    {
+      "clip": "VID_20261006_170115",
+      "ss": 10.9,
+      "t": 4.8,
+      "move": [
+        [
+          0,
+          0.1508,
+          0.9873,
+          0.4632
+        ],
+        [
+          0.0133,
+          0.1383,
+          0.9274,
+          0.4276
+        ]
+      ],
+      "caption": "And after all those quiet years... a voice.",
+      "part": "Her new brain",
+      "sound": true,
+      "grade": [
+        1.12,
+        1.04,
+        0.94,
+        0.05
+      ],
+      "soft": [
+        0.46,
+        0.5,
+        0.25,
+        0.688
+      ],
+      "soft_blur": 9
+    },
+    {
+      "clip": "VID_20261006_170115",
+      "ss": 31.8,
+      "t": 8.6,
+      "move": [
+        [
+          0.0116,
+          0.1055,
+          0.9884,
+          0.4145
+        ],
+        [
+          0.0477,
+          0.0969,
+          0.9523,
+          0.3831
+        ]
+      ],
+      "caption": "And she was moving again, too.",
+      "part": "Her new brain",
+      "sound": true,
+      "grade": [
+        1.12,
+        1.04,
+        0.94,
+        0.05
+      ],
+      "soft": [
+        0.5,
+        0.55,
+        0.288,
+        0.75
+      ],
+      "soft_blur": 9
+    },
+    {
+      "clip": "VID_20261015_214850",
+      "ss": 6,
+      "t": 6,
+      "move": [
+        [
+          0.0333,
+          0.6302,
+          0.9167,
+          0.9098
+        ],
+        [
+          0.061,
+          0.6406,
+          0.879,
+          0.8994
+        ]
+      ],
+      "caption": "One small chip runs the program, and another one plays her song.",
+      "part": "Her new brain",
+      "grade": [
+        1.12,
+        1.04,
+        0.94,
+        0.05
+      ]
+    },
+    {
+      "clip": "VID_20261015_214850",
+      "ss": 12.6,
+      "t": 7,
+      "move": [
+        [
+          0.0095,
+          0.4751,
+          0.8305,
+          0.7349
+        ],
+        [
+          0.0399,
+          0.5047,
+          0.8001,
+          0.7453
+        ]
+      ],
+      "caption": "It took a lot of trial, error and fine tuning to get the motor and the music working together.",
+      "part": "Her new brain",
+      "grade": [
+        1.12,
+        1.04,
+        0.94,
+        0.05
+      ]
+    },
+    {
+      "photo": "IMG_20260508_163032",
+      "pan": [
+        [
+          0.0826,
+          0.1682,
+          0.9674,
+          0.8317
+        ],
+        [
+          0.1853,
+          0.2315,
+          0.9547,
+          0.8085
+        ]
+      ],
+      "caption": "Her new brain worked. Now it was time for a long, gentle bath.",
+      "dur": 6.5,
+      "part": "A gentle bath"
+    },
+    {
+      "photo": "IMG_20260508_204638",
+      "pan": [
+        [
+          0.0447,
+          0.1685,
+          0.7953,
+          0.7315
+        ],
+        [
+          0.1036,
+          0.1352,
+          0.7564,
+          0.6248
+        ]
+      ],
+      "caption": "She was washed slowly, by hand...",
+      "dur": 5.5,
+      "part": "A gentle bath"
+    },
+    {
+      "photo": "IMG_20260508_204700",
+      "pan": [
+        [
+          0.0581,
+          0.2786,
+          0.7819,
+          0.8214
+        ],
+        [
+          0.0853,
+          0.284,
+          0.7147,
+          0.7561
+        ]
+      ],
+      "caption": "...as the years of dust came out of her fur.",
+      "dur": 6,
+      "part": "A gentle bath"
+    },
+    {
+      "clip": "VID_20261006_180607",
+      "ss": 62,
+      "t": 8,
+      "move": [
+        [
+          0.0096,
+          0.1619,
+          0.498,
+          0.6503
+        ],
+        [
+          0,
+          0.1478,
+          0.4523,
+          0.6
+        ]
+      ],
+      "caption": "Clean and dry, she was snowy white again.",
+      "part": "A gentle bath",
+      "grade": [
+        1.03,
+        1.02,
+        0.9,
+        -0.02
+      ]
+    },
+    {
+      "clip": "VID_20261006_171925",
+      "ss": 22,
+      "t": 7.5,
+      "move": [
+        [
+          0.0568,
+          0.0699,
+          0.8102,
+          0.8233
+        ],
+        [
+          0.1427,
+          0.0746,
+          0.8403,
+          0.7722
+        ]
+      ],
+      "caption": "Then, the small repairs. The button in her paw was not working well.",
+      "part": "Small repairs",
+      "grade": [
+        1.03,
+        1.02,
+        0.9,
+        -0.02
+      ]
+    },
+    {
+      "clip": "VID_20261006_175054",
+      "ss": 2.2,
+      "t": 6,
+      "move": [
+        [
+          0.2874,
+          0.0372,
+          0.911,
+          0.6608
+        ],
+        [
+          0.2721,
+          0.0123,
+          0.8495,
+          0.5897
+        ]
+      ],
+      "caption": "It was cleaned...",
+      "part": "Small repairs",
+      "grade": [
+        1.06,
+        1.02,
+        0.95,
+        0.04
+      ]
+    },
+    {
+      "clip": "VID_20261006_175301",
+      "ss": 2.2,
+      "t": 3.5,
+      "move": [
+        [
+          0.1693,
+          0.1693,
+          0.8707,
+          0.8707
+        ],
+        [
+          0.1752,
+          0.1752,
+          0.8248,
+          0.8248
+        ]
+      ],
+      "caption": "...and tested, click by click.",
+      "part": "Small repairs",
+      "speed": 0.65,
+      "grade": [
+        1.06,
+        1.02,
+        0.95,
+        0.04
+      ]
+    },
+    {
+      "clip": "VID_20261006_180245",
+      "ss": 7,
+      "t": 8,
+      "move": [
+        [
+          0.1571,
+          0.0347,
+          0.9053,
+          0.7829
+        ],
+        [
+          0.2424,
+          0.0048,
+          0.9352,
+          0.6976
+        ]
+      ],
+      "caption": "These little mesh pads hold the beads that give her weight.",
+      "part": "Small repairs",
+      "speed": 1,
+      "grade": [
+        1.03,
+        1.02,
+        0.9,
+        -0.02
+      ]
+    },
+    {
+      "clip": "VID_20261006_180245",
+      "ss": 41,
+      "t": 8,
+      "move": [
+        [
+          0.3298,
+          0.1098,
+          0.8702,
+          0.6502
+        ],
+        [
+          0.3698,
+          0.1098,
+          0.8702,
+          0.6102
+        ]
+      ],
+      "caption": "The torn ones were patched by hand, stitch by stitch.",
+      "part": "Small repairs",
+      "grade": [
+        1.03,
+        1.02,
+        0.9,
+        -0.02
+      ]
+    },
+    {
+      "clip": "VID_20261006_180607",
+      "ss": 42,
+      "t": 7.5,
+      "move": [
+        [
+          0.2624,
+          0.0282,
+          0.9172,
+          0.6829
+        ],
+        [
+          0.3371,
+          0.0214,
+          0.9433,
+          0.6276
+        ]
+      ],
+      "caption": "We made a tiny cloth bag to hold the paw button.",
+      "part": "Small repairs",
+      "grade": [
+        1.03,
+        1.02,
+        0.9,
+        -0.02
+      ]
+    },
+    {
+      "clip": "VID_20261006_214507",
+      "ss": 1.1,
+      "t": 2.2,
+      "move": [
+        [
+          0.0116,
+          0.3055,
+          0.9884,
+          0.6145
+        ],
+        [
+          0.0477,
+          0.3069,
+          0.9523,
+          0.5931
+        ]
+      ],
+      "caption": "The corroded battery contacts were replaced, too.",
+      "part": "Small repairs",
+      "speed": 0.5,
+      "grade": [
+        1.12,
+        1.04,
+        0.94,
+        0.05
+      ]
+    },
+    {
+      "clip": "VID_20261007_000159",
+      "ss": 3,
+      "t": 7,
+      "move": [
+        [
+          0.0583,
+          0.0583,
+          0.9417,
+          0.9417
+        ],
+        [
+          0.111,
+          0.041,
+          0.929,
+          0.859
+        ]
+      ],
+      "caption": "Then, handful by handful, she was filled again.",
+      "part": "Putting her back together",
+      "speed": 1.1,
+      "grade": [
+        1.03,
+        1.02,
+        0.9,
+        -0.02
+      ]
+    },
+    {
+      "clip": "VID_20261007_000325",
+      "ss": 17,
+      "t": 8,
+      "move": [
+        [
+          0.1753,
+          0.1103,
+          0.9547,
+          0.8897
+        ],
+        [
+          0.2642,
+          0.1392,
+          0.9858,
+          0.8608
+        ]
+      ],
+      "caption": "And slowly, she began to look like a bear.",
+      "part": "Putting her back together",
+      "grade": [
+        1.03,
+        1.02,
+        0.9,
+        -0.02
+      ]
+    },
+    {
+      "clip": "VID_20261015_221007",
+      "ss": 2.4,
+      "t": 7.5,
+      "move": [
+        [
+          0.0615,
+          0.0615,
+          0.7785,
+          0.7785
+        ],
+        [
+          0.138,
+          0.088,
+          0.802,
+          0.752
+        ]
+      ],
+      "caption": "The button was sewn safely inside her paw...",
+      "part": "Putting her back together",
+      "rotate": 270,
+      "grade": [
+        1.06,
+        1.02,
+        0.95,
+        0.04
+      ]
+    },
+    {
+      "clip": "VID_20261015_221452",
+      "ss": 0.2,
+      "t": 6.1,
+      "move": [
+        [
+          0.0993,
+          0.0493,
+          0.8007,
+          0.7507
+        ],
+        [
+          0.1452,
+          0.0752,
+          0.7948,
+          0.7248
+        ]
+      ],
+      "caption": "...right under the pink mark on her palm.",
+      "part": "Putting her back together",
+      "rotate": 270,
+      "grade": [
+        1.06,
+        1.02,
+        0.95,
+        0.04
+      ]
+    },
+    {
+      "clip": "VID_20261015_222205",
+      "ss": 31,
+      "t": 7.5,
+      "move": [
+        [
+          0.0423,
+          0.0823,
+          0.7177,
+          0.7577
+        ],
+        [
+          0.0173,
+          0.0673,
+          0.6427,
+          0.6927
+        ]
+      ],
+      "caption": "Her new brain went into the robot...",
+      "part": "Putting her back together",
+      "rotate": 270,
+      "grade": [
+        1.06,
+        1.02,
+        0.95,
+        0.04
+      ]
+    },
+    {
+      "clip": "VID_20261015_222205",
+      "ss": 136,
+      "t": 8,
+      "move": [
+        [
+          0.0243,
+          0.0993,
+          0.7257,
+          0.8007
+        ],
+        [
+          0.0152,
+          0.0752,
+          0.6648,
+          0.7248
+        ]
+      ],
+      "caption": "...and the shell was closed around it.",
+      "part": "Putting her back together",
+      "rotate": 270,
+      "speed": 1.2,
+      "grade": [
+        1.06,
+        1.02,
+        0.95,
+        0.04
+      ]
+    },
+    {
+      "clip": "VID_20261015_224329",
+      "ss": 9,
+      "t": 7,
+      "move": [
+        [
+          0.2452,
+          0.1752,
+          0.8948,
+          0.8248
+        ],
+        [
+          0.2793,
+          0.2193,
+          0.8807,
+          0.8207
+        ]
+      ],
+      "caption": "The last wires were joined.",
+      "part": "Putting her back together",
+      "grade": [
+        1.06,
+        1.02,
+        0.95,
+        0.04
+      ]
+    },
+    {
+      "clip": "VID_20261015_224648",
+      "ss": 20,
+      "t": 8,
+      "move": [
+        [
+          0.0719,
+          0.0403,
+          0.9812,
+          0.9497
+        ],
+        [
+          0.1275,
+          0.004,
+          0.9694,
+          0.846
+        ]
+      ],
+      "caption": "And the robot went home, back inside the bear.",
+      "part": "Putting her back together",
+      "speed": 1.1,
+      "grade": [
+        1.06,
+        1.02,
+        0.95,
+        0.04
+      ]
+    },
+    {
+      "clip": "VID_20261015_224648",
+      "ss": 57,
+      "t": 8,
+      "move": [
+        [
+          0.2118,
+          0.0653,
+          0.9652,
+          0.8188
+        ],
+        [
+          0.2977,
+          0.0591,
+          0.9953,
+          0.7568
+        ]
+      ],
+      "caption": "Everything had to sit in just the right place.",
+      "part": "Putting her back together",
+      "grade": [
+        1.06,
+        1.02,
+        0.95,
+        0.04
+      ]
+    },
+    {
+      "clip": "VID_20261015_224815",
+      "ss": 3.5,
+      "t": 7.5,
+      "move": [
+        [
+          0.2059,
+          0.1259,
+          0.9541,
+          0.8741
+        ],
+        [
+          0.2736,
+          0.2036,
+          0.9664,
+          0.8964
+        ]
+      ],
+      "caption": "One more check, with everything back inside.",
+      "part": "Putting her back together",
+      "grade": [
+        1.06,
+        1.02,
+        0.95,
+        0.04
+      ]
+    },
+    {
+      "photo": "IMG_20260502_201552",
+      "pan": [
+        [
+          0.195,
+          0.3545,
+          0.695,
+          0.5655
+        ],
+        [
+          0.295,
+          0.3545,
+          0.795,
+          0.5655
+        ]
+      ],
+      "caption": "One thing was still missing. Her fluffy trim had worn away to almost nothing.",
+      "dur": 7,
+      "part": "The finishing touch"
+    },
+    {
+      "clip": "VID_20261020_103633",
+      "ss": 28,
+      "t": 8,
+      "move": [
+        [
+          0.1209,
+          0.0399,
+          0.8796,
+          0.7985
+        ],
+        [
+          0.1685,
+          0.0096,
+          0.871,
+          0.712
+        ]
+      ],
+      "caption": "So we gave her a new one, soft and white...",
+      "part": "The finishing touch",
+      "soft": [
+        0.52,
+        0.36,
+        0.338,
+        0.575
+      ],
+      "soft_blur": 9
+    },
+    {
+      "clip": "VID_20261020_103633",
+      "ss": 100,
+      "t": 8,
+      "move": [
+        [
+          0.236,
+          0.1038,
+          0.8284,
+          0.6962
+        ],
+        [
+          0.3036,
+          0.1258,
+          0.852,
+          0.6742
+        ]
+      ],
+      "caption": "...stitched on by hand, little by little.",
+      "part": "The finishing touch",
+      "soft": [
+        0.48,
+        0.38,
+        0.375,
+        0.562
+      ],
+      "soft_blur": 9
+    },
+    {
+      "clip": "VID_20261020_110340",
+      "ss": 9,
+      "t": 8,
+      "move": [
+        [
+          0.0336,
+          0.0883,
+          0.8909,
+          0.9457
+        ],
+        [
+          0.0158,
+          0.1861,
+          0.8097,
+          0.9799
+        ]
+      ],
+      "caption": "All the way around, just like when she was new.",
+      "part": "The finishing touch"
+    },
+    {
+      "photo": "IMG_20260502_201552",
+      "pan": [
+        [
+          0.26,
+          0.2045,
+          0.76,
+          0.4155
+        ],
+        [
+          0.26,
+          0.2045,
+          0.76,
+          0.4155
+        ]
+      ],
+      "caption": "Do you remember her, on that first day?",
+      "dur": 5.5,
+      "part": "Hope sings again"
+    },
+    {
+      "photo": "IMG_20261020_115034",
+      "pan": [
+        [
+          0.27,
+          0.2433,
+          0.7,
+          0.4247
+        ],
+        [
+          0.27,
+          0.2433,
+          0.7,
+          0.4247
+        ]
+      ],
+      "caption": "After months of work, on and off, this is Hope today.",
+      "dur": 7,
+      "part": "Hope sings again"
+    },
+    {
+      "clip": "VID_20261020_113715",
+      "ss": 0,
+      "t": 2.0,
+      "move": [
+        [
+          0,
+          0.3768,
+          1,
+          0.6932
+        ],
+        [
+          0,
+          0.3768,
+          1,
+          0.6932
+        ]
+      ],
+      "caption": "Squeeze her paw...",
+      "part": "Hope sings again",
+      "speed": 0.5
+    },
+    {
+      "clip": "VID_20261020_113715",
+      "ss": 1.3,
+      "t": 7,
+      "move": [
+        [
+          0,
+          0.2718,
+          1,
+          0.5882
+        ],
+        [
+          0,
+          0.2718,
+          1,
+          0.5882
+        ]
+      ],
+      "caption": "",
+      "part": "Hope sings again",
+      "sound": true,
+      "duck": 1
+    },
+    {
+      "clip": "VID_20261020_113715",
+      "ss": 7.7,
+      "t": 10,
+      "move": [
+        [
+          0,
+          0.2718,
+          1,
+          0.5882
+        ],
+        [
+          0.015,
+          0.2779,
+          0.945,
+          0.5721
+        ]
+      ],
+      "caption": "",
+      "part": "Hope sings again",
+      "sound": true,
+      "duck": 1
+    },
+    {
+      "clip": "VID_20261020_113715",
+      "ss": 17.1,
+      "t": 11,
+      "move": [
+        [
+          0.05,
+          0.2779,
+          0.79,
+          0.5121
+        ],
+        [
+          0.05,
+          0.2779,
+          0.79,
+          0.5121
+        ]
+      ],
+      "caption": "",
+      "part": "Hope sings again",
+      "sound": true,
+      "duck": 1
+    },
+    {
+      "clip": "VID_20261020_113715",
+      "ss": 27.5,
+      "t": 11,
+      "move": [
+        [
+          0,
+          0.2818,
+          1,
+          0.5982
+        ],
+        [
+          0.02,
+          0.2879,
+          0.95,
+          0.5821
+        ]
+      ],
+      "caption": "Hope is singing again.",
+      "part": "Hope sings again",
+      "sound": true,
+      "duck": 1
+    },
+    {
+      "clip": "VID_20261020_113715",
+      "ss": 37.9,
+      "t": 11,
+      "move": [
+        [
+          0.02,
+          0.2671,
+          0.86,
+          0.5329
+        ],
+        [
+          0.04,
+          0.2736,
+          0.82,
+          0.5204
+        ]
+      ],
+      "caption": "",
+      "part": "Hope sings again",
+      "sound": true,
+      "duck": 1
+    },
+    {
+      "clip": "VID_20261020_114812",
+      "ss": 56.833,
+      "t": 14,
+      "extend": [
+        0.85,
+        0.65,
+        0.03
+      ],
+      "move": [
+        [
+          -0.08,
+          0.2018,
+          0.92,
+          0.5182
+        ],
+        [
+          -0.74,
+          0.1743,
+          1.54,
+          0.8957
+        ]
+      ],
+      "caption": "",
+      "part": "Hope sings again",
+      "sound": true,
+      "duck": 1
+    },
+    {
+      "clip": "VID_20261020_114812",
+      "ss": 70.233,
+      "t": 12.6,
+      "extend": [
+        0.85,
+        0.65,
+        0.03
+      ],
+      "move": [
+        [
+          -0.74,
+          0.1743,
+          1.54,
+          0.8957
+        ],
+        [
+          -0.74,
+          0.1743,
+          1.54,
+          0.8957
+        ]
+      ],
+      "caption": "",
+      "part": "Hope sings again",
+      "sound": true,
+      "duck": 1
+    },
+    {
+      "clip": "VID_20261020_134201",
+      "ss": 12,
+      "t": 7,
+      "move": [
+        [
+          0.19,
+          0.01,
+          0.75,
+          0.57
+        ],
+        [
+          0.205,
+          0.025,
+          0.725,
+          0.545
+        ]
+      ],
+      "caption": "Her owner was so happy to see Hope come back to life.",
+      "part": "Hope sings again"
+    },
+    {
+      "clip": "VID_20261020_114812",
+      "ss": 24,
+      "t": 7.5,
+      "move": [
+        [
+          -0.105,
+          0.2539,
+          0.945,
+          0.5861
+        ],
+        [
+          -0.08,
+          0.2268,
+          0.92,
+          0.5432
+        ]
+      ],
+      "caption": "Now she can stay with the family, for many years to come.",
+      "part": "Hope sings again",
+      "extend": [
+        0.85,
+        0.65,
+        0.03
+      ]
+    },
+    {
+      "clip": "VID_20261020_113715",
+      "ss": 66.5,
+      "t": 7,
+      "move": [
+        [
+          0.05,
+          0.1171,
+          0.89,
+          0.3829
+        ],
+        [
+          0.075,
+          0.1266,
+          0.855,
+          0.3734
+        ]
+      ],
+      "caption": "She was named Hope. We think it suits her.",
+      "part": "Hope sings again"
+    },
+    {
+      "clip": "VID_20261020_114812",
+      "ss": 40,
+      "t": 7.5,
+      "move": [
+        [
+          -0.35,
+          0.1927,
+          1.15,
+          0.6673
+        ],
+        [
+          -0.3,
+          0.2035,
+          1.1,
+          0.6465
+        ]
+      ],
+      "caption": "Please subscribe to follow more of our toy repairs.",
+      "part": "Hope sings again",
+      "extend": [
+        0.85,
+        0.65,
+        0.03
+      ]
+    }
+  ],
+  "bgm": {
+    "main": {
+      "track": "/Users/devon/Downloads/toy repair/bgm/cafe/Casa Rosa - Mas Cafe.mp3",
+      "start": 0,
+      "length": 496.06666666666666,
+      "loop": true
+    }
+  }
+}

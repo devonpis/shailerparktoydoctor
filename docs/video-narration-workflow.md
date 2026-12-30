@@ -51,7 +51,7 @@ python3 -I scripts/video/build_repair_video.py <name> sound [--final] # main vid
 python3 -I scripts/video/build_repair_video.py <name> srt             # write the caption files again
 ```
 
-Every job and shot option (`split`, `crop`, `blur`, `soft`, `level`, `duck`, `badge_y` and so on) is explained at the top of `build_repair_video.py`. Read that before writing a job file. Add a missing feature to the builder as a new option instead of writing a separate script for one job.
+Every job and shot option (`split`, `crop`, `pan`, `move`, `grade`, `blur`, `soft`, `level`, `duck`, `badge_y` and so on) is explained at the top of `build_repair_video.py`. Read that before writing a job file. Add a missing feature to the builder as a new option instead of writing a separate script for one job.
 
 **Helper scripts** in `scripts/video/`:
 
@@ -59,7 +59,11 @@ Every job and shot option (`split`, `crop`, `blur`, `soft`, `level`, `duck`, `ba
 |--------|-----------|
 | `motion_focus.py` | find the busiest part of long clips and where to crop it |
 | `plan_cuts.py`, `sharpness.py` | pick sharp, active sections and avoid blurry ones |
+| `steady_sections.py` | find the sharp, steady sections of many long painting clips, with the part's position (run without `-I`) |
+| `follow_part.py` | hold the part being painted still on the screen; the builder runs it for a shot's `follow` |
+| `quick_preview.py` | a 640x360 preview made from the storyboard's saved shots: the fastest way to check story, captions and pace (owner asked for speed over quality, 2026-12-30) |
 | `blur_behind.py` | blur papers or photos on the wall behind a moving toy (run without `-I`) |
+| `song_offset.py` | check whether two recordings of the same song can be joined (run without `-I`) |
 | `read_captions.py` | make an `.srt` from an old video that has no job file |
 | `render_stl.py` | show a 3D-printed part slowly turning |
 
@@ -80,6 +84,8 @@ toy repair/<this repair>/
     shorts/<name>-short-N-<slug>.mp4  # 1080x1920 Shorts
 ```
 
+The builder deletes its working files when it ends, and saved shots after a week without use. A build that is stopped halfway can leave a `repairvid-…` folder in the Mac's temporary folder.
+
 ffmpeg and ffprobe live in `~/.local/bin`. Always pass **`-nostdin`** in loops, or ffmpeg eats the loop's input. In zsh, a glob with no matches aborts the whole command line, so list files explicitly.
 
 ---
@@ -88,6 +94,7 @@ ffmpeg and ffprobe live in `~/.local/bin`. Always pass **`-nostdin`** in loops, 
 
 - Probe every clip for length, size, **rotation metadata** and audio.
 - Make contact sheets: photos by capture time, and frames from each clip (about 16 per clip).
+- **The owner's repair order comes first.** Capture times in the filenames help sort the material, but follow the order the owner describes when they differ, and tell them where they do (owner, 2026-12-29: the bear's wash photos were taken before the circuit check, but the wash belongs after the new brain was tested). A photo taken later may show an earlier fault more clearly; that is fine.
 - Match the footage to the owner's description of the repair. Say what each clip shows, and ask about anything you had to guess, such as a tool, a liquid or which part was replaced.
 - Find the **demo clip**: the finished toy working, played through at normal speed. Note when the action happens in it.
 - Don't guess product names, materials or claims in a caption (an epoxy type, "only sold in Australia"). Ask, or leave them out.
@@ -97,7 +104,7 @@ ffmpeg and ffprobe live in `~/.local/bin`. Always pass **`-nostdin`** in loops, 
 
 **Frame:** 1920×1080 at 30 fps for the final, 960×540 for the preview.
 
-**Opening:** a before/after `split` slide at 0:00, then introduce the toy (what it is, how old, what it should do) before the repair starts.
+**Opening:** a before/after `split` slide at 0:00, then introduce the toy (what it is, how old, what it should do) before the repair starts. Only the two pictures zoom in; the dividing line and the BEFORE/AFTER labels stay still (owner, 2026-12-30; the builder does this). Take both pictures from iPhone clips or photos with a similar pose and angle, so the colours match.
 
 **Story:** arrival and what's wrong, the cause, the repair in order, reassembly, then the demo. Cover the whole repair, not only the first clips.
 
@@ -105,7 +112,7 @@ ffmpeg and ffprobe live in `~/.local/bin`. Always pass **`-nostdin`** in loops, 
 
 **Voiceover recorded over the preview** (first done 2026-12-12 for the antique doll): the reader watches the preview slowed down (for example 0.5×) and reads each caption as it appears, so line *n* starts a second or so after `shot start × slowdown` in the recording. Transcribe it with faster-whisper (the `base` model is cached; `python3 -I`, `word_timestamps=True`) and find each line's exact start and end from the waveform's silences, since Whisper's word times drift at line edges. Put the pieces on each shot as `"vo": [[start, end], ...]` and set `"voiceover"` in the job. Split a line into pieces to drop false starts and repeats ("Lying, mesh lines…" → "mesh lines…"), and leave out noises and off-script talk. Re-transcribe each cut piece to check nothing is clipped. The builder lengthens each shot to fit its line (photos stay up longer; clips lose their speed-up, run on past `t`, slow to 0.5×, and only then hold the last frame), levels the voice to the video's loudness and ducks the music under it. Keep the captions as written: they double as subtitles when the reader's words differ a little.
 
-**Photos:** **centred, with a very subtle centre zoom** (about 8% over the slide since 2026-12-28, when the owner asked for a bit more than the earlier 4%). Use **one zoom direction for the whole video**: every photo zooms in, or every photo zooms out, set once with `"photo_zoom"` in the job file (default `"in"`). Never change direction within a slide, and don't mix directions between slides; a single slide can stay still with `"zoom": "none"`. No panning. When the photo already has the video's orientation (landscape in the main video, portrait in a Short) it is cropped to fill the screen from the centre; only when the orientation differs is it shown whole over a blurred, darkened copy. Set `"fit": true` on a shot only if the centre crop would cut off something important. This applies to Shorts too. Each one stays on screen for at least the time it takes to read the caption (about 16 characters per second, plus a second).
+**Photos:** **centred, with a very subtle centre zoom** (about 8% over the slide since 2026-12-28, when the owner asked for a bit more than the earlier 4%). Use **one zoom direction for the whole video**: every photo zooms in, or every photo zooms out, set once with `"photo_zoom"` in the job file (default `"in"`). Never change direction within a slide, and don't mix directions between slides; a single slide can stay still with `"zoom": "none"`. Limits for long videos are in Camera and pace. When the photo already has the video's orientation (landscape in the main video, portrait in a Short) it is cropped to fill the screen from the centre; only when the orientation differs is it shown whole over a blurred, darkened copy. Set `"fit": true` on a shot only if the centre crop would cut off something important. This applies to Shorts too. Each one stays on screen for at least the time it takes to read the caption (about 16 characters per second, plus a second).
 
 **Clips:**
 - **Prefer the video's own orientation** (landscape for the main video, portrait for a Short). Check every clip whose orientation doesn't match. If turning it 90° doesn't hurt the viewing much (overhead shots, close-ups of hands at work, parts on the desk, nothing that obviously looks sideways such as an upright face, readable text or a standing toy), set `"rotate": 90` or `270` so it fills the frame, choosing the direction that puts the toy's head at the top or left. Only clips that would look wrong sideways sit over a blurred, darkened fill (main video) or get a centre crop with `focus` (Shorts). The owner asked for this on 2026-12-05 and widened it beyond overhead clips on 2026-12-12.
@@ -115,10 +122,28 @@ ffmpeg and ffprobe live in `~/.local/bin`. Always pass **`-nostdin`** in loops, 
 - Soft cross-fades between shots: `"dissolve": 0.5`.
 - When speeding up, limit the **source** first (`-ss` and `-t` before `-i`), then use `setpts`.
 
+**Camera and pace** (owner, 2026-12-29: "use a more professional camera usage"). First used for the Chantilly Lane bear, `jobs/chantilly-hope.json`:
+- **Write the story first**: why the toy matters (in general words only: no death, illness or family details about the customer, owner 2026-12-29), the false hope, the low point, the turn, the payoff. Then choose shots for it.
+- **Change the shot size.** Go wide, medium, close-up through a scene. Avoid the same framing twice in a row, except for a match cut.
+- **Keep the camera gentle, but not flat.** On the bear video the owner found 25 to 70% zooms dizzying, then 5% with still clips too subtle (2026-12-29). The middle setting is the one they approved: photos zoom up to 15% or glide up to 20% of the frame, clips up to 8%, always slow and eased. Hold still for bad news and match cuts. Get variety from shot sizes too. Push in only, except for one slow zoom-out as the finale (owner's request).
+- **Finale:** when a toy sings, play the whole song. For the last third, zoom out slowly to the full body and hold until it ends. For an upright clip with a plain background, `extend` fills the landscape frame and fades the sides into shadow. Two recordings of the same song can be joined if they run at the same speed: measure the time difference with `song_offset.py` first.
+- **Vary the length:** about 4.5 to 8.5 seconds a shot, up to 10 when the toy performs, with some shots left without a caption.
+- **One subject at a time.** Use `soft` to blur a busy workbench behind it. Strength: `soft_blur` about 9 with a medium oval around the subject (used in the approved final). On the bear video, 7 with a wide oval barely showed and 15 with a tight oval was too strong (owner, 2026-12-29). Keep it to a few close shots, and check that the subject and the working hands stay sharp. Place the toy off-centre when there is clean wall beside it.
+- **iPhone HDR clips** (ffprobe shows `arib-std-b67`) look washed out and turn red into orange. Set `"hdr": true`: macOS converts them to the colours the phone shows. **No colour filter on top** (`grade`), and leave photos as shot; the owner asked for the filter to be removed on Sinanju part 3 (2026-12-30).
+- **Shaky hand-held clips:** `"stabilise": true`. It took out about 70% of the jerk on the Sinanju clips.
+- **Painting and other hand work:** keep the part and the brush point as still as possible, sharp, and about the same size from shot to shot (owner, 2026-12-30). Find sections with `steady_sections.py`, then set `"follow": [x, y, 1.4]` (1.25 when the part is turned to show it). On the long Sinanju video this cut the usual drift from about 4.5% of the picture to 1%. Leave out blurry shots.
+- **Match cut:** the before face, then the finished face, at the same size and place in the frame. Use crops only.
+- **Colour:** `grade` only takes the yellow or dimness out of workshop shots. Leave before and finished-toy shots as filmed.
+- **Keep the same music between previews.** The random pick is saved in the job file's `bgm`. If a script rewrites the job file, set `music` to that track, or the next build picks a new one (this happened on 2026-12-29).
+- **A song in several shots:** start each shot's `ss` one dissolve before the previous one ends, so the song runs on without a jump.
+- Cropping far into a 1080p clip gets soft. Keep a landscape box at least about 0.4 wide.
+
 **Demo:**
 - Plays at normal speed, **with its own sound** when the sound matters, as when sound was part of the repair.
 - Duck the music to about a quarter under it. When the toy talks or sings, its voice must not be covered: use `"duck": 0.9` or `1`, and a lower `music_level` (−5 worked for Santa Homer).
 - Split it into a few shots so captions can land on the action ("Now it waits...", "...and it jumps!"), with no caption in between.
+
+**Ending** (owner, 2026-12-29): after the demo, say in general words how happy the owner was and that the toy can stay with the family for years to come. Use **video clips, not photos**, for these last shots, each with a different framing or background, so the toy keeps moving gently to the end. If the toy sings in them, leave its sound off.
 
 **Outro:** the last caption is "Please subscribe to follow more of our toy repairs." (owner, 2026-12-27)
 
@@ -149,19 +174,20 @@ This is the default for every new Short (owner, 2026-12-28). Do it all without w
 - Calm and relaxed, no rush: about 5 to 6 seconds per shot, 0.6 s cross-fades (`"dissolve": 0.6`), over 2 minutes is fine, always under 3.
 - Close-up crops of the damage and the work.
 - Photos zoom slowly towards the centre, all in the same direction. The owner asked for it to be a bit more dramatic than before (2026-12-28): 8 to 9% over a slide, about 12% on the damage, 4 to 6% on wide or finished-toy shots (was 3 to 4%).
-- Clips near normal speed. Light focus blur (`soft`) and levelling (`level`) only where they help.
+- Clips near normal speed. Focus blur (`soft`) and levelling (`level`) only where they help.
 
 ### Rules
 
 **One summary Short by default** (owner, 2026-12-12): the whole repair in short steps from the broken toy to the finished one, ending on the finished toy with a CTA ("Subscribe for more toy repairs!", or the long video if there is one). No voiceover in Shorts, even when the main video has one. Make themed Shorts (one technique, one wow moment, a demo) only when the owner asks for them.
 
 - **Frame:** 1080×1920 at 30 fps. Crop each landscape clip to the subject with a per-shot horizontal focus. Show whole landscape photos ("fit") over a blurred fill.
+- **Few captions in assembly Shorts:** a title, "All done!" and the closing lines are enough. Don't describe each step when the picture already shows it (owner, 2026-12-29).
 - **Captions:** the same black rounded box, larger text, centred at about y = 1400, which is clear of the Shorts interface.
 - **Sound:** music starts at an interesting point in the track. The demo keeps its own sound.
 - If the owner already posted a demo Short, don't make another plain demo.
 
 - **Keep the work in the frame.** Landscape clips are cropped to a vertical slice, so set `focus` per shot to where the hands, tool and damage are, checked on frames across the clip, not just the middle. Centre on the part being worked on first, then the brush or tool tip, and the hand last (owner, 2026-12-17). A thumb filling the frame is the thing to avoid.
-- **Avoid landscape slides** (a landscape photo or clip shown whole over a blurred fill) unless there is no other way to show the step. Drop the shot or use a portrait/cropped one instead.
+- **No landscape shots** (a landscape photo or clip shown whole, over a blurred, black or shaded fill). Crop it to cover the whole screen or drop it, even when the crop cuts off a rifle or a wing tip (owner, 2026-12-29, about a turntable spin).
 - **No separate end slide.** End on the finished toy, with "Watch the full video for every step!" as that slide's caption when there is a long video (and set it as the Short's related video), or "Subscribe for more toy repairs!" when there isn't.
 
 Check the Short with a contact sheet showing one frame per shot. Look for subjects cropped out of frame or shots that are too zoomed in.
@@ -179,9 +205,10 @@ Follow [youtube-thumbnail-style-guide.md](youtube-thumbnail-style-guide.md) (Com
 ## 5. Review and final
 
 - Report: video length, what each Short is for, anything you guessed, and anything not checked. Frames and audio levels are checked, but nobody has watched the video at full speed.
-- Files over about 30 MB only open in the desktop app on the Mac. Say so.
-- After approval, run `build_repair_video.py <name> main --final`. A long 1080p video took over 20 minutes and a two-minute Short about 10, so run them in the background and tell the owner that when they ask.
-- **Check every finished file:** size and length, a frame sheet, no black frames or silent gaps, loudness and peak, the `.srt` line count, and private details once more.
+- **For feedback on a preview,** send a phone copy under 30 MB as well: `-vf scale=-2:480 -crf 27` fits about 8 minutes. Say that it is low resolution. Bigger files only open in the desktop app on the Mac.
+- After each round, say which shots moved, because shot numbers and times change.
+- After approval, run `build_repair_video.py <name> main --final`. It takes about 6 minutes per minute of video: the 8-minute bear took 48 minutes, a two-minute Short about 10. Run it in the background, and make the thumbnails and YouTube text meanwhile.
+- **Check every finished file** (the upload copy ends in `-main-final`, not the preview): size and length, a frame sheet, no black frames or silent gaps, loudness and peak, the `.srt` line count, and private details once more.
 - `node scripts/compress-video-for-upload.mjs "<file>"` makes a smaller copy, about 5 Mbps at 1080p, if the upload needs one.
 
 ## 6. YouTube copy
@@ -200,11 +227,14 @@ What to write:
 - **Hashtags** at the end of the description. YouTube shows the first three above the title.
 - **Studio tags** with no `#`, at most 500 characters in total (a tag with spaces counts two extra). For a toy or Gunpla **from Japan**, add its real Japanese and Chinese names after the English tags, Traditional Chinese first (owner, 2026-12-28). Other toys stay English only.
 - **Files to upload:** list the video, the thumbnail and the `.srt`.
+- **A toy that plays a real song** may get a copyright claim, more likely with the whole song. YouTube gives no safe number of seconds. Tell the owner to look at the "Checks" step when uploading.
 - **Related video:** a Short links to the full video when there is one.
 - **Dates:** the owner sets them: long videos on Sundays at 4:00 am, Shorts on Mondays and Thursdays at 4:00 am, when YouTube's statistics show the most viewers (since 2026-12-29). Don't suggest dates or update the old schedule file.
 - A toy whose name could be misread goes in quotation marks, such as “My Pal 2”.
 
 When the owner sends the links, store `youtubeUrl`, `youtubeShortUrl` for the Short, and any other videos in `additionalYoutubeUrls`. The newest full video goes first on the page. A link may still be private when it arrives; say so.
+
+**When a new video replaces an old one:** ask whether the old one stays up. If the owner deletes it, remove it from `youtube.md`, from `config.json` and `index.html` in the project folder, and from the saved Short description, then remind the owner to change the Short's description on YouTube too. Check that the page tells the repair in the same order as the new video.
 
 ## 7. Website project
 

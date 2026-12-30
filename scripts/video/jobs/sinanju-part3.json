@@ -1,0 +1,246 @@
+{
+ "name": "sinanju-part3",
+ "folder": "~/Downloads/toy repair/sinanju",
+ "photo_zoom": "in",
+ "zoom_amount": 0.09,
+ "dissolve": 0.4,
+ "music": "Peaceful Journey Path - Your Last Challenge.mp3",
+ "shorts": [
+  {
+   "slug": "assembly",
+   "shots": [
+    {
+     "photo": "IMG_6374",
+     "caption": "SD Sinanju, part 3: putting it all together!",
+     "pan": [
+      [
+       0.02,
+       0.02,
+       0.98,
+       0.62
+      ],
+      [
+       0.02,
+       0.36,
+       0.98,
+       0.96
+      ]
+     ],
+     "dur": 5.5
+    },
+    {
+     "clip": "IMG_6375",
+     "ss": 1.0,
+     "t": 4.0,
+     "focus": 0.45,
+     "hdr": true
+    },
+    {
+     "clip": "IMG_6375",
+     "ss": 19.4,
+     "t": 4.6,
+     "focus": 0.5,
+     "hdr": true
+    },
+    {
+     "clip": "IMG_6376",
+     "ss": 33.4,
+     "t": 4.6,
+     "focus": 0.5,
+     "hdr": true
+    },
+    {
+     "clip": "IMG_6377",
+     "ss": 2.0,
+     "t": 3.6,
+     "focus": 0.3,
+     "hdr": true
+    },
+    {
+     "clip": "IMG_6379",
+     "ss": 3.4,
+     "t": 3.0,
+     "focus": 0.42,
+     "hdr": true
+    },
+    {
+     "clip": "IMG_6380",
+     "ss": 3.0,
+     "t": 2.0,
+     "focus": 0.44,
+     "hdr": true
+    },
+    {
+     "clip": "IMG_6381",
+     "ss": 1.4,
+     "t": 3.4,
+     "focus": 0.42,
+     "hdr": true
+    },
+    {
+     "clip": "IMG_6381",
+     "ss": 12.6,
+     "t": 2.8,
+     "focus": 0.36,
+     "hdr": true
+    },
+    {
+     "clip": "IMG_6382",
+     "ss": 7.6,
+     "t": 4.0,
+     "focus": 0.46,
+     "hdr": true
+    },
+    {
+     "clip": "IMG_6382",
+     "ss": 21.6,
+     "t": 4.4,
+     "focus": 0.38,
+     "hdr": true
+    },
+    {
+     "clip": "IMG_6382",
+     "ss": 43.4,
+     "t": 3.8,
+     "focus": 0.48,
+     "hdr": true
+    },
+    {
+     "clip": "IMG_6383",
+     "ss": 2.4,
+     "t": 5.0,
+     "focus": 0.42,
+     "hdr": true
+    },
+    {
+     "clip": "IMG_6383",
+     "ss": 39.2,
+     "t": 3.0,
+     "focus": 0.47,
+     "hdr": true
+    },
+    {
+     "clip": "IMG_6384",
+     "ss": 24.8,
+     "t": 6.2,
+     "focus": 0.4,
+     "hdr": true
+    },
+    {
+     "clip": "IMG_6385",
+     "ss": 2.4,
+     "t": 4.6,
+     "focus": 0.55,
+     "hdr": true
+    },
+    {
+     "clip": "IMG_6385",
+     "ss": 8.8,
+     "t": 2.6,
+     "focus": 0.46,
+     "hdr": true
+    },
+    {
+     "caption": "",
+     "montage": [
+      {
+       "clip": "IMG_6385",
+       "ss": 14.4,
+       "t": 2.3,
+       "focus": 0.37,
+       "hdr": true
+      },
+      {
+       "clip": "IMG_6385",
+       "ss": 17.9,
+       "t": 1.4,
+       "focus": 0.3,
+       "hdr": true
+      }
+     ]
+    },
+    {
+     "clip": "IMG_6385",
+     "ss": 27.4,
+     "t": 2.6,
+     "focus": 0.5,
+     "hdr": true
+    },
+    {
+     "clip": "IMG_6387",
+     "ss": 0,
+     "t": 7.2,
+     "focus": 0.46,
+     "hdr": true,
+     "caption": "All done!",
+     "stabilise": true
+    },
+    {
+     "clip": "IMG_6386",
+     "ss": 0.2,
+     "t": 6.6,
+     "focus": 0.46,
+     "hdr": true,
+     "stabilise": true
+    },
+    {
+     "clip": "IMG_6388",
+     "ss": 2.6,
+     "t": 6.0,
+     "focus": 0.42,
+     "hdr": true,
+     "stabilise": true
+    },
+    {
+     "photo": "DSC_0008",
+     "crop": [
+      0.3,
+      0,
+      0.72,
+      1
+     ],
+     "dur": 4.5
+    },
+    {
+     "photo": "DSC_0003",
+     "crop": [
+      0.3,
+      0,
+      0.675,
+      1
+     ],
+     "dur": 4
+    },
+    {
+     "photo": "DSC_0007",
+     "dur": 4.5
+    },
+    {
+     "clip": "IMG_6389",
+     "ss": 5.0,
+     "t": 26,
+     "focus": 0.48,
+     "hdr": true,
+     "caption": "Full build video coming soon!",
+     "speed": 2
+    },
+    {
+     "clip": "IMG_6389",
+     "ss": 31.0,
+     "t": 5.4,
+     "focus": 0.48,
+     "hdr": true,
+     "caption": "Please subscribe and follow!"
+    }
+   ]
+  }
+ ],
+ "bgm": {
+  "short-1": {
+   "track": "/Users/devon/Downloads/toy repair/bgm/military/Peaceful Journey Path - Your Last Challenge.mp3",
+   "start": 120.2,
+   "length": 120.6,
+   "seed": 526136
+  }
+ }
+}

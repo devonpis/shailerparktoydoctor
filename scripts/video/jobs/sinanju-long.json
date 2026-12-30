@@ -1,0 +1,1799 @@
+{
+ "name": "sinanju-long",
+ "folder": "~/Downloads/toy repair/sinanju",
+ "photo_zoom": "in",
+ "zoom_amount": 0.08,
+ "dissolve": 0.8,
+ "music": "Musicas Para O Dia a Dia - Café e Leitura.mp3",
+ "main": [
+  {
+   "split": {
+    "before": "IMG_6096@2",
+    "after": "IMG_6387@0.4",
+    "before_crop": [
+     0.29,
+     0,
+     0.79,
+     1
+    ],
+    "after_crop": [
+     0.245,
+     0,
+     0.745,
+     1
+    ],
+    "hdr": [
+     "after"
+    ]
+   },
+   "dur": 7,
+   "zoom_amount": 0.12,
+   "caption": "An SD Gundam EX-Standard Sinanju, before and after hand painting.",
+   "part": "The kit"
+  },
+  {
+   "photo": "art-box-front",
+   "dur": 8.5,
+   "caption": "This is Bandai's SD Gundam EX-Standard Sinanju, a small kit first sold in 2017.",
+   "pan": [
+    [
+     0.14,
+     0,
+     0.66,
+     0.52
+    ],
+    [
+     0.14,
+     0.36,
+     0.66,
+     0.88
+    ]
+   ],
+   "part": "The kit"
+  },
+  {
+   "photo": "art-manual-shield",
+   "dur": 7.5,
+   "caption": "It is the red machine Full Frontal pilots in Mobile Suit Gundam Unicorn.",
+   "pan": [
+    [
+     0.06,
+     0.0,
+     0.81,
+     0.75
+    ],
+    [
+     0.2,
+     0.08,
+     0.95,
+     0.83
+    ]
+   ],
+   "part": "The kit"
+  },
+  {
+   "photo": "art-manual-rifle",
+   "dur": 7.5,
+   "caption": "It is styled after the red machines of Char Aznable, the Red Comet.",
+   "pan": [
+    [
+     0.03,
+     0.12,
+     0.78,
+     0.87
+    ],
+    [
+     0.2,
+     0.12,
+     0.95,
+     0.87
+    ]
+   ],
+   "part": "The kit"
+  },
+  {
+   "clip": "IMG_6096",
+   "ss": 18.2,
+   "t": 6.2,
+   "focus": 0.5,
+   "focus_y": 0.5,
+   "caption": "The kit comes with a beam rifle and a shield.",
+   "stabilise": true,
+   "part": "The kit"
+  },
+  {
+   "photo": "art-manual-hg",
+   "dur": 7,
+   "caption": "Its parts can also be used to customise HG kits.",
+   "pan": [
+    [
+     0.0,
+     0.08,
+     0.78,
+     0.86
+    ],
+    [
+     0.0,
+     0.02,
+     0.66,
+     0.68
+    ]
+   ],
+   "part": "The kit"
+  },
+  {
+   "clip": "IMG_6096",
+   "ss": 33,
+   "t": 5.6,
+   "focus": 0.5,
+   "focus_y": 0.5,
+   "caption": "I bought this one in Hong Kong, for about six Australian dollars.",
+   "stabilise": true,
+   "part": "The kit"
+  },
+  {
+   "clip": "IMG_6096",
+   "ss": 42.5,
+   "t": 6.8,
+   "focus": 0.5,
+   "focus_y": 0.5,
+   "caption": "It's a cheap kit, but the quality is good. Nearly all of it is moulded in one red.",
+   "stabilise": true,
+   "part": "The kit"
+  },
+  {
+   "clip": "IMG_6096",
+   "ss": 57.9,
+   "t": 6.2,
+   "focus": 0.5,
+   "focus_y": 0.5,
+   "caption": "My kid put it together plain, and it sat on my desk for a while.",
+   "stabilise": true,
+   "part": "The kit"
+  },
+  {
+   "clip": "IMG_6096",
+   "ss": 51.4,
+   "t": 6.4,
+   "focus": 0.5,
+   "focus_y": 0.5,
+   "caption": "Now I want to paint it further: a minimal build, by hand, adding only the missing colours.",
+   "stabilise": true,
+   "part": "The kit"
+  },
+  {
+   "photo": "DSC_0002",
+   "dur": 6,
+   "caption": "The kit's own red stays as the base colour.",
+   "crop": [
+    0.3,
+    0.2,
+    0.88,
+    0.69
+   ],
+   "part": "The kit"
+  },
+  {
+   "photo": "DSC_0005",
+   "dur": 7,
+   "caption": "At the end, a flat spray gives a matt finish, so it looks less like plastic.",
+   "crop": [
+    0.3,
+    0,
+    1,
+    0.7
+   ],
+   "part": "The kit"
+  },
+  {
+   "clip": "IMG_6099",
+   "ss": 0,
+   "t": 8,
+   "focus": 0.75,
+   "focus_y": 0.8,
+   "zoom": 1.3,
+   "caption": "First, a tidy-up. The leftover plastic is clipped away.",
+   "part": "Clean-up"
+  },
+  {
+   "clip": "IMG_6105",
+   "ss": 4.7,
+   "t": 9,
+   "follow": [
+    0.45,
+    0.4,
+    1.4
+   ],
+   "caption": "A sharp blade trims what is left.",
+   "part": "Clean-up"
+  },
+  {
+   "clip": "IMG_6109",
+   "ss": 2.7,
+   "t": 9,
+   "follow": [
+    0.6,
+    0.67,
+    1.4
+   ],
+   "caption": "Then a sanding stick smooths the marks.",
+   "part": "Clean-up"
+  },
+  {
+   "clip": "IMG_6110",
+   "ss": 0,
+   "t": 7,
+   "follow": [
+    0.42,
+    0.48,
+    1.4
+   ],
+   "part": "Clean-up"
+  },
+  {
+   "clip": "IMG_6116",
+   "ss": 0.7,
+   "t": 9,
+   "focus": 0.45,
+   "focus_y": 0.5,
+   "zoom": 1.25,
+   "caption": "One leg peg had been cut off, so a piece of sprue takes its place.",
+   "part": "Clean-up"
+  },
+  {
+   "clip": "IMG_6117",
+   "ss": 0,
+   "t": 6.5,
+   "focus": 0.55,
+   "focus_y": 0.5,
+   "zoom": 1.1,
+   "caption": "Plastic epoxy holds it. It came out pretty strong.",
+   "part": "Clean-up"
+  },
+  {
+   "clip": "IMG_6118",
+   "ss": 0,
+   "t": 5.8,
+   "focus": 0.5,
+   "focus_y": 0.5,
+   "caption": "Then it all comes apart, ready for paint.",
+   "stabilise": true,
+   "part": "Clean-up"
+  },
+  {
+   "clip": "IMG_6119",
+   "ss": 4,
+   "t": 8,
+   "focus": 0.5,
+   "focus_y": 0.5,
+   "caption": "The manual shows the colours to aim for. The gold lines will be the hard part.",
+   "stabilise": true,
+   "part": "Clean-up"
+  },
+  {
+   "photo": "IMG_6120",
+   "dur": 6.5,
+   "caption": "A primer helps the paint grip. This one is thinned a little.",
+   "crop": [
+    0,
+    0.25,
+    1,
+    1
+   ],
+   "part": "Primer"
+  },
+  {
+   "clip": "IMG_6121",
+   "ss": 4,
+   "t": 9,
+   "follow": [
+    0.52,
+    0.42,
+    1.4
+   ],
+   "caption": "Only the parts that will change colour are primed.",
+   "part": "Primer"
+  },
+  {
+   "clip": "IMG_6123",
+   "ss": 1,
+   "t": 9,
+   "follow": [
+    0.42,
+    0.45,
+    1.4
+   ],
+   "part": "Primer"
+  },
+  {
+   "clip": "IMG_6124",
+   "ss": 7,
+   "t": 9,
+   "follow": [
+    0.37,
+    0.46,
+    1.4
+   ],
+   "caption": "It is all done by hand, with a small brush.",
+   "part": "Primer"
+  },
+  {
+   "clip": "IMG_6125",
+   "ss": 19.7,
+   "t": 9,
+   "follow": [
+    0.42,
+    0.5,
+    1.4
+   ],
+   "part": "Primer"
+  },
+  {
+   "clip": "IMG_6127",
+   "ss": 5.3,
+   "t": 9,
+   "follow": [
+    0.27,
+    0.5,
+    1.4
+   ],
+   "caption": "If some goes over the edge, a toothpick lifts it off once dry.",
+   "part": "Primer"
+  },
+  {
+   "clip": "IMG_6130",
+   "ss": 6.7,
+   "t": 9,
+   "follow": [
+    0.27,
+    0.48,
+    1.4
+   ],
+   "part": "Primer"
+  },
+  {
+   "clip": "IMG_6132",
+   "ss": 9.5,
+   "t": 6.5,
+   "follow": [
+    0.35,
+    0.38,
+    1.4
+   ],
+   "part": "Primer"
+  },
+  {
+   "clip": "IMG_6133",
+   "ss": 2.3,
+   "t": 9,
+   "follow": [
+    0.39,
+    0.48,
+    1.4
+   ],
+   "part": "Primer"
+  },
+  {
+   "clip": "IMG_6139",
+   "ss": 2.7,
+   "t": 9,
+   "follow": [
+    0.35,
+    0.48,
+    1.4
+   ],
+   "part": "Primer"
+  },
+  {
+   "photo": "IMG_6143",
+   "dur": 6.5,
+   "caption": "White primer goes on the parts that will be white.",
+   "crop": [
+    0,
+    0.25,
+    1,
+    1
+   ],
+   "part": "Primer"
+  },
+  {
+   "clip": "IMG_6144",
+   "ss": 3.7,
+   "t": 9,
+   "follow": [
+    0.46,
+    0.45,
+    1.4
+   ],
+   "part": "Primer"
+  },
+  {
+   "clip": "IMG_6144",
+   "ss": 12.7,
+   "t": 9,
+   "follow": [
+    0.52,
+    0.42,
+    1.4
+   ],
+   "part": "Primer"
+  },
+  {
+   "clip": "IMG_6145",
+   "ss": 9.3,
+   "t": 9,
+   "follow": [
+    0.37,
+    0.5,
+    1.3
+   ],
+   "part": "Primer"
+  },
+  {
+   "clip": "IMG_6158",
+   "ss": 7,
+   "t": 9,
+   "follow": [
+    0.43,
+    0.5,
+    1.4
+   ],
+   "caption": "The shield gets a dark base too, with the edges cleaned up.",
+   "part": "Primer"
+  },
+  {
+   "clip": "IMG_6159",
+   "ss": 0,
+   "t": 6.5,
+   "follow": [
+    0.43,
+    0.42,
+    1.25
+   ],
+   "part": "Primer"
+  },
+  {
+   "photo": "IMG_6162",
+   "dur": 6.5,
+   "caption": "Red with a little brown makes Sinanju's deeper red.",
+   "crop": [
+    0,
+    0.25,
+    1,
+    1
+   ],
+   "part": "Red"
+  },
+  {
+   "clip": "IMG_6163",
+   "ss": 13.3,
+   "t": 9,
+   "follow": [
+    0.42,
+    0.45,
+    1.4
+   ],
+   "caption": "It covers the pale marks left by the clean-up.",
+   "part": "Red"
+  },
+  {
+   "clip": "IMG_6164",
+   "ss": 15.7,
+   "t": 9,
+   "follow": [
+    0.4,
+    0.42,
+    1.4
+   ],
+   "part": "Red"
+  },
+  {
+   "clip": "IMG_6167",
+   "ss": 15.7,
+   "t": 9,
+   "follow": [
+    0.37,
+    0.6,
+    1.4
+   ],
+   "caption": "Then the grey backpack turns red.",
+   "part": "Red"
+  },
+  {
+   "clip": "IMG_6167",
+   "ss": 26,
+   "t": 9,
+   "follow": [
+    0.34,
+    0.7,
+    1.4
+   ],
+   "part": "Red"
+  },
+  {
+   "clip": "IMG_6171",
+   "ss": 22,
+   "t": 9,
+   "follow": [
+    0.3,
+    0.38,
+    1.4
+   ],
+   "caption": "Three thin coats, with time to dry in between.",
+   "part": "Red"
+  },
+  {
+   "clip": "IMG_6174",
+   "ss": 22.7,
+   "t": 9,
+   "follow": [
+    0.3,
+    0.42,
+    1.4
+   ],
+   "part": "Red"
+  },
+  {
+   "photo": "IMG_6175",
+   "dur": 6.5,
+   "caption": "Next, black.",
+   "crop": [
+    0,
+    0.25,
+    1,
+    1
+   ],
+   "part": "Black"
+  },
+  {
+   "clip": "IMG_6177",
+   "ss": 14,
+   "t": 9,
+   "follow": [
+    0.37,
+    0.5,
+    1.4
+   ],
+   "caption": "Thin coats again, so the fine detail stays crisp.",
+   "part": "Black"
+  },
+  {
+   "clip": "IMG_6177",
+   "ss": 35.3,
+   "t": 9,
+   "follow": [
+    0.39,
+    0.45,
+    1.4
+   ],
+   "part": "Black"
+  },
+  {
+   "clip": "IMG_6178",
+   "ss": 0,
+   "t": 7,
+   "follow": [
+    0.42,
+    0.5,
+    1.25
+   ],
+   "caption": "One coat down.",
+   "part": "Black"
+  },
+  {
+   "clip": "IMG_6176",
+   "ss": 1.3,
+   "t": 9,
+   "follow": [
+    0.38,
+    0.3,
+    1.4
+   ],
+   "part": "Black"
+  },
+  {
+   "clip": "IMG_6180",
+   "ss": 4.3,
+   "t": 9,
+   "follow": [
+    0.34,
+    0.38,
+    1.4
+   ],
+   "part": "Black"
+  },
+  {
+   "clip": "IMG_6187",
+   "ss": 1.3,
+   "t": 9,
+   "follow": [
+    0.28,
+    0.42,
+    1.4
+   ],
+   "caption": "Then the black on the feet.",
+   "part": "Black"
+  },
+  {
+   "clip": "IMG_6189",
+   "ss": 6.3,
+   "t": 9,
+   "follow": [
+    0.37,
+    0.38,
+    1.4
+   ],
+   "caption": "The chest has the most black of all.",
+   "part": "Black"
+  },
+  {
+   "clip": "IMG_6191",
+   "ss": 6.3,
+   "t": 9,
+   "follow": [
+    0.4,
+    0.38,
+    1.4
+   ],
+   "part": "Black"
+  },
+  {
+   "clip": "IMG_6192",
+   "ss": 3.7,
+   "t": 9,
+   "follow": [
+    0.45,
+    0.38,
+    1.4
+   ],
+   "part": "Black"
+  },
+  {
+   "clip": "IMG_6192",
+   "ss": 24,
+   "t": 9,
+   "follow": [
+    0.35,
+    0.35,
+    1.4
+   ],
+   "part": "Black"
+  },
+  {
+   "photo": "IMG_6194",
+   "dur": 6.5,
+   "caption": "Silver for the small metal parts.",
+   "crop": [
+    0,
+    0.14,
+    1,
+    0.89
+   ],
+   "part": "Silver"
+  },
+  {
+   "clip": "IMG_6199",
+   "ss": 0.3,
+   "t": 6.5,
+   "follow": [
+    0.34,
+    0.42,
+    1.4
+   ],
+   "caption": "Even the eye gets a silver base.",
+   "part": "Silver"
+  },
+  {
+   "clip": "IMG_6200",
+   "ss": 12,
+   "t": 9,
+   "follow": [
+    0.39,
+    0.47,
+    1.4
+   ],
+   "part": "Silver"
+  },
+  {
+   "clip": "IMG_6203",
+   "ss": 17,
+   "t": 9,
+   "follow": [
+    0.32,
+    0.4,
+    1.4
+   ],
+   "part": "Silver"
+  },
+  {
+   "clip": "IMG_6205",
+   "ss": 6.3,
+   "t": 9,
+   "follow": [
+    0.36,
+    0.38,
+    1.4
+   ],
+   "part": "Silver"
+  },
+  {
+   "clip": "IMG_6206",
+   "ss": 10.3,
+   "t": 9,
+   "follow": [
+    0.32,
+    0.36,
+    1.4
+   ],
+   "part": "Silver"
+  },
+  {
+   "clip": "IMG_6209",
+   "ss": 4,
+   "t": 9,
+   "follow": [
+    0.38,
+    0.45,
+    1.4
+   ],
+   "caption": "Then the thrusters on the back.",
+   "part": "Silver"
+  },
+  {
+   "clip": "IMG_6210",
+   "ss": 0,
+   "t": 5.8,
+   "follow": [
+    0.5,
+    0.42,
+    1.2
+   ],
+   "part": "Silver"
+  },
+  {
+   "clip": "IMG_6215",
+   "ss": 3,
+   "t": 9,
+   "follow": [
+    0.3,
+    0.42,
+    1.4
+   ],
+   "part": "Silver"
+  },
+  {
+   "photo": "IMG_6216",
+   "dur": 6.5,
+   "caption": "Black and white mixed together make the grey.",
+   "crop": [
+    0,
+    0.25,
+    1,
+    1
+   ],
+   "part": "Grey"
+  },
+  {
+   "clip": "IMG_6217",
+   "ss": 3.3,
+   "t": 9,
+   "follow": [
+    0.41,
+    0.48,
+    1.4
+   ],
+   "part": "Grey"
+  },
+  {
+   "clip": "IMG_6219",
+   "ss": 18.3,
+   "t": 9,
+   "follow": [
+    0.43,
+    0.5,
+    1.4
+   ],
+   "caption": "Two coats were enough this time.",
+   "part": "Grey"
+  },
+  {
+   "clip": "IMG_6221",
+   "ss": 9.3,
+   "t": 9,
+   "follow": [
+    0.36,
+    0.52,
+    1.4
+   ],
+   "part": "Grey"
+  },
+  {
+   "clip": "IMG_6223",
+   "ss": 7,
+   "t": 9,
+   "follow": [
+    0.45,
+    0.4,
+    1.4
+   ],
+   "part": "Grey"
+  },
+  {
+   "clip": "IMG_6223",
+   "ss": 18,
+   "t": 6.5,
+   "follow": [
+    0.43,
+    0.38,
+    1.4
+   ],
+   "part": "Grey"
+  },
+  {
+   "clip": "IMG_6225",
+   "ss": 9,
+   "t": 9,
+   "follow": [
+    0.5,
+    0.4,
+    1.4
+   ],
+   "part": "Grey"
+  },
+  {
+   "clip": "IMG_6230",
+   "ss": 16.3,
+   "t": 9,
+   "follow": [
+    0.43,
+    0.48,
+    1.4
+   ],
+   "part": "Grey"
+  },
+  {
+   "photo": "IMG_6233",
+   "dur": 6.5,
+   "caption": "A clean white for the tubes and the wing tips.",
+   "crop": [
+    0,
+    0.25,
+    1,
+    1
+   ],
+   "part": "White"
+  },
+  {
+   "clip": "IMG_6234",
+   "ss": 73.7,
+   "t": 9,
+   "follow": [
+    0.4,
+    0.42,
+    1.3
+   ],
+   "part": "White"
+  },
+  {
+   "clip": "IMG_6235",
+   "ss": 8.3,
+   "t": 9,
+   "follow": [
+    0.45,
+    0.42,
+    1.3
+   ],
+   "part": "White"
+  },
+  {
+   "clip": "IMG_6236",
+   "ss": 18.3,
+   "t": 9,
+   "follow": [
+    0.45,
+    0.4,
+    1.4
+   ],
+   "part": "White"
+  },
+  {
+   "clip": "IMG_6239",
+   "ss": 4,
+   "t": 9,
+   "follow": [
+    0.5,
+    0.35,
+    1.4
+   ],
+   "caption": "The toothpick keeps the edges neat.",
+   "part": "White"
+  },
+  {
+   "clip": "IMG_6240",
+   "ss": 1,
+   "t": 9,
+   "follow": [
+    0.48,
+    0.4,
+    1.2
+   ],
+   "part": "White"
+  },
+  {
+   "clip": "IMG_6237",
+   "ss": 8.3,
+   "t": 9,
+   "follow": [
+    0.38,
+    0.45,
+    1.4
+   ],
+   "caption": "Tiny red markings bring the tubes to life.",
+   "part": "White"
+  },
+  {
+   "clip": "IMG_6238",
+   "ss": 1.3,
+   "t": 7,
+   "follow": [
+    0.48,
+    0.42,
+    1.2
+   ],
+   "part": "White"
+  },
+  {
+   "clip": "IMG_6241",
+   "ss": 6.7,
+   "t": 9,
+   "follow": [
+    0.34,
+    0.58,
+    1.4
+   ],
+   "caption": "A small white crest in the middle of the chest.",
+   "part": "White"
+  },
+  {
+   "clip": "IMG_6242",
+   "ss": 2,
+   "t": 9,
+   "follow": [
+    0.32,
+    0.42,
+    1.4
+   ],
+   "part": "White"
+  },
+  {
+   "clip": "IMG_6243",
+   "ss": 0,
+   "t": 6.5,
+   "follow": [
+    0.47,
+    0.5,
+    1.25
+   ],
+   "part": "White"
+  },
+  {
+   "photo": "IMG_6248",
+   "dur": 6.5,
+   "caption": "Now the slow part: the gold.",
+   "crop": [
+    0,
+    0.25,
+    1,
+    1
+   ],
+   "part": "Gold lines"
+  },
+  {
+   "clip": "IMG_6250",
+   "ss": 22.3,
+   "t": 9,
+   "follow": [
+    0.38,
+    0.42,
+    1.4
+   ],
+   "caption": "The gold lines are raised and bevelled, so they can be painted by hand.",
+   "part": "Gold lines"
+  },
+  {
+   "clip": "IMG_6250",
+   "ss": 39.7,
+   "t": 9,
+   "follow": [
+    0.36,
+    0.4,
+    1.4
+   ],
+   "caption": "MG and RG kits have the parts separated by colour. Here, the brush does that job.",
+   "part": "Gold lines"
+  },
+  {
+   "clip": "IMG_6251",
+   "ss": 23.3,
+   "t": 9,
+   "follow": [
+    0.36,
+    0.45,
+    1.4
+   ],
+   "part": "Gold lines"
+  },
+  {
+   "clip": "IMG_6251",
+   "ss": 38,
+   "t": 9,
+   "follow": [
+    0.36,
+    0.5,
+    1.4
+   ],
+   "caption": "It's doable, but it's not an easy feat. It takes patience.",
+   "part": "Gold lines"
+  },
+  {
+   "clip": "IMG_6252",
+   "ss": 4.3,
+   "t": 9,
+   "follow": [
+    0.24,
+    0.42,
+    1.4
+   ],
+   "caption": "One short stroke at a time.",
+   "part": "Gold lines"
+  },
+  {
+   "clip": "IMG_6255",
+   "ss": 11.7,
+   "t": 9,
+   "follow": [
+    0.42,
+    0.45,
+    1.4
+   ],
+   "part": "Gold lines"
+  },
+  {
+   "clip": "IMG_6257",
+   "ss": 2.7,
+   "t": 9,
+   "follow": [
+    0.4,
+    0.38,
+    1.4
+   ],
+   "caption": "Built plain, the kit is fine. Painting it accurately is the challenge.",
+   "part": "Gold lines"
+  },
+  {
+   "clip": "IMG_6259",
+   "ss": 2,
+   "t": 9,
+   "follow": [
+    0.36,
+    0.55,
+    1.4
+   ],
+   "part": "Gold lines"
+  },
+  {
+   "clip": "IMG_6261",
+   "ss": 0.7,
+   "t": 9,
+   "follow": [
+    0.34,
+    0.48,
+    1.4
+   ],
+   "part": "Gold lines"
+  },
+  {
+   "clip": "IMG_6264",
+   "ss": 3,
+   "t": 9,
+   "follow": [
+    0.32,
+    0.5,
+    1.4
+   ],
+   "part": "Gold lines"
+  },
+  {
+   "clip": "IMG_6266",
+   "ss": 3.3,
+   "t": 9,
+   "follow": [
+    0.42,
+    0.5,
+    1.25
+   ],
+   "caption": "The chest is done.",
+   "part": "Gold lines"
+  },
+  {
+   "clip": "IMG_6267",
+   "ss": 16.7,
+   "t": 9,
+   "follow": [
+    0.42,
+    0.6,
+    1.4
+   ],
+   "caption": "The same gold goes around the waist.",
+   "part": "Gold lines"
+  },
+  {
+   "clip": "IMG_6268",
+   "ss": 54.3,
+   "t": 9,
+   "follow": [
+    0.46,
+    0.52,
+    1.4
+   ],
+   "part": "Gold lines"
+  },
+  {
+   "clip": "IMG_6271",
+   "ss": 6.3,
+   "t": 9,
+   "follow": [
+    0.37,
+    0.5,
+    1.4
+   ],
+   "part": "Gold lines"
+  },
+  {
+   "clip": "IMG_6272",
+   "ss": 0,
+   "t": 8,
+   "follow": [
+    0.45,
+    0.45,
+    1.25
+   ],
+   "part": "Gold lines"
+  },
+  {
+   "clip": "IMG_6274",
+   "ss": 45,
+   "t": 9,
+   "follow": [
+    0.34,
+    0.48,
+    1.4
+   ],
+   "caption": "Then the cuffs.",
+   "part": "Gold lines"
+  },
+  {
+   "clip": "IMG_6275",
+   "ss": 21,
+   "t": 9,
+   "follow": [
+    0.44,
+    0.6,
+    1.4
+   ],
+   "part": "Gold lines"
+  },
+  {
+   "clip": "IMG_6282",
+   "ss": 11.3,
+   "t": 9,
+   "follow": [
+    0.35,
+    0.38,
+    1.4
+   ],
+   "part": "Gold lines"
+  },
+  {
+   "clip": "IMG_6282",
+   "ss": 43.7,
+   "t": 9,
+   "follow": [
+    0.47,
+    0.44,
+    1.4
+   ],
+   "part": "Gold lines"
+  },
+  {
+   "clip": "IMG_6288",
+   "ss": 29.7,
+   "t": 9,
+   "follow": [
+    0.52,
+    0.42,
+    1.4
+   ],
+   "part": "Gold lines"
+  },
+  {
+   "clip": "IMG_6289",
+   "ss": 0,
+   "t": 5.8,
+   "follow": [
+    0.5,
+    0.45,
+    1.25
+   ],
+   "part": "Gold lines"
+  },
+  {
+   "clip": "IMG_6309",
+   "ss": 45.7,
+   "t": 9,
+   "follow": [
+    0.37,
+    0.45,
+    1.4
+   ],
+   "caption": "And the little details on the skirt and legs.",
+   "part": "Gold lines"
+  },
+  {
+   "clip": "IMG_6310",
+   "ss": 78,
+   "t": 9,
+   "follow": [
+    0.36,
+    0.52,
+    1.4
+   ],
+   "part": "Gold lines"
+  },
+  {
+   "clip": "IMG_6316",
+   "ss": 53.7,
+   "t": 9,
+   "follow": [
+    0.4,
+    0.38,
+    1.4
+   ],
+   "part": "Gold lines"
+  },
+  {
+   "clip": "IMG_6318",
+   "ss": 15,
+   "t": 9,
+   "follow": [
+    0.46,
+    0.65,
+    1.4
+   ],
+   "part": "Gold lines"
+  },
+  {
+   "clip": "IMG_6319",
+   "ss": 24,
+   "t": 9,
+   "follow": [
+    0.36,
+    0.55,
+    1.4
+   ],
+   "part": "Gold lines"
+  },
+  {
+   "clip": "IMG_6320",
+   "ss": 0,
+   "t": 8,
+   "follow": [
+    0.6,
+    0.7,
+    1.25
+   ],
+   "part": "Gold lines"
+  },
+  {
+   "clip": "IMG_6328",
+   "ss": 11,
+   "t": 9,
+   "follow": [
+    0.24,
+    0.42,
+    1.4
+   ],
+   "caption": "The shield has the longest lines of all.",
+   "part": "The shield"
+  },
+  {
+   "clip": "IMG_6332",
+   "ss": 42.3,
+   "t": 9,
+   "follow": [
+    0.2,
+    0.45,
+    1.4
+   ],
+   "part": "The shield"
+  },
+  {
+   "clip": "IMG_6335",
+   "ss": 11.7,
+   "t": 9,
+   "follow": [
+    0.42,
+    0.5,
+    1.4
+   ],
+   "part": "The shield"
+  },
+  {
+   "clip": "IMG_6336",
+   "ss": 16.3,
+   "t": 9,
+   "follow": [
+    0.28,
+    0.42,
+    1.4
+   ],
+   "caption": "A toothpick tidies anything that wandered.",
+   "part": "The shield"
+  },
+  {
+   "clip": "IMG_6337",
+   "ss": 2,
+   "t": 9,
+   "follow": [
+    0.35,
+    0.48,
+    1.4
+   ],
+   "caption": "Then the emblem in the middle.",
+   "part": "The shield"
+  },
+  {
+   "clip": "IMG_6337",
+   "ss": 45.3,
+   "t": 9,
+   "follow": [
+    0.32,
+    0.48,
+    1.4
+   ],
+   "part": "The shield"
+  },
+  {
+   "clip": "IMG_6338",
+   "ss": 15.3,
+   "t": 9,
+   "follow": [
+    0.37,
+    0.3,
+    1.4
+   ],
+   "part": "The shield"
+  },
+  {
+   "clip": "IMG_6338",
+   "ss": 28.3,
+   "t": 9,
+   "follow": [
+    0.37,
+    0.35,
+    1.4
+   ],
+   "part": "The shield"
+  },
+  {
+   "clip": "IMG_6340",
+   "ss": 5,
+   "t": 9,
+   "follow": [
+    0.38,
+    0.35,
+    1.4
+   ],
+   "part": "The shield"
+  },
+  {
+   "clip": "IMG_6340",
+   "ss": 25.3,
+   "t": 9,
+   "follow": [
+    0.35,
+    0.34,
+    1.4
+   ],
+   "part": "The shield"
+  },
+  {
+   "clip": "IMG_6341",
+   "ss": 0.7,
+   "t": 9,
+   "follow": [
+    0.42,
+    0.42,
+    1.25
+   ],
+   "caption": "The shield is finished.",
+   "part": "The shield"
+  },
+  {
+   "photo": "IMG_6345",
+   "dur": 6.5,
+   "caption": "A dark wash goes into the panel lines.",
+   "crop": [
+    0,
+    0.25,
+    1,
+    1
+   ],
+   "part": "Finishing"
+  },
+  {
+   "clip": "IMG_6347",
+   "ss": 1.7,
+   "t": 9,
+   "follow": [
+    0.32,
+    0.28,
+    1.4
+   ],
+   "part": "Finishing"
+  },
+  {
+   "clip": "IMG_6356",
+   "ss": 26,
+   "t": 9,
+   "follow": [
+    0.46,
+    0.4,
+    1.4
+   ],
+   "hdr": true,
+   "part": "Finishing"
+  },
+  {
+   "clip": "IMG_6357",
+   "ss": 2.7,
+   "t": 6,
+   "follow": [
+    0.46,
+    0.42,
+    1.4
+   ],
+   "hdr": true,
+   "part": "Finishing"
+  },
+  {
+   "clip": "IMG_6365",
+   "ss": 23.3,
+   "t": 9,
+   "follow": [
+    0.38,
+    0.32,
+    1.4
+   ],
+   "hdr": true,
+   "part": "Finishing"
+  },
+  {
+   "photo": "IMG_6366",
+   "dur": 8,
+   "caption": "All the painted parts, up on toothpicks.",
+   "pan": [
+    [
+     0.0,
+     0.02,
+     0.85,
+     0.66
+    ],
+    [
+     0.1,
+     0.12,
+     0.95,
+     0.76
+    ]
+   ],
+   "part": "Finishing"
+  },
+  {
+   "photo": "IMG_6368",
+   "dur": 6.5,
+   "caption": "A flat clear coat protects the paint and softens the shine.",
+   "crop": [
+    0,
+    0.2,
+    1,
+    0.95
+   ],
+   "part": "Finishing"
+  },
+  {
+   "clip": "IMG_6370",
+   "ss": 7,
+   "t": 5.5,
+   "focus": 0.5,
+   "focus_y": 0.5,
+   "hdr": true,
+   "caption": "Then outside to airbrush and dry.",
+   "stabilise": true,
+   "part": "Finishing"
+  },
+  {
+   "photo": "IMG_6371",
+   "dur": 6.5,
+   "caption": "One last colour: a bright green for the eye.",
+   "crop": [
+    0,
+    0.1,
+    1,
+    0.85
+   ],
+   "part": "Finishing"
+  },
+  {
+   "clip": "IMG_6372",
+   "ss": 9.7,
+   "t": 9,
+   "focus": 0.45,
+   "focus_y": 0.75,
+   "zoom": 1.7,
+   "hdr": true,
+   "part": "Finishing"
+  },
+  {
+   "clip": "IMG_6373",
+   "ss": 14.3,
+   "t": 9,
+   "focus": 0.45,
+   "focus_y": 0.75,
+   "zoom": 1.7,
+   "hdr": true,
+   "part": "Finishing"
+  },
+  {
+   "photo": "IMG_6374",
+   "dur": 9,
+   "caption": "Every part, painted and ready.",
+   "pan": [
+    [
+     0.02,
+     0.06,
+     0.98,
+     0.47
+    ],
+    [
+     0.02,
+     0.42,
+     0.98,
+     0.83
+    ]
+   ],
+   "part": "Assembly"
+  },
+  {
+   "clip": "IMG_6375",
+   "ss": 19.4,
+   "t": 8,
+   "focus": 0.5,
+   "focus_y": 0.5,
+   "zoom": 1.15,
+   "hdr": true,
+   "caption": "Now it all goes back together.",
+   "part": "Assembly"
+  },
+  {
+   "clip": "IMG_6379",
+   "ss": 2.4,
+   "t": 7,
+   "focus": 0.45,
+   "focus_y": 0.5,
+   "zoom": 1.1,
+   "hdr": true,
+   "part": "Assembly"
+  },
+  {
+   "clip": "IMG_6380",
+   "ss": 1.5,
+   "t": 6,
+   "focus": 0.5,
+   "focus_y": 0.5,
+   "zoom": 1.1,
+   "hdr": true,
+   "part": "Assembly"
+  },
+  {
+   "clip": "IMG_6381",
+   "ss": 1.4,
+   "t": 8,
+   "focus": 0.47,
+   "focus_y": 0.5,
+   "zoom": 1.1,
+   "hdr": true,
+   "part": "Assembly"
+  },
+  {
+   "clip": "IMG_6382",
+   "ss": 21.6,
+   "t": 8,
+   "focus": 0.45,
+   "focus_y": 0.4,
+   "zoom": 1.15,
+   "hdr": true,
+   "part": "Assembly"
+  },
+  {
+   "clip": "IMG_6382",
+   "ss": 42.6,
+   "t": 4.2,
+   "focus": 0.5,
+   "focus_y": 0.5,
+   "zoom": 1.1,
+   "hdr": true,
+   "part": "Assembly"
+  },
+  {
+   "clip": "IMG_6383",
+   "ss": 2.4,
+   "t": 8,
+   "focus": 0.45,
+   "focus_y": 0.45,
+   "zoom": 1.1,
+   "hdr": true,
+   "part": "Assembly"
+  },
+  {
+   "clip": "IMG_6383",
+   "ss": 35.5,
+   "t": 6.5,
+   "focus": 0.48,
+   "focus_y": 0.5,
+   "hdr": true,
+   "part": "Assembly"
+  },
+  {
+   "clip": "IMG_6384",
+   "ss": 22,
+   "t": 9,
+   "focus": 0.45,
+   "focus_y": 0.55,
+   "hdr": true,
+   "part": "Assembly"
+  },
+  {
+   "clip": "IMG_6385",
+   "ss": 2.4,
+   "t": 8,
+   "focus": 0.52,
+   "focus_y": 0.5,
+   "zoom": 1.05,
+   "hdr": true,
+   "part": "Assembly"
+  },
+  {
+   "clip": "IMG_6385",
+   "ss": 25.5,
+   "t": 6,
+   "focus": 0.48,
+   "focus_y": 0.5,
+   "zoom": 1.05,
+   "hdr": true,
+   "part": "Assembly"
+  },
+  {
+   "clip": "IMG_6387",
+   "ss": 0,
+   "t": 5.8,
+   "focus": 0.5,
+   "focus_y": 0.5,
+   "hdr": true,
+   "caption": "All done!",
+   "stabilise": true,
+   "blur": [
+    [
+     0,
+     0,
+     0.24,
+     0.19
+    ]
+   ],
+   "part": "All done"
+  },
+  {
+   "clip": "IMG_6386",
+   "ss": 0.2,
+   "t": 7.5,
+   "focus": 0.5,
+   "focus_y": 0.5,
+   "hdr": true,
+   "stabilise": true,
+   "part": "All done"
+  },
+  {
+   "clip": "IMG_6388",
+   "ss": 2.4,
+   "t": 7.8,
+   "focus": 0.5,
+   "focus_y": 0.5,
+   "hdr": true,
+   "stabilise": true,
+   "part": "All done"
+  },
+  {
+   "photo": "DSC_0006",
+   "dur": 7.5,
+   "caption": "Looking back, the white is a bit messy, and too translucent.",
+   "part": "All done"
+  },
+  {
+   "photo": "DSC_0003",
+   "dur": 7,
+   "caption": "The wash was too subtle as a panel liner.",
+   "part": "All done"
+  },
+  {
+   "photo": "DSC_0008",
+   "dur": 8,
+   "caption": "A bit lazy of me: I didn't scribe the lines or use Tamiya enamel panel liner.",
+   "part": "All done"
+  },
+  {
+   "photo": "DSC_0001",
+   "dur": 7,
+   "caption": "The kit is cheap, and it's easy to build plain.",
+   "part": "All done"
+  },
+  {
+   "photo": "DSC_0002",
+   "dur": 7,
+   "caption": "Building it properly takes a lot more patience and work.",
+   "part": "All done"
+  },
+  {
+   "photo": "DSC_0004",
+   "dur": 9,
+   "caption": "Removing the seams, which I didn't do, and painting all the missing colours is quite a challenge.",
+   "part": "All done"
+  },
+  {
+   "clip": "IMG_6389",
+   "ss": 2,
+   "t": 10,
+   "focus": 0.5,
+   "focus_y": 0.5,
+   "hdr": true,
+   "caption": "Other SD EX-Standard kits are much the same.",
+   "part": "All done"
+  },
+  {
+   "clip": "IMG_6389",
+   "ss": 11.2,
+   "t": 12,
+   "focus": 0.5,
+   "focus_y": 0.5,
+   "hdr": true,
+   "caption": "Please comment if you have any suggestions to do this job better.",
+   "part": "All done"
+  },
+  {
+   "clip": "IMG_6389",
+   "ss": 22.4,
+   "t": 15.5,
+   "focus": 0.5,
+   "focus_y": 0.5,
+   "hdr": true,
+   "caption": "If you're interested in this video, please subscribe for more model building and toy repair videos.",
+   "part": "All done"
+  }
+ ],
+ "bgm": {
+  "main": {
+   "track": "/Users/devon/Downloads/toy repair/bgm/cafe/Musicas Para O Dia a Dia - Café e Leitura.mp3",
+   "start": 2017.26,
+   "length": 1164.9,
+   "seed": 158375
+  }
+ }
+}

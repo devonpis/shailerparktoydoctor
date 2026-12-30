@@ -45,7 +45,9 @@ Shot fields:
                  ("labels" to change) with the thumbnail's badge style.
                  "badge_y": [before, after] moves the badges: the top of each one as a
                  fraction of its own half, when a badge would cover the face.
-                 Takes caption, dur and zoom like a photo.
+                 "hdr": ["after"] lists the sides taken from an iPhone HDR clip.
+                 Takes caption, dur, zoom and zoom_amount like a photo; only the two
+                 pictures zoom, the dividing line and the badges stay still.
   caption        one sentence ("" or missing = no caption)
   caption_y      Short: height of the caption's middle (default 0.73); only for a shot where
                  the usual place would hide the thing to look at
@@ -66,6 +68,13 @@ Shot fields:
                  clip: the same, cut out first (e.g. to leave a person or a wall out)
   pan            photo: [[x0, y0, x1, y1], [x0, y0, x1, y1]]: a slow camera move from the first
                  part of the photo to the second (instead of the zoom)
+  move           clip: the same slow camera move as "pan", on a moving picture: a push-in when the
+                 second box is smaller, a glide when it is the same size. Replaces crop/focus/fit/level
+  extend         clip with "move": [left, right, trim]: carry a plain wall and table on past the sides
+                 of an upright clip, so a whole toy fits a landscape frame. left and right are how much
+                 to add, trim is how much of each edge to replace (all fractions of the clip's width).
+                 The added sides fade into shadow, like a soft spotlight on the toy.
+                 The "move" boxes may then go below 0 and above 1 in x. Plain backgrounds only
   circle         photo: [cx, cy, rx, ry] fractions of the output frame: a red ring fades in
                  around the part to look at and moves with the zoom
   blur           list of [x0, y0, x1, y1] boxes (fractions of the output frame) to blur,
@@ -77,6 +86,17 @@ Shot fields:
                  (minus = anticlockwise); zooms in just enough to hide the corners
   soft           [cx, cy, rx, ry] (fractions of the output frame): keep this oval sharp and
                  softly blur the rest, like a shallow camera focus
+  grade          [gamma, contrast, saturation, cool]: gentle colour correction, e.g.
+                 [1.12, 1.04, 0.95, 0.05] for a dim, yellow workshop clip (1, 1, 1, 0 = no change;
+                 cool 0.05 takes out some yellow; an optional fifth number turns the colours by that
+                 many degrees, to match the same toy between two cameras). Never use it to make a before/after look better
+  hdr            clip: true = an iPhone HDR clip (ffprobe shows arib-std-b67): use the normal colours
+                 the phone shows. Without this, reds go orange and the picture looks washed out.
+                 It needs no "grade"
+  stabilise      clip: true = take the hand shake out (crops in slightly)
+  follow         clip: [x, y, zoom]: hold the part being worked on still on the screen while the hands
+                 drift (follow_part.py). x, y = where it is at "ss" (steady_sections.py prints it),
+                 zoom 1.25 to 1.6. Replaces crop/focus/zoom; don't combine it with "move"
   sound_t        with sound: keep only the first N seconds of it (e.g. someone speaks later)
   sound          clip: true = keep the clip's own sound (a talking toy), levelled, with the
                  music turned down to a quarter under it. The clip then plays at normal speed.
@@ -89,13 +109,16 @@ Shot fields:
                  "t", then slow down (to 0.5x), and only then hold the last frame.
 """
 import argparse
+import atexit
 import json
 import math
 import os
 import random
+import shutil
 import subprocess
 import sys
 import tempfile
+import time
 
 from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
 
@@ -110,6 +133,13 @@ READ_CPS = 16
 VO_LEAD, VO_TAIL = 0.35, 0.75   # silence before a shot's line, and after it before the cut
 VO_PAD = (0.08, 0.15)           # kept around each voiceover piece
 VO_GAP = 0.25                   # between pieces of one line
+
+
+def work_dir(prefix):
+    """Temporary folder that is deleted when the build ends (they once filled 18 GB)."""
+    path = tempfile.mkdtemp(prefix=prefix)
+    atexit.register(shutil.rmtree, path, ignore_errors=True)
+    return path
 
 
 def run(cmd):
@@ -237,11 +267,14 @@ def photo_comp(src, out, W, H, fit=None, focus=0.5, focus_y=0.5, rotate=0, crop=
     bg.save(out, quality=95)
 
 
-def split_picture(folder, name, crop, tmp):
+def split_picture(folder, name, crop, tmp, hdr=False):
     if "@" in name:
         clip, t = name.rsplit("@", 1)
         frame = os.path.join(tmp, f"frame-{clip}-{t}.png")
-        run([FFMPEG, "-nostdin", "-v", "error", "-y", "-ss", t, "-i", find(folder, clip),
+        src = find(folder, clip)
+        if hdr:
+            src, t = natural(src, float(t), 0.5, tmp, f"split-{clip}-{t}"), "0"
+        run([FFMPEG, "-nostdin", "-v", "error", "-y", "-ss", t, "-i", src,
              "-frames:v", "1", frame])
         im = Image.open(frame).convert("RGB")
     else:
@@ -279,28 +312,45 @@ def split_badge(canvas, text, x, top, pw, after, k):
     canvas.alpha_composite(layer, (bx, max(0, top - m)))
 
 
-def split_comp(folder, spec, out, W, H, vertical, tmp):
-    """Before/after slide: two pictures side by side (stacked in a Short), each
-    cropped to fill its half, with a BEFORE / AFTER badge."""
+def split_frames(folder, spec, out, W, H, D, direction, amount, vertical, tmp):
+    """Before/after slide: two pictures side by side (stacked in a Short), each cropped to
+    fill its half and zoomed inside it. The line and the BEFORE / AFTER badges stay still."""
     k = W / (1080 if vertical else 1920)
     line = max(4, round(8 * k))
     pw, ph = (W, (H - line) // 2) if vertical else ((W - line) // 2, H)
-    S = Image.new("RGB", (W, H), "white")
+    base = Image.new("RGB", (W, H), "white")
+    badges = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     labels = spec.get("labels", ["BEFORE", "AFTER"])
+    big = 1 if direction == "none" else 1.2  # larger than the frame, so zooming in stays sharp
+    pics = []
     for n, key in enumerate(("before", "after")):
-        im = split_picture(folder, spec[key], spec.get(f"{key}_crop"), tmp)
-        im = ImageOps.fit(im, (pw, ph), Image.LANCZOS)
+        im = split_picture(folder, spec[key], spec.get(f"{key}_crop"), tmp, key in spec.get("hdr", []))
+        im = ImageOps.fit(im, (round(pw * big), round(ph * big)), Image.LANCZOS)
         x, y = (0, n * (ph + line)) if vertical else (n * (pw + line), 0)
-        S.paste(im, (x, y))
-    S = S.convert("RGBA")
-    for n in range(2):
-        x, y = (0, n * (ph + line)) if vertical else (n * (pw + line), 0)
+        pics.append((im, x, y))
         # Top badge of a Short sits below the Shorts header.
         top = y + round((300 if vertical and n == 0 else 50) * k)
         if spec.get("badge_y"):  # height of each badge in its own half
             top = round(((ph + line) * n if vertical else 0) + spec["badge_y"][n] * ph)
-        split_badge(S, labels[n].upper(), x, top, pw, after=n == 1, k=k * (1.3 if vertical else 1))
-    S.convert("RGB").save(out, quality=95)
+        split_badge(badges, labels[n].upper(), x, top, pw, after=n == 1, k=k * (1.3 if vertical else 1))
+    n = max(1, round(D * FPS))
+    p = subprocess.Popen([FFMPEG, "-nostdin", "-v", "error", "-y", "-f", "rawvideo",
+                          "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "pipe:0",
+                          "-c:v", "libx264", "-preset", "veryfast", "-crf", "12",
+                          "-pix_fmt", "yuv444p", out], stdin=subprocess.PIPE)
+    for i in range(n):
+        u = 0 if direction == "none" else i / max(1, n - 1)
+        z = 1 + amount * (1 - u if direction == "out" else u)
+        for im, x, y in pics:
+            bw, bh = im.width / z, im.height / z
+            x0, y0 = (im.width - bw) / 2, (im.height - bh) / 2
+            base.paste(im.transform((pw, ph), Image.EXTENT, (x0, y0, x0 + bw, y0 + bh), Image.BICUBIC), (x, y))
+        frame = base.copy()
+        frame.paste(badges, (0, 0), badges)
+        p.stdin.write(frame.tobytes())
+    p.stdin.close()
+    if p.wait():
+        raise SystemExit("ffmpeg failed while writing before/after frames")
 
 
 def zoom_frames(comp, out, W, H, D, direction, amount, circle=None):
@@ -415,6 +465,87 @@ def frame_filter(w, h, W, H, shot, vertical):
             f"[bg][fg]overlay=(W-w)/2:(H-h)/2,setsar=1")
 
 
+def side_shade(w, h, left, right, cut):
+    """See-through picture that darkens the sides added by "extend" towards black."""
+    path = os.path.join(tempfile.gettempdir(), f"repairvid-shade-{w}-{h}-{left}-{right}-{cut}.png")
+    if not os.path.exists(path):
+        full, reach, inner = w + left + right, 0.62 * w, 0.06 * w
+        row = Image.new("L", (full, 1))
+        for x in range(full):
+            d = max(left + cut + inner - x, x - (left + w - cut - inner), 0) / reach
+            d = min(1, d)
+            row.putpixel((x, 0), round(255 * d * d * (3 - 2 * d)))
+        img = Image.new("RGBA", (full, h), (0, 0, 0, 255))
+        img.putalpha(row.resize((full, h)))
+        img.save(path)
+    return path
+
+
+def move_filter(w, h, W, H, shot, D):
+    """Filter chain for a clip's "move": the view glides from box one to box two, with sub-pixel
+    sampling so a slow move doesn't judder. Boxes are trimmed to the frame's shape (no stretching)."""
+    turn = shot.get("rotate", 0)
+    pre = {0: "", 90: "transpose=1,", 180: "hflip,vflip,", 270: "transpose=2,"}[turn]
+    if turn in (90, 270):
+        w, h = h, w
+    left = 0
+    if "extend" in shot:
+        el, er, trim = shot["extend"]
+        left, right, cut = (round(v * w / 2) * 2 for v in (el, er, trim))
+        side = "gblur=sigma=12:sigmaV=3,crop=2:ih:15:0"
+        pre += (f"format=yuv444p,crop={w - 2 * cut}:{h}:{cut}:0,split=3[xa][xl][xr];"
+                f"[xl]crop=32:{h}:0:0,{side},scale={left + cut}:{h}[xm];"
+                f"[xr]crop=32:{h}:{w - 2 * cut - 32}:0,{side},scale={right + cut}:{h}[xn];"
+                f"[xm][xa][xn]hstack=3[xh];movie={side_shade(w, h, left, right, cut)}[xs];"
+                f"[xh][xs]overlay=0:0:format=yuv444,")
+    full_w = w + (left + right if "extend" in shot else 0)
+
+    def box(c):
+        bw = min((c[2] - c[0]) * w, (c[3] - c[1]) * h * W / H)
+        bh = bw * H / W
+        x = min(max(0, (c[0] + c[2]) / 2 * w + left - bw / 2), full_w - bw)
+        y = min(max(0, (c[1] + c[3]) / 2 * h - bh / 2), h - bh)
+        return x, y, x + bw, y + bh
+    a, b = map(box, shot["move"])
+    # Keep only the part both boxes need, large enough for the frame.
+    ux, uy = math.floor(min(a[0], b[0]) / 2) * 2, math.floor(min(a[1], b[1]) / 2) * 2
+    uw = min(full_w - ux, math.ceil((max(a[2], b[2]) - ux) / 2) * 2)
+    uh = min(h - uy, math.ceil((max(a[3], b[3]) - uy) / 2) * 2)
+    k = max(1, W / uw, H / uh)
+    sw, sh = math.ceil(uw * k / 2) * 2, math.ceil(uh * k / 2) * 2
+    f = f"clip((on/{max(1, round(D * FPS) - 1)}-0.05)/0.9,0,1)"
+    f = f"({f}*{f}*(3-2*{f}))"  # ease in and out
+
+    def at(n, off, scale):
+        return f"'({a[n] - off:.3f}+({b[n] - a[n]:.3f})*{f})*{scale:.6f}'"
+    x0, x1 = at(0, ux, sw / uw), at(2, ux, sw / uw)
+    y0, y1 = at(1, uy, sh / uh), at(3, uy, sh / uh)
+    return (f"{pre}crop={uw}:{uh}:{ux}:{uy},scale={sw}:{sh},format=yuv444p,"
+            f"perspective=x0={x0}:y0={y0}:x1={x1}:y1={y0}:x2={x0}:y2={y1}:x3={x1}:y3={y1}:"
+            f"interpolation=cubic:sense=source:eval=frame,scale={W}:{H},setsar=1")
+
+
+def steady(src, ss, t, tmp, tag):
+    """The wanted part of a clip with the hand shake taken out."""
+    cut, trf, out = (os.path.join(tmp, f"{k}{tag}.{e}") for k, e in (("k", "mkv"), ("k", "trf"), ("y", "mkv")))
+    keep = ["-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "10"]
+    run([FFMPEG, "-nostdin", "-v", "error", "-y", "-ss", f"{ss:.3f}", "-t", f"{t:.3f}", "-i", src, *keep, cut])
+    run([FFMPEG, "-nostdin", "-v", "error", "-y", "-i", cut, "-vf",
+         f"vidstabdetect=shakiness=6:accuracy=15:result={trf}", "-an", "-f", "null", "-"])
+    run([FFMPEG, "-nostdin", "-v", "error", "-y", "-i", cut, "-vf",
+         f"vidstabtransform=input={trf}:smoothing=40:optzoom=1:interpol=bicubic", *keep, out])
+    return out
+
+
+def natural(src, ss, t, tmp, tag):
+    """The wanted part of an iPhone HDR clip in normal colours, converted by macOS itself,
+    so it looks the way the phone shows it."""
+    out = os.path.join(tmp, f"n{tag}.mp4")
+    run(["/usr/bin/avconvert", "--preset", "Preset1920x1080", "--source", src, "--output", out, "--replace",
+         "--start", f"{ss:.3f}", "--duration", f"{t:.3f}"])
+    return out
+
+
 def render_shot(job, shot, i, W, H, vertical, tmp, crf, preset):
     folder = os.path.expanduser(job["folder"])
     cap = shot.get("caption", "")
@@ -455,15 +586,23 @@ def render_shot(job, shot, i, W, H, vertical, tmp, crf, preset):
             raise SystemExit(f"shot {i}: zoom {zoom!r} differs from the video's photo_zoom "
                              f"{direction!r}; keep one direction per video")
         if "split" in shot:
-            split_comp(folder, shot["split"], comp, W, H, vertical, tmp)
+            raw = os.path.join(tmp, f"z{tag}.mp4")
+            split_frames(folder, shot["split"], raw, W, H, D, zoom,
+                         shot.get("zoom_amount", job.get("zoom_amount", 0.08)), vertical, tmp)
             src = shot["split"]["before"] + " | " + shot["split"]["after"]
         else:
             src = find(folder, shot["photo"])
+            if src.lower().endswith(".heic"):
+                jpg = os.path.join(tmp, f"h{tag}.jpg")
+                run(["/usr/bin/sips", "-s", "format", "jpeg", "-s", "formatOptions", "95", src, "--out", jpg])
+                src = jpg
             big = 1 if zoom == "none" else 1.2
             photo_comp(src, comp, round(W * big), round(H * big), fit=shot.get("fit"),
                        focus=shot.get("focus", 0.5), focus_y=shot.get("focus_y", 0.5),
                        rotate=shot.get("rotate", 0), crop=shot.get("crop"))
-        if "pan" in shot:
+        if "split" in shot:
+            inputs += ["-i", raw]
+        elif "pan" in shot:
             raw = os.path.join(tmp, f"z{tag}.mp4")
             pan_frames(src, raw, W, H, D, *shot["pan"], rotate=shot.get("rotate", 0))
             inputs += ["-i", raw]
@@ -475,7 +614,9 @@ def render_shot(job, shot, i, W, H, vertical, tmp, crf, preset):
             zoom_frames(comp, raw, W, H, D, zoom,
                         shot.get("zoom_amount", job.get("zoom_amount", 0.08)), shot.get("circle"))
             inputs += ["-i", raw]
-        chain = f"[0:v]scale={W}:{H},setsar=1,format=yuv420p[v0]"
+        # Photos arrive in the old colour standard and clips in the HD one; use HD for both.
+        chain = (f"[0:v]scale={W}:{H}:in_color_matrix=bt601:out_color_matrix=bt709:out_range=tv,"
+                 f"setsar=1,format=yuv420p[v0]")
         info = {"src": os.path.basename(src)}
     else:
         src = find(folder, shot["clip"])
@@ -494,11 +635,30 @@ def render_shot(job, shot, i, W, H, vertical, tmp, crf, preset):
         if D < need - 0.01 and vo_need(shot):
             hold = f",tpad=stop_mode=clone:stop_duration={need - D:.3f}"
             D = need
-        inputs += ["-ss", f"{ss:.3f}", "-t", f"{t:.3f}", "-i", src]
+        use, at = src, ss
+        if shot.get("hdr"):
+            use, at = natural(src, ss, t, tmp, tag), 0
+        if shot.get("stabilise"):
+            use, at = steady(use, at, t, tmp, tag), 0
+        if "follow" in shot:
+            held = os.path.join(tmp, f"o{tag}.mp4")
+            run([sys.executable, "-I", os.path.join(HERE, "follow_part.py"), use, str(at), str(t),
+                 *map(str, shot["follow"]), str(W), str(H), held])
+            use, at, w, h = held, 0, W, H
+        inputs += ["-ss", f"{at:.3f}", "-t", f"{t:.3f}", "-i", use]
+        view = (move_filter(w, h, W, H, shot, D) if "move" in shot
+                else frame_filter(w, h, W, H, shot, vertical))
         chain = (f"[0:v]setpts=(PTS-STARTPTS)/{speed:.4f},fps={FPS}{hold},"
-                 f"{frame_filter(w, h, W, H, shot, vertical)},format=yuv420p[v0]")
+                 f"{view},"
+                 f"format=yuv420p[v0]")
         info = {"src": os.path.basename(src), "ss": ss, "t": round(t, 2), "speed": round(speed, 2)}
     last = "[v0]"
+    if "grade" in shot:
+        g, con, sat, cool, *turn = shot["grade"]
+        chain += (f";{last}eq=gamma={g}:contrast={con}:saturation={sat},"
+                  f"colorbalance=rm={-cool}:bm={cool}:rh={-cool / 2}:bh={cool / 2},"
+                  f"{f'hue=h={turn[0]},' if turn else ''}format=yuv420p[vg]")
+        last = "[vg]"
     # Privacy blur: boxes as [x0, y0, x1, y1] fractions of the output frame
     # (computer screens, labels, anything personal). Static for the whole shot,
     # so make each box cover everywhere the thing moves to.
@@ -547,6 +707,8 @@ def render_shot(job, shot, i, W, H, vertical, tmp, crf, preset):
                   f"fade=t=out:st={max(0, D - FADE):.3f}:d={FADE}:alpha=1[c];"
                   f"{last}[c]overlay=(W-w)/2:{y}:format=auto,format=yuv420p[v1]")
         last = "[v1]"
+    chain += f";{last}setparams=range=tv:color_primaries=bt709:color_trc=bt709:colorspace=bt709[vz]"
+    last = "[vz]"
     run([FFMPEG, "-nostdin", "-v", "error", "-y", *inputs, "-filter_complex", chain,
          "-map", last, "-an", "-t", f"{D:.3f}", "-r", str(FPS),
          "-c:v", "libx264", "-preset", preset, "-crf", str(crf), "-pix_fmt", "yuv420p", out])
@@ -560,11 +722,20 @@ def render_shot(job, shot, i, W, H, vertical, tmp, crf, preset):
     return out, D, info
 
 
+def drop_old_shots(days=7):
+    """Delete saved shots that no build has used for a week."""
+    cache = os.path.join(tempfile.gettempdir(), "repairvid-shots")
+    if not os.path.isdir(cache):
+        return
+    for e in list(os.scandir(cache)):
+        if e.is_file() and e.stat().st_mtime < time.time() - days * 86400:
+            os.remove(e.path)
+
+
 def cached_shot(job, shot, i, W, H, vertical, tmp, crf, preset):
     """render_shot, but a shot that hasn't changed since an earlier build is reused.
     The key covers the shot, the size and quality, its source files and this script."""
     import hashlib
-    import shutil
     folder = os.path.expanduser(job["folder"])
     names = []
     for s in [shot, *shot.get("montage", [])]:
@@ -582,6 +753,8 @@ def cached_shot(job, shot, i, W, H, vertical, tmp, crf, preset):
     if os.path.exists(video) and os.path.exists(meta):
         with open(meta) as f:
             D, info = json.load(f)
+        os.utime(video)  # still in use: see drop_old_shots
+        os.utime(meta)
         return video, D, info
     path, D, info = render_shot(job, shot, i, W, H, vertical, tmp, crf, preset)
     shutil.copy(path, video)
@@ -680,7 +853,8 @@ def looped_track(track, length, tmp):
 
 
 def build(job, job_path, key, shots, W, H, vertical, out, final, lufs):
-    tmp = tempfile.mkdtemp(prefix="repairvid-")
+    drop_old_shots()
+    tmp = work_dir(prefix="repairvid-")
     crf, preset = (18, "medium") if final else (23, "veryfast")
     parts, index, t0 = [], [], 0.0
     dis = job.get("dissolve", 0)
@@ -702,6 +876,10 @@ def build(job, job_path, key, shots, W, H, vertical, out, final, lufs):
     if abs(total - t0) > 0.2:
         raise SystemExit(f"shots add up to {t0:.2f}s but the video is {total:.2f}s")
     add_sound(job, job_path, key, shots, index, silent, total, out, lufs, tmp)
+
+
+# Tells players the picture is in the HD colour standard (no re-encode).
+HD_LABEL = ["-bsf:v", "h264_metadata=colour_primaries=1:transfer_characteristics=1:matrix_coefficients=1"]
 
 
 def add_sound(job, job_path, key, shots, index, silent, total, out, lufs, tmp):
@@ -736,7 +914,7 @@ def add_sound(job, job_path, key, shots, index, silent, total, out, lufs, tmp):
     run([FFMPEG, "-nostdin", "-v", "error", "-y", "-i", silent,
          "-ss", str(p["start"]), "-t", f"{total:.2f}", "-i", music, *vo_in,
          "-filter_complex", graph, "-map", "0:v", "-map", "[a]",
-         "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
+         "-c:v", "copy", *HD_LABEL, "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
          "-t", f"{total:.2f}", "-movflags", "+faststart", out])
     with open(os.path.splitext(out)[0] + ".index.json", "w") as f:
         json.dump({"length": round(total, 2), "bgm": p, "shots": index}, f, indent=2, ensure_ascii=False)
@@ -879,7 +1057,7 @@ def join_dissolve(parts, W, H, d, out, crf, preset):
 
 def sheet(video, out):
     idx = json.load(open(os.path.splitext(video)[0] + ".index.json"))
-    tmp = tempfile.mkdtemp(prefix="sheet-")
+    tmp = work_dir(prefix="sheet-")
     frames = []
     for s in idx["shots"]:
         f = os.path.join(tmp, f"{s['shot']:03d}.jpg")
@@ -903,16 +1081,16 @@ def sheet(video, out):
 
 def storyboard(job, shots, vertical, out):
     """Every shot small, with its real crop, blur and caption, before the full build:
-    photos at the end of their zoom, clips at their start, middle and end."""
+    photos at the end of their zoom (a pan at both ends), clips at their start, middle and end."""
     from concurrent.futures import ThreadPoolExecutor
     W, H = (360, 640) if vertical else (640, 360)
-    tmp = tempfile.mkdtemp(prefix="story-")
+    tmp = work_dir(prefix="story-")
 
     def one(a):
         i, shot = a
         path, D, info = cached_shot(job, shot, i, W, H, vertical, tmp, 20, "veryfast")
         ims = []
-        for f in ((0.12, 0.5, 0.88) if "clip" in shot else (0.88,)):
+        for f in ((0.12, 0.5, 0.88) if "clip" in shot else (0.12, 0.88) if "pan" in shot else (0.88,)):
             jpg = os.path.join(tmp, f"{i}-{f}.jpg")
             run([FFMPEG, "-nostdin", "-v", "error", "-y", "-ss", f"{D * f:.2f}", "-i", path,
                  "-frames:v", "1", jpg])
@@ -983,7 +1161,7 @@ def main():
             ix = json.load(f)
         if [s["caption"] for s in ix["shots"]] != [s.get("caption", "") for s in job["main"]]:
             raise SystemExit("the shots have changed since this video was built; build it again with main")
-        tmp = tempfile.mkdtemp(prefix="repairvid-")
+        tmp = work_dir(prefix="repairvid-")
         silent = os.path.join(tmp, "silent.mp4")
         run([FFMPEG, "-nostdin", "-v", "error", "-y", "-i", out, "-map", "0:v", "-c", "copy", silent])
         add_sound(job, job_path, "main", job["main"], ix["shots"], silent, ix["length"], out, -16, tmp)
